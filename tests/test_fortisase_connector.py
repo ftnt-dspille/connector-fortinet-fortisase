@@ -6,6 +6,7 @@ Copyright end
 """
 
 import importlib
+
 import pytest
 
 # Import test configuration
@@ -112,8 +113,8 @@ def test_get_host(config):
 def test_create_and_delete_ipmask_host(config):
     create_params = {
         "primaryKey": "test-ipmask-host",
-        "type": "ipmask",
-        "location": "unspecified",
+        "type": "IP Mask",
+        "location": "Unspecified",
         "subnet": "192.168.1.0/24"
     }
     _test_create_and_delete_host(config, create_params)
@@ -122,8 +123,8 @@ def test_create_and_delete_ipmask_host(config):
 def test_create_and_delete_iprange_host(config):
     create_params = {
         "primaryKey": "test-iprange-host",
-        "type": "iprange",
-        "location": "unspecified",
+        "type": "IP Range",
+        "location": "Unspecified",
         "startIp": "192.168.1.1",
         "endIp": "192.168.1.254"
     }
@@ -133,8 +134,8 @@ def test_create_and_delete_iprange_host(config):
 def test_create_and_delete_fqdn_host(config):
     create_params = {
         "primaryKey": "test-fqdn-host",
-        "type": "fqdn",
-        "location": "unspecified",
+        "type": "FQDN",
+        "location": "Unspecified",
         "fqdn": "test.example.com"
     }
     _test_create_and_delete_host(config, create_params)
@@ -143,8 +144,8 @@ def test_create_and_delete_fqdn_host(config):
 def test_create_and_delete_geography_host(config):
     create_params = {
         "primaryKey": "test-geography-host",
-        "type": "geography",
-        "location": "unspecified",
+        "type": "Geography",
+        "location": "Unspecified",
         "countryId": "US"
     }
     _test_create_and_delete_host(config, create_params)
@@ -156,10 +157,17 @@ def _test_create_and_delete_host(config, create_params):
     assert isinstance(create_result, dict)
     code = create_result.get('code')
     assert code == 200, f"Failed to create host. Response: {create_result}"
-    host = create_result.get('data')
-    assert isinstance(host, dict)
-    assert "primaryKey" in host
-    assert host["primaryKey"] == create_params["primaryKey"]
+
+    if 'portal.prod.fortisase' in config.get('server'):
+        host = create_result.get('data')
+        assert isinstance(host, dict)
+        assert "primaryKey" in host
+        assert host["primaryKey"] == create_params["primaryKey"]
+    # bug in portal.demo.fortisase
+    else:
+        assert "primaryKey" in create_result
+        host = create_result.get('primaryKey')
+        assert host == create_params["primaryKey"]
 
     # Delete the host
     delete_params = {"primaryKey": create_params["primaryKey"]}
@@ -167,10 +175,17 @@ def _test_create_and_delete_host(config, create_params):
     assert isinstance(delete_result, dict)
     code = delete_result.get('code')
     assert code == 200, f"Failed to delete host. Response: {delete_result}"
-    host = delete_result.get('data')
-    assert isinstance(host, dict)
-    assert "primaryKey" in host
-    assert host["primaryKey"] == create_params["primaryKey"]
+
+    if 'portal.prod.fortisase' in config.get('server'):
+        host = delete_result.get('data')
+        assert isinstance(host, dict)
+        assert "primaryKey" in host
+        assert host["primaryKey"] == create_params["primaryKey"]
+    # bug in portal.demo.fortisase
+    else:
+        assert "primaryKey" in delete_result
+        host = delete_result.get('primaryKey')
+        assert host == create_params["primaryKey"]
 
     # Try to get the deleted host
     result = get_host(config, {"host_name": create_params["primaryKey"]})

@@ -6,9 +6,11 @@ Copyright end
 """
 
 import json
+
+from connectors.core.connector import get_logger, ConnectorError
+
 from .constants import *
 from .fortisase_api_auth import FortiSASE, check
-from connectors.core.connector import get_logger, ConnectorError
 
 logger = get_logger('fortinet-fortisase')
 
@@ -73,15 +75,22 @@ def get_hosts(config, params=None):
 def create_host(config, params):
     try:
         co = FortiSASE(config)
-        endpoint = "/resource-api/v2/network/hosts"
+        host_type = HOST_TYPE.get(params.get('type'))
+
         payload = {
-            "primaryKey": params['primaryKey'],
-            "type": HOST_TYPE.get(params.get('type')),
+            "type": host_type,
             "location": HOST_LOCATION.get(params.get('location'))
         }
 
+        if "portal.prod.fortisase" in config.get('server'):
+            endpoint = "/resource-api/v2/network/hosts"
+            payload['primaryKey'] = params.get('primaryKey')
+        # handle bug in portal.demo.fortisase for creating hosts
+        else:
+            endpoint = "/resource-api/v1/security/hosts"
+            payload['name'] = params.get('primaryKey')
+
         # Add type-specific fields
-        host_type = params['type']
         if host_type == 'ipmask':
             payload['subnet'] = params['subnet']
         elif host_type == 'iprange':
@@ -100,7 +109,13 @@ def create_host(config, params):
 
 def delete_host(config, params):
     co = FortiSASE(config)
-    endpoint = f"/resource-api/v2/network/hosts/{params.get('primaryKey')}"
+
+    if "portal.prod.fortisase" in config.get('server'):
+        endpoint = f"/resource-api/v2/network/hosts/{params.get('primaryKey')}"
+    # handle bug in portal.demo.fortisase for deleting hosts
+    else:
+        endpoint = f"/resource-api/v1/security/hosts/{params.get('primaryKey')}"
+
     return co.make_rest_call(endpoint, 'DELETE')
 
 
