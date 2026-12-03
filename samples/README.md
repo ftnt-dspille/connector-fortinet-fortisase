@@ -8,7 +8,7 @@
 |---|---|
 | Add Address to FortiSASE Policy | Creates an address object, adds it to an address group, puts the group on an outbound policy |
 | Block Indicators on FortiSASE | Alert action: adds the alert's IP and domain indicators to a blocklist group (put that group on a deny policy once) |
-| Expire FortiSASE Blocks | Removes blocks older than N days from the blocklist group and deletes them |
+| Expire FortiSASE Blocks | Removes blocks older than N days from the blocklist group and deletes them. A schedule runs it with the defaults: the SOAR-Blocklist group, 30 days |
 | Remove Address from FortiSASE Group | Undo: takes an address out of a group, optionally deletes it |
 | FortiSASE Policy Audit | Read-only: disabled, allow-all and non-logging policies, and unused addresses |
 
