@@ -6,15 +6,35 @@ Copyright end
 """
 
 import importlib
+import os
 
 import pytest
 
-# Live test configuration: tests/data.py is local-only (gitignored); copy tests/data.py.txt to
-# tests/data.py and fill it in to run the live tests. Without it they are skipped.
-try:
-    from .data import TEST_CONFIG_TOKEN
-except ImportError:
-    TEST_CONFIG_TOKEN = None
+# Live test configuration comes from the environment, or from a local tests/.env
+# (gitignored; copy tests/.env.example). Without FORTISASE_SERVER the live tests are skipped.
+_ENV_FILE = os.path.join(os.path.dirname(__file__), ".env")
+if os.path.exists(_ENV_FILE):
+    for _line in open(_ENV_FILE):
+        _line = _line.strip()
+        if _line and not _line.startswith("#") and "=" in _line:
+            _k, _v = _line.split("=", 1)
+            os.environ.setdefault(_k.strip(), _v.strip().strip("'\""))
+
+
+def _env_config():
+    if not os.environ.get("FORTISASE_SERVER"):
+        return None
+    return {
+        "auth_method": "Username/Password",
+        "server": os.environ["FORTISASE_SERVER"],
+        "username": os.environ.get("FORTISASE_USERNAME", ""),
+        "password": os.environ.get("FORTISASE_PASSWORD", ""),
+        "client_id": os.environ.get("FORTISASE_CLIENT_ID", "FortiSASE"),
+        "verify_ssl": os.environ.get("FORTISASE_VERIFY_SSL", "true").lower() != "false",
+    }
+
+
+TEST_CONFIG = _env_config()
 
 # Dynamically import the modules
 fortisase_operations = importlib.import_module('fortinet-fortisase.operations')
@@ -34,11 +54,10 @@ generic_api_call = fortisase_operations.generic_api_call
 check = fortisase_auth.check
 
 
-# @pytest.fixture(params=[TEST_CONFIG_USER, TEST_CONFIG_TOKEN])
-@pytest.fixture(params=[TEST_CONFIG_TOKEN])
+@pytest.fixture(params=[TEST_CONFIG])
 def config(request):
     if request.param is None:
-        pytest.skip("live tests need tests/data.py (copy tests/data.py.txt and fill it in)")
+        pytest.skip("live tests need FORTISASE_SERVER and credentials (copy tests/.env.example to tests/.env)")
     # Check the health of the connection before running tests
     assert check(request.param)
     return request.param
