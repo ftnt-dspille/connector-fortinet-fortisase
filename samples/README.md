@@ -17,4 +17,5 @@ inputs. Blocks are named `SOAR-BLK-<value>-<YYYYMMDD>`, which is how the expiry 
 
 Walkthrough with screenshots: the FortiSASE lab in the FortiSOAR NOC automation workshop.
 
-These files sit outside `fortinet-fortisase/`, so they are not packaged into the connector `.tgz`.
+The same five playbooks ship inside the connector package as the **Workshop FortiSASE** collection in
+`fortinet-fortisase/playbooks/playbooks.json`. The JSON here is the importable export.
