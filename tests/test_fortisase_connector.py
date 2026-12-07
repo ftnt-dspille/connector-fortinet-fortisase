@@ -9,8 +9,12 @@ import importlib
 
 import pytest
 
-# Import test configuration
-from .data import TEST_CONFIG_TOKEN
+# Live test configuration: tests/data.py is local-only (gitignored); copy tests/data.py.txt to
+# tests/data.py and fill it in to run the live tests. Without it they are skipped.
+try:
+    from .data import TEST_CONFIG_TOKEN
+except ImportError:
+    TEST_CONFIG_TOKEN = None
 
 # Dynamically import the modules
 fortisase_operations = importlib.import_module('fortinet-fortisase.operations')
@@ -33,6 +37,8 @@ check = fortisase_auth.check
 # @pytest.fixture(params=[TEST_CONFIG_USER, TEST_CONFIG_TOKEN])
 @pytest.fixture(params=[TEST_CONFIG_TOKEN])
 def config(request):
+    if request.param is None:
+        pytest.skip("live tests need tests/data.py (copy tests/data.py.txt and fill it in)")
     # Check the health of the connection before running tests
     assert check(request.param)
     return request.param
