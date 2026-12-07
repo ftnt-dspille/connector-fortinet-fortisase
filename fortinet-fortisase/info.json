@@ -1,6 +1,6 @@
 {
   "name": "fortinet-fortisase",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "label": "Fortinet FortiSASE",
   "description": "FortiSASE is a cloud-delivered security service edge (SSE) solution that provides always-on secure access to private applications. This connector facilitates automated operations to manage services, hosts, host groups, and policies.",
   "publisher": "Fortinet CSE",
