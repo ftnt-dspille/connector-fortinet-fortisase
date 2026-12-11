@@ -3,7 +3,7 @@
 FortiSASE is a cloud-delivered security service edge (SSE) solution that provides always-on secure access to private applications. This connector facilitates automated operations to manage services, hosts, host groups, and policies.
 
 - Name `fortinet-fortisase`, version 1.0.1
-- Publisher: Fortinet CSE
+- Publisher: Fortinet
 - Category: Network Security
 - `cs_approved`: true
 
