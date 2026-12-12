@@ -314,3 +314,12 @@ def test_generic_api_call(config):
     assert 'error' in get_deleted_result
     assert get_deleted_result['error']['message'].startswith('Resource Not Found')
 # Add more tests as needed
+
+
+def test_every_declared_operation_is_dispatched():
+    import json
+    import os
+    info = os.path.join(os.path.dirname(__file__), '..', 'fortinet-fortisase', 'info.json')
+    with open(info) as f:
+        declared = {o['operation'] for o in json.load(f)['operations']}
+    assert declared <= set(fortisase_operations.operations), declared - set(fortisase_operations.operations)
