@@ -157,7 +157,7 @@ def test_traffic_history_sends_the_api_s_own_spellings(fake):
 
 def test_dropdown_helpers_return_distinct_names(fake):
     assert get_host_options(CONFIG) == ["dmz-servers", "hq-servers"]
-    assert get_user_options(CONFIG) == ["analyst@example.test", "contractor@example.test"]
+    assert get_user_options(CONFIG) == ["analyst@example.com", "contractor@example.com"]
     assert get_user_groups(CONFIG) is not None  # only shape below
     rows = get_user_groups(CONFIG)["data"]
     assert {r["primaryKey"] for r in rows} == {"soc-team"}
@@ -342,42 +342,42 @@ def test_policy_creates_send_the_policy_config_body(fake):
 # --- users -------------------------------------------------------------------
 
 def test_user_lifecycle_payloads(fake):
-    create_user(CONFIG, {"username": "new.user@example.test", "password": "cleartext-pass"})
+    create_user(CONFIG, {"username": "new.user@example.com", "password": "cleartext-pass"})
     body = fake.capture[-1]["data"]
-    assert body == {"primaryKey": "new.user@example.test", "authType": "password",
-                    "password": "cleartext-pass", "email": "new.user@example.test",
+    assert body == {"primaryKey": "new.user@example.com", "authType": "password",
+                    "password": "cleartext-pass", "email": "new.user@example.com",
                     "status": "enable"}
     assert fake.capture[-1]["url"].endswith("/auth/users")
 
-    disable_user(CONFIG, {"username": "analyst@example.test"})
+    disable_user(CONFIG, {"username": "analyst@example.com"})
     body = fake.capture[-1]["data"]
     assert body["status"] == "disable"
-    assert body["email"] == "analyst@example.test"  # the read-modified record, minus $meta
+    assert body["email"] == "analyst@example.com"  # the read-modified record, minus $meta
     assert "$meta" not in body
 
-    enable_user(CONFIG, {"username": "contractor@example.test"})
+    enable_user(CONFIG, {"username": "contractor@example.com"})
     assert fake.capture[-1]["data"]["status"] == "enable"
 
     with pytest.raises(ConnectorError):
-        disable_user(CONFIG, {"username": "no-such-user@example.test"})
+        disable_user(CONFIG, {"username": "no-such-user@example.com"})
 
-    delete_user(CONFIG, {"username": "analyst@example.test"})
+    delete_user(CONFIG, {"username": "analyst@example.com"})
     assert fake.capture[-1]["method"] == "DELETE"
     # the @ in the email is quoted in the path
-    assert fake.capture[-1]["url"].endswith("/auth/users/analyst%40example.test")
+    assert fake.capture[-1]["url"].endswith("/auth/users/analyst%40example.com")
 
 
 # --- sessions and endpoints ------------------------------------------------------------
 
 def test_deauth_splits_the_username_list(fake):
-    result = deauth_vpn_sessions(CONFIG, {"usernames": "analyst@example.test, contractor@example.test"})
+    result = deauth_vpn_sessions(CONFIG, {"usernames": "analyst@example.com, contractor@example.com"})
     body = fake.capture[-1]["data"]
-    assert body == {"usernames": ["analyst@example.test", "contractor@example.test"]}
+    assert body == {"usernames": ["analyst@example.com", "contractor@example.com"]}
     assert fake.capture[-1]["url"].endswith("/user/vpn/sessions/deauth")
-    assert result["data"]["usernames"]["analyst@example.test"] == "success"
+    assert result["data"]["usernames"]["analyst@example.com"] == "success"
 
-    deauth_swg_sessions(CONFIG, {"usernames": ["a@example.test", "a@example.test", ""]})
-    assert fake.capture[-1]["data"] == {"usernames": ["a@example.test"]}
+    deauth_swg_sessions(CONFIG, {"usernames": ["a@example.com", "a@example.com", ""]})
+    assert fake.capture[-1]["data"] == {"usernames": ["a@example.com"]}
 
 
 def test_quarantine_declines_non_numeric_device_ids(fake):

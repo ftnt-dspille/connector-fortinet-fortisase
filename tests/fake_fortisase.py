@@ -1,7 +1,7 @@
 """A synthetic FortiSASE API for the offline tests.
 
 The real test answers come from a live tenant, so they cannot live in a public
-repo: every payload here is made up (example.test hosts, users and groups),
+repo: every payload here is made up (example.test hosts, example.com users and groups),
 with the shapes a real tenant returns - the {"code": 200, "data": ...} envelope,
 single-object reads returning a one-element list, 404s inside an HTTP 200 with
 {"code": 404, "error": {...}}.
@@ -40,7 +40,7 @@ def _not_found(name):
         "stack": None, "type": "ResourceNotFoundError"}}
 
 
-# Synthetic objects (example.test: never a real tenant, user or host)
+# Synthetic objects (example.test hosts / example.com users: never a real tenant, user or host)
 SERVICES = [{"primaryKey": "HTTP", "protocol": "TCP", "category": "General",
              "tcpPortrange": [{"destination": {"low": 80, "high": 80}}]},
             {"primaryKey": "HTTPS", "protocol": "TCP", "category": "General",
@@ -61,14 +61,14 @@ LOCAL_CATEGORIES = [{"primaryKey": "allowed-sites", "urls": ["https://a.example.
                      "$meta": {"modified": 1700000000000, "created": 1700000000000,
                                 "inDeployment": "No"}}]
 
-USERS = [{"primaryKey": "analyst@example.test", "authType": "password",
-          "status": "enable", "email": "analyst@example.test",
+USERS = [{"primaryKey": "analyst@example.com", "authType": "password",
+          "status": "enable", "email": "analyst@example.com",
           "$meta": {"directoryServer": []}},
-         {"primaryKey": "contractor@example.test", "authType": "password",
-          "status": "disable", "email": "contractor@example.test",
+         {"primaryKey": "contractor@example.com", "authType": "password",
+          "status": "disable", "email": "contractor@example.com",
           "$meta": {"directoryServer": []}}]
 
-USER_GROUPS = [{"primaryKey": "soc-team", "localUsers": [{"primaryKey": "analyst@example.test"}],
+USER_GROUPS = [{"primaryKey": "soc-team", "localUsers": [{"primaryKey": "analyst@example.com"}],
                 "remoteGroups": []}]
 
 ENDPOINTS = {"endpoints": [
@@ -97,13 +97,13 @@ VULNERABILITIES = [
      "category": "Browsers", "patchStatus": 0, "cvss": 7.5, "cveList": ["CVE-2020-0002"]}]
 
 VULNERABLE_ENDPOINTS = [
-    {"host": "laptop-one", "username": "analyst@example.test", "osVersion": "Windows 11",
+    {"host": "laptop-one", "username": "analyst@example.com", "osVersion": "Windows 11",
      "lastSeen": "2026-12-17T00:51:25", "scanTime": "2050-01-01T00:00:00",
      "detectedPaths": ["C:/tools/a.dll"], "uid": "FCT100"}]
 
 SESSIONS = [{"region": "dfw-g2", "regionLabel": "Dallas", "data": []},
             {"region": "mia-f3", "regionLabel": "Miami",
-             "data": [{"user": "analyst@example.test", "remoteHost": "203.0.113.9",
+             "data": [{"user": "analyst@example.com", "remoteHost": "203.0.113.9",
                        "duration": 3600, "lastestLoginTime": "2026-12-17T00:00:00"}]}]
 
 TRAFFIC_HISTORY = {"datasets": [{"name": "Receive:Dallas:Outbound", "region": "dfw-g2",
@@ -216,9 +216,9 @@ def default_routes(fake):
     g("/monitor-api/v1/user/vpn/sessions", SESSIONS)
     g("/monitor-api/v1/user/swg/sessions", SESSIONS)
     fake.add("POST", portal + "/monitor-api/v1/user/vpn/sessions/deauth",
-             {"code": 200, "data": {"usernames": {"analyst@example.test": "success"}}})
+             {"code": 200, "data": {"usernames": {"analyst@example.com": "success"}}})
     fake.add("POST", portal + "/monitor-api/v1/user/swg/sessions/deauth",
-             {"code": 200, "data": {"usernames": {"analyst@example.test": "success"}}})
+             {"code": 200, "data": {"usernames": {"analyst@example.com": "success"}}})
     fake.add("POST", portal + "/monitor-api/v1/endpoints/quarantine", {"code": 200})
     fake.add("POST", portal + "/monitor-api/v1/endpoints/unquarantine", {"code": 200})
     g("/monitor-api/v1/traffic-history", TRAFFIC_HISTORY)
