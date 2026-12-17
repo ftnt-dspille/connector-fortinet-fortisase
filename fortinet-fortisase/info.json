@@ -1,8 +1,8 @@
 {
   "name": "fortinet-fortisase",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "label": "Fortinet FortiSASE",
-  "description": "FortiSASE is a cloud-delivered security service edge (SSE) solution that provides always-on secure access to private applications. This connector facilitates automated operations to manage services, hosts, host groups, and policies.",
+  "description": "FortiSASE is a cloud-delivered security service edge (SSE) solution that provides always-on secure access to private applications. This connector facilitates automated operations to manage services, hosts, host groups, users, user groups, policies, web-filter categories, endpoints and their sessions: block or unblock addresses, quarantine endpoints, deauthorize sessions, and pull endpoint posture and traffic data from the FortiSASE API.",
   "publisher": "Fortinet",
   "contributor": "Dylan Spille",
   "cs_approved": true,
@@ -92,7 +92,7 @@
         "visible": true,
         "required": false,
         "value": true,
-        "description": "Specifies whether the SSL certificate for the server is to be verified.\nBy default, this option is selected, i.e., set to true."
+        "description": "Specifies whether the SSL certificate for the server is to be verified.\nBy default, this option is selected, i.e. set to true."
       }
     ]
   },
@@ -109,7 +109,8 @@
           "title": "Service Name",
           "description": "Specify the name of the service to retrieve.",
           "tooltip": "Specify the name of the service to retrieve.",
-          "type": "text",
+          "type": "select",
+          "apiOperation": "get_service_options",
           "required": true,
           "editable": true,
           "visible": true
@@ -117,10 +118,8 @@
       ],
       "enabled": true,
       "output_schema": {
-        "primaryKey": "",
-        "category": "",
-        "protocol": "",
-        "tcpPortrange": ""
+        "code": 200,
+        "data": []
       }
     },
     {
@@ -132,13 +131,14 @@
       "parameters": [],
       "enabled": true,
       "output_schema": {
-        "services": []
+        "code": 200,
+        "data": []
       }
     },
     {
       "operation": "create_service",
       "title": "Create Service",
-      "description": "Creates a new service based on the primary key, category, protocol and TCP port range you have specified.",
+      "description": "Creates a new service based on the primary key, protocol, category, proxy setting and the TCP (and optionally UDP or SCTP) port ranges you have specified. The accepted protocol values are TCP/UDP/SCTP, ICMP, ICMP6 and IP, and the category comes from the tenant's own service categories.",
       "category": "investigation",
       "annotation": "create_service",
       "parameters": [
@@ -154,9 +154,10 @@
         },
         {
           "title": "Category",
-          "description": "Specify the category that you want to assign to the service you want to create.",
-          "tooltip": "Specify the category that you want to assign to the service you want to create.",
-          "type": "text",
+          "description": "The category that you want to assign to the service you want to create.",
+          "tooltip": "The category that you want to assign to the service you want to create, for example General or Web Access.",
+          "type": "select",
+          "apiOperation": "get_service_categories",
           "name": "category",
           "required": true,
           "visible": true,
@@ -164,28 +165,66 @@
         },
         {
           "title": "Protocol",
-          "description": "Specify the protocol used by the service you want to create.",
-          "tooltip": "Specify the protocol used by the service you want to create.",
-          "type": "text",
+          "description": "The protocol used by the service you want to create.",
+          "tooltip": "The protocol used by the service you want to create. Use TCP/UDP/SCTP for a normal port service; ICMP, ICMP6 or IP are the protocol-less forms.",
+          "type": "select",
+          "options": [
+            "TCP/UDP/SCTP",
+            "ICMP",
+            "ICMP6",
+            "IP"
+          ],
           "name": "protocol",
           "required": true,
           "visible": true,
           "editable": true
         },
         {
+          "title": "Proxy Enabled",
+          "description": "Check for a proxy service that goes through the secure web gateway; leave unchecked for a normal service.",
+          "tooltip": "Check for a proxy service that goes through the secure web gateway; leave unchecked for a normal service.",
+          "type": "checkbox",
+          "name": "proxy",
+          "required": false,
+          "default": false,
+          "visible": true,
+          "editable": true
+        },
+        {
           "title": "TCP Port Range",
-          "description": "Specify the TCP port range that you want to assign to the service you want to create.",
-          "tooltip": "Specify the TCP port range that you want to assign to the service you want to create.",
+          "description": "The TCP port range for the service, as JSON, for example [{\"destination\": {\"low\": 8080}}].",
+          "tooltip": "The TCP port range for the service, as JSON, for example [{\"destination\": {\"low\": 8080}}].",
           "type": "json",
           "name": "tcpPortrange",
           "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "UDP Port Range",
+          "description": "Optional. The UDP port range for the service, as JSON, for example [{\"destination\": {\"low\": 161}}].",
+          "tooltip": "Optional. The UDP port range for the service, as JSON, for example [{\"destination\": {\"low\": 161}}].",
+          "type": "json",
+          "name": "udpPortrange",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "SCTP Port Range",
+          "description": "Optional. The SCTP port range for the service, as JSON.",
+          "tooltip": "Optional. The SCTP port range for the service, as JSON.",
+          "type": "json",
+          "name": "sctpPortrange",
+          "required": false,
           "visible": true,
           "editable": true
         }
       ],
       "enabled": true,
       "output_schema": {
-        "service": {}
+        "code": 200,
+        "data": {}
       }
     },
     {
@@ -199,7 +238,8 @@
           "title": "Primary Key",
           "description": "Unique identifier of the service to delete.",
           "tooltip": "Unique identifier of the service to delete.",
-          "type": "text",
+          "type": "select",
+          "apiOperation": "get_service_options",
           "name": "primaryKey",
           "required": true,
           "visible": true,
@@ -208,22 +248,50 @@
       ],
       "enabled": true,
       "output_schema": {
-        "result": ""
+        "code": 200,
+        "data": {}
+      }
+    },
+    {
+      "operation": "get_service_groups",
+      "title": "Get Service Groups",
+      "description": "Retrieves the list of service groups configured on FortiSASE, with the service members of every group.",
+      "category": "investigation",
+      "annotation": "get_service_groups",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_service_categories",
+      "title": "Get Service Categories",
+      "description": "Retrieves the list of service categories configured on FortiSASE.",
+      "category": "investigation",
+      "annotation": "get_service_categories",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
       }
     },
     {
       "operation": "get_host",
       "title": "Get Host",
-      "description": "Retrieves a host based on the host name you have specified.",
+      "description": "Retrieves an address object based on the host name you have specified.",
       "category": "investigation",
       "annotation": "get_host",
       "parameters": [
         {
           "title": "Host Name",
-          "type": "text",
+          "type": "select",
+          "apiOperation": "get_host_options",
           "name": "host_name",
-          "description": "Specify the name of the host to retrieve.",
-          "tooltip": "Specify the name of the host to retrieve.",
+          "description": "Specify the name of the address object to retrieve.",
+          "tooltip": "Specify the name of the address object to retrieve.",
           "visible": true,
           "editable": true,
           "required": true
@@ -231,16 +299,27 @@
       ],
       "enabled": true,
       "output_schema": {
-        "primaryKey": "",
-        "type": "",
-        "location": "",
-        "subnet": ""
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_hosts",
+      "title": "Get Hosts List",
+      "description": "Retrieves the list of all address objects (hosts) configured on FortiSASE, including their type, location and value.",
+      "category": "investigation",
+      "annotation": "get_hosts",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
       }
     },
     {
       "operation": "create_host",
       "title": "Create Host",
-      "description": "Creates a new host based on the host name, type and location you have specified.",
+      "description": "Creates a new address object (host) based on the host name, type and location you have specified. Use this to block an IP or domain: create the address object, then add it to an address group with Add Hosts To Host Group.",
       "category": "investigation",
       "annotation": "create_host",
       "parameters": [
@@ -260,6 +339,7 @@
         {
           "title": "Host Type",
           "description": "Select the type of the host that you want to create. You can choose from the following options: \"IP Mask\" (Default), \"IP Range\", \"FQDN\", \"Geography\"",
+          "tooltip": "Select the type of the host that you want to create. You can choose from the following options: \"IP Mask\" (Default), \"IP Range\", \"FQDN\", \"Geography\"",
           "type": "select",
           "name": "type",
           "required": true,
@@ -351,12 +431,13 @@
         {
           "title": "Location",
           "description": "Select the location of the host that you want to create. You can choose from the following options: \"Internal\", \"External\", \"Private Access\", \"Unspecified\" (Default)",
+          "tooltip": "Select the location of the host that you want to create. You can choose from the following options: \"Internal\", \"External\", \"Private Access\", \"Unspecified\" (Default)",
           "type": "select",
           "name": "location",
           "required": true,
           "visible": true,
           "editable": true,
-          "value": "Unspecified",
+          "value": "External",
           "options": [
             "Internal",
             "External",
@@ -367,21 +448,23 @@
       ],
       "enabled": true,
       "output_schema": {
-        "host": {}
+        "code": 200,
+        "data": {}
       }
     },
     {
       "operation": "delete_host",
       "title": "Delete Host",
-      "description": "Deletes a host based on the primary key you have specified.",
+      "description": "Deletes an address object based on the primary key you have specified. FortiSASE refuses the delete while a policy still uses the address.",
       "category": "investigation",
       "annotation": "delete_host",
       "parameters": [
         {
           "title": "Primary Key",
-          "description": "Unique identifier of the service to delete.",
-          "tooltip": "Unique identifier of the service to delete.",
-          "type": "text",
+          "description": "Unique identifier of the address object to delete.",
+          "tooltip": "Unique identifier of the address object to delete.",
+          "type": "select",
+          "apiOperation": "get_host_options",
           "name": "primaryKey",
           "required": true,
           "visible": true,
@@ -390,7 +473,712 @@
       ],
       "enabled": true,
       "output_schema": {
-        "result": ""
+        "code": 200,
+        "data": {}
+      }
+    },
+    {
+      "operation": "get_host_groups",
+      "title": "Get Host Groups",
+      "description": "Retrieves the list of address groups configured on FortiSASE, with the address members of every group.",
+      "category": "investigation",
+      "annotation": "get_host_groups",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_host_group",
+      "title": "Get Host Group",
+      "description": "Retrieves one address group and its members based on the group name you have specified.",
+      "category": "investigation",
+      "annotation": "get_host_group",
+      "parameters": [
+        {
+          "title": "Host Group",
+          "description": "Specify the name of the address group to retrieve.",
+          "tooltip": "Specify the name of the address group to retrieve.",
+          "type": "select",
+          "apiOperation": "get_host_group_options",
+          "name": "host_group",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": [
+          {}
+        ]
+      }
+    },
+    {
+      "operation": "create_host_group",
+      "title": "Create Host Group",
+      "description": "Creates a new address group and optionally adds address objects to it, based on the group name and the hosts you have specified. Put the group on a deny policy once and fill it from playbooks.",
+      "category": "containment",
+      "annotation": "create_host_group",
+      "parameters": [
+        {
+          "title": "Host Group",
+          "description": "Specify the name of the address group to create.",
+          "tooltip": "Specify the name of the address group to create, for example SOAR-Blocklist.",
+          "type": "text",
+          "name": "host_group",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Hosts",
+          "description": "Select the address objects to add as members of the group. Optional.",
+          "tooltip": "Select the address objects to add as members of the group. A group can start empty and be filled by Add Hosts To Host Group later.",
+          "type": "multiselect",
+          "apiOperation": "get_host_options",
+          "name": "hosts",
+          "required": false,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {}
+      }
+    },
+    {
+      "operation": "delete_host_group",
+      "title": "Delete Host Group",
+      "description": "Deletes an address group based on the group name you have specified. FortiSASE refuses the delete while a policy still references the group.",
+      "category": "remediation",
+      "annotation": "delete_host_group",
+      "parameters": [
+        {
+          "title": "Host Group",
+          "description": "Specify the name of the address group to delete.",
+          "tooltip": "Specify the name of the address group to delete.",
+          "type": "select",
+          "apiOperation": "get_host_group_options",
+          "name": "host_group",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {}
+      }
+    },
+    {
+      "operation": "add_hosts_to_host_group",
+      "title": "Add Hosts To Host Group",
+      "description": "Adds address objects to an address group, keeping the group's other members. This is how an address lands on a blocklist: the group on a deny policy does the blocking. Idempotent: a host already in the group is left alone.",
+      "category": "containment",
+      "annotation": "add_hosts_to_host_group",
+      "parameters": [
+        {
+          "title": "Host Group",
+          "description": "Specify the name of the address group to add the hosts to.",
+          "tooltip": "Specify the name of the address group to add the hosts to, for example SOAR-Blocklist.",
+          "type": "select",
+          "apiOperation": "get_host_group_options",
+          "name": "host_group",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Hosts",
+          "description": "Select the address objects to add to the group.",
+          "tooltip": "Select the address objects to add to the group.",
+          "type": "multiselect",
+          "apiOperation": "get_host_options",
+          "name": "hosts",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {},
+        "added_hosts": []
+      }
+    },
+    {
+      "operation": "remove_hosts_from_host_group",
+      "title": "Remove Hosts From Host Group",
+      "description": "Takes address objects out of an address group, keeping every other member. The undo of Add Hosts To Host Group: once the group is off the address, a deny policy that uses the group stops blocking it.",
+      "category": "remediation",
+      "annotation": "remove_hosts_from_host_group",
+      "parameters": [
+        {
+          "title": "Host Group",
+          "description": "Specify the name of the address group to take the hosts out of.",
+          "tooltip": "Specify the name of the address group to take the hosts out of.",
+          "type": "select",
+          "apiOperation": "get_host_group_options",
+          "name": "host_group",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Hosts",
+          "description": "Select the address objects to remove from the group.",
+          "tooltip": "Select the address objects to remove from the group.",
+          "type": "multiselect",
+          "apiOperation": "get_host_options",
+          "name": "hosts",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {},
+        "removed_hosts": []
+      }
+    },
+    {
+      "operation": "get_dns_rules",
+      "title": "Get DNS Rules",
+      "description": "Retrieves the list of internal DNS rules configured on FortiSASE, with their domains and DNS servers.",
+      "category": "investigation",
+      "annotation": "get_dns_rules",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_fortiguard_categories",
+      "title": "Get FortiGuard Categories",
+      "description": "Retrieves the list of FortiGuard web-filter categories with their id, group and rating.",
+      "category": "investigation",
+      "annotation": "get_fortiguard_categories",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_fortiguard_local_categories",
+      "title": "Get Local Web-Filter Categories",
+      "description": "Retrieves the list of local FortiGuard web-filter categories configured on FortiSASE, with the URLs of every category.",
+      "category": "investigation",
+      "annotation": "get_fortiguard_local_categories",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_fortiguard_local_category",
+      "title": "Get Local Web-Filter Category",
+      "description": "Retrieves one local web-filter category and its URLs, based on the category name you have specified.",
+      "category": "investigation",
+      "annotation": "get_fortiguard_local_category",
+      "parameters": [
+        {
+          "title": "Category",
+          "description": "Specify the name of the local web-filter category to retrieve.",
+          "tooltip": "Specify the name of the local web-filter category to retrieve.",
+          "type": "select",
+          "apiOperation": "get_local_category_options",
+          "name": "category",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": [
+          {}
+        ]
+      }
+    },
+    {
+      "operation": "create_fortiguard_local_category",
+      "title": "Create Local Web-Filter Category",
+      "description": "Creates a new local web-filter category with the URLs you specify. Put the category on a web-filter profile once; playbooks then add URLs to it to block or allow sites.",
+      "category": "containment",
+      "annotation": "create_fortiguard_local_category",
+      "parameters": [
+        {
+          "title": "Category",
+          "description": "Specify the name of the local web-filter category to create.",
+          "tooltip": "Specify the name of the local web-filter category to create, for example SOAR-Blocklist.",
+          "type": "text",
+          "name": "category",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "URLs",
+          "description": "Specify the URLs of the category, one per line or comma separated. Optional.",
+          "tooltip": "Specify the URLs of the category, one per line or comma separated. The category can start empty and be filled by Add URLs To Local Web-Filter Category later.",
+          "type": "textarea",
+          "name": "urls",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Threat Weight",
+          "description": "Specify the FortiGuard threat weight of the category. The API requires a weight on every write; the default is low.",
+          "tooltip": "Specify the FortiGuard threat weight of the category, for example low, medium, high, critical. The default is low and FortiSASE validates the value.",
+          "type": "text",
+          "name": "threat_weight",
+          "value": "low",
+          "required": false,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {}
+      }
+    },
+    {
+      "operation": "update_fortiguard_local_category",
+      "title": "Update Local Web-Filter Category",
+      "description": "Replaces the URL list of a local web-filter category (leave empty to keep the current URLs) and optionally its threat weight, based on the category name you have specified.",
+      "category": "containment",
+      "annotation": "update_fortiguard_local_category",
+      "parameters": [
+        {
+          "title": "Category",
+          "description": "Specify the name of the local web-filter category to update.",
+          "tooltip": "Specify the name of the local web-filter category to update.",
+          "type": "select",
+          "apiOperation": "get_local_category_options",
+          "name": "category",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "URLs",
+          "description": "Specify the full new list of URLs of the category, one per line or comma separated. Leave empty to keep the current URLs.",
+          "tooltip": "Specify the full new list of URLs of the category, one per line or comma separated. Leave empty to keep the current URLs.",
+          "type": "textarea",
+          "name": "urls",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Threat Weight",
+          "description": "Specify the new FortiGuard threat weight of the category. Leave empty to keep the current weight.",
+          "tooltip": "Specify the new FortiGuard threat weight of the category, for example low, medium, high, critical. Leave empty to keep the current weight.",
+          "type": "text",
+          "name": "threat_weight",
+          "required": false,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {}
+      }
+    },
+    {
+      "operation": "add_urls_to_fortiguard_local_category",
+      "title": "Add URLs To Local Web-Filter Category",
+      "description": "Appends URLs to a local web-filter category, keeping the category's other URLs. Idempotent: a URL already in the category is left alone.",
+      "category": "containment",
+      "annotation": "add_urls_to_fortiguard_local_category",
+      "parameters": [
+        {
+          "title": "Category",
+          "description": "Specify the name of the local web-filter category to add the URLs to.",
+          "tooltip": "Specify the name of the local web-filter category to add the URLs to.",
+          "type": "select",
+          "apiOperation": "get_local_category_options",
+          "name": "category",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "URLs",
+          "description": "Specify the URLs to add to the category, one per line or comma separated.",
+          "tooltip": "Specify the URLs to add to the category, one per line or comma separated.",
+          "type": "textarea",
+          "name": "urls",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {},
+        "added_urls": []
+      }
+    },
+    {
+      "operation": "remove_urls_from_fortiguard_local_category",
+      "title": "Remove URLs From Local Web-Filter Category",
+      "description": "Takes URLs out of a local web-filter category, keeping the category's other URLs. The undo of Add URLs To Local Web-Filter Category.",
+      "category": "remediation",
+      "annotation": "remove_urls_from_fortiguard_local_category",
+      "parameters": [
+        {
+          "title": "Category",
+          "description": "Specify the name of the local web-filter category to take the URLs out of.",
+          "tooltip": "Specify the name of the local web-filter category to take the URLs out of.",
+          "type": "select",
+          "apiOperation": "get_local_category_options",
+          "name": "category",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "URLs",
+          "description": "Specify the URLs to remove from the category, one per line or comma separated.",
+          "tooltip": "Specify the URLs to remove from the category, one per line or comma separated.",
+          "type": "textarea",
+          "name": "urls",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {},
+        "removed_urls": []
+      }
+    },
+    {
+      "operation": "delete_fortiguard_local_category",
+      "title": "Delete Local Web-Filter Category",
+      "description": "Deletes a local web-filter category based on the category name you have specified.",
+      "category": "remediation",
+      "annotation": "delete_fortiguard_local_category",
+      "parameters": [
+        {
+          "title": "Category",
+          "description": "Specify the name of the local web-filter category to delete.",
+          "tooltip": "Specify the name of the local web-filter category to delete.",
+          "type": "select",
+          "apiOperation": "get_local_category_options",
+          "name": "category",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {}
+      }
+    },
+    {
+      "operation": "get_users",
+      "title": "Get Users",
+      "description": "Retrieves the list of users on FortiSASE, including their status, authentication type and email address.",
+      "category": "investigation",
+      "annotation": "get_users",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_user",
+      "title": "Get User",
+      "description": "Retrieves one user based on the user name you have specified, including their status and authentication type.",
+      "category": "investigation",
+      "annotation": "get_user",
+      "parameters": [
+        {
+          "title": "Username",
+          "description": "Specify the name of the user to retrieve.",
+          "tooltip": "Specify the name of the user to retrieve.",
+          "type": "select",
+          "apiOperation": "get_user_options",
+          "name": "username",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_user_groups",
+      "title": "Get User Groups",
+      "description": "Retrieves the list of user groups on FortiSASE, with the local users and remote groups of every group.",
+      "category": "investigation",
+      "annotation": "get_user_groups",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_user_group",
+      "title": "Get User Group",
+      "description": "Retrieves one user group based on the group name you have specified, with its local users and remote groups.",
+      "category": "investigation",
+      "annotation": "get_user_group",
+      "parameters": [
+        {
+          "title": "User Group",
+          "description": "Specify the name of the user group to retrieve.",
+          "tooltip": "Specify the name of the user group to retrieve.",
+          "type": "select",
+          "apiOperation": "get_user_group_options",
+          "name": "user_group",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "create_user",
+      "title": "Create User",
+      "description": "Creates a locally managed (password) user on FortiSASE based on the user name and password you have specified. FortiSASE requires the user name to match the email address; the email defaults to the user name.",
+      "category": "miscellaneous",
+      "annotation": "create_user",
+      "parameters": [
+        {
+          "title": "Username",
+          "description": "Specify the name of the user to create. FortiSASE requires it to be an email address.",
+          "tooltip": "Specify the name of the user to create. FortiSASE requires it to be an email address that matches the user's email.",
+          "type": "text",
+          "name": "username",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "validation": {
+            "pattern": "^({{.*}}|[^@\\s]+@[^@\\s]+\\.[^@\\s]+)$",
+            "patternError": "Username must be an email address (FortiSASE requires the name to match the email)"
+          }
+        },
+        {
+          "title": "Password",
+          "description": "Specify the password of the new user.",
+          "tooltip": "Specify the password of the new user.",
+          "type": "password",
+          "name": "password",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Email",
+          "description": "Specify the email address of the user. Optional: it defaults to the user name.",
+          "tooltip": "Specify the email address of the user. It defaults to the user name, which FortiSASE requires them to match.",
+          "type": "text",
+          "name": "email",
+          "required": false,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {}
+      }
+    },
+    {
+      "operation": "delete_user",
+      "title": "Delete User",
+      "description": "Deletes a user from FortiSASE based on the user name you have specified.",
+      "category": "miscellaneous",
+      "annotation": "delete_user",
+      "parameters": [
+        {
+          "title": "Username",
+          "description": "Specify the name of the user to delete.",
+          "tooltip": "Specify the name of the user to delete.",
+          "type": "select",
+          "apiOperation": "get_user_options",
+          "name": "username",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {}
+      }
+    },
+    {
+      "operation": "disable_user",
+      "title": "Disable User",
+      "description": "Locks a user out of FortiSASE by setting their status to disable. Use it when a user account is compromised or an alert points at a FortiSASE user.",
+      "category": "containment",
+      "annotation": "disable_user",
+      "parameters": [
+        {
+          "title": "Username",
+          "description": "Specify the name of the user to disable.",
+          "tooltip": "Specify the name of the user to disable.",
+          "type": "select",
+          "apiOperation": "get_user_options",
+          "name": "username",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {}
+      }
+    },
+    {
+      "operation": "enable_user",
+      "title": "Enable User",
+      "description": "Restores a disabled user by setting their status to enable. The undo of Disable User.",
+      "category": "remediation",
+      "annotation": "enable_user",
+      "parameters": [
+        {
+          "title": "Username",
+          "description": "Specify the name of the user to enable.",
+          "tooltip": "Specify the name of the user to enable.",
+          "type": "select",
+          "apiOperation": "get_user_options",
+          "name": "username",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {}
+      }
+    },
+    {
+      "operation": "get_internal_policies",
+      "title": "Get Internal Policies",
+      "description": "Retrieves the list of internal (to hub) policies on FortiSASE, with their sources, destinations, users, services and action.",
+      "category": "investigation",
+      "annotation": "get_internal_policies",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_internal_proxy_policies",
+      "title": "Get Internal Proxy Policies",
+      "description": "Retrieves the list of internal proxy policies on FortiSASE, with their sources, destinations, users, services and action.",
+      "category": "investigation",
+      "annotation": "get_internal_proxy_policies",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_internal_reverse_policies",
+      "title": "Get Internal Reverse Policies",
+      "description": "Retrieves the list of internal reverse (from hub) policies on FortiSASE, with their sources, destinations, users, services and action.",
+      "category": "investigation",
+      "annotation": "get_internal_reverse_policies",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_outbound_policies",
+      "title": "Get Outbound Policies",
+      "description": "Retrieves the list of outbound policies on FortiSASE, with their sources, destinations, users, services and action. Audit these to find disabled, allow-all and non-logging policies.",
+      "category": "investigation",
+      "annotation": "get_outbound_policies",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_outbound_proxy_policies",
+      "title": "Get Outbound Proxy Policies",
+      "description": "Retrieves the list of outbound proxy (secure web gateway) policies on FortiSASE, with their sources, destinations, users, services and action.",
+      "category": "investigation",
+      "annotation": "get_outbound_proxy_policies",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_endpoint_to_endpoint_policies",
+      "title": "Get Endpoint To Endpoint Policies",
+      "description": "Retrieves the list of endpoint-to-endpoint policies on FortiSASE, with their users, sources, destinations, services and action.",
+      "category": "investigation",
+      "annotation": "get_endpoint_to_endpoint_policies",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
       }
     },
     {
@@ -426,6 +1214,7 @@
         {
           "title": "Policy Configuration",
           "description": "Specify the full configuration of the From Hub policy that you want to create.",
+          "tooltip": "Specify the full configuration of the From Hub policy that you want to create.",
           "type": "json",
           "name": "policy_config",
           "required": true,
@@ -436,6 +1225,398 @@
       "enabled": false,
       "output_schema": {
         "policy": {}
+      }
+    },
+    {
+      "operation": "get_endpoint_policies",
+      "title": "Get Endpoint Policies",
+      "description": "Retrieves the list of endpoint policies on FortiSASE: the per-endpoint profile assignments that decide how managed endpoints connect and what they are allowed to do.",
+      "category": "investigation",
+      "annotation": "get_endpoint_policies",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_ztna_tag_rules",
+      "title": "Get ZTNA Tag Rules",
+      "description": "Retrieves the list of ZTNA tag rules that FortiSASE evaluates on managed endpoints against their UID tags.",
+      "category": "investigation",
+      "annotation": "get_ztna_tag_rules",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_endpoints",
+      "title": "Get Endpoints",
+      "description": "Retrieves the managed endpoints on FortiSASE: host name, IP addresses, OS, FortiClient version, management and quarantine state, last seen time and more. The current API returns the full list.",
+      "category": "investigation",
+      "annotation": "get_endpoints",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "endpoints": []
+        }
+      }
+    },
+    {
+      "operation": "get_endpoint",
+      "title": "Get Endpoint",
+      "description": "Retrieves one managed endpoint based on the device id you have specified, with its posture: OS, FortiClient version, management and quarantine state, last seen time.",
+      "category": "investigation",
+      "annotation": "get_endpoint",
+      "parameters": [
+        {
+          "title": "Device ID",
+          "description": "Specify the device id of the endpoint to retrieve, as listed by Get Endpoints.",
+          "tooltip": "Specify the deviceId of the endpoint to retrieve, as listed by Get Endpoints.",
+          "type": "text",
+          "name": "device_id",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {}
+      }
+    },
+    {
+      "operation": "get_endpoint_software",
+      "title": "Get Endpoint Software",
+      "description": "Retrieves the software inventory of a managed endpoint based on the device id you have specified.",
+      "category": "investigation",
+      "annotation": "get_endpoint_software",
+      "parameters": [
+        {
+          "title": "Device ID",
+          "description": "Specify the device id of the endpoint to retrieve the software inventory of, as listed by Get Endpoints.",
+          "tooltip": "Specify the deviceId of the endpoint to retrieve the software inventory of, as listed by Get Endpoints.",
+          "type": "text",
+          "name": "device_id",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "software": []
+        }
+      }
+    },
+    {
+      "operation": "get_endpoint_uid_tags",
+      "title": "Get Endpoint UID Tags",
+      "description": "Retrieves the UID tags of managed endpoints on FortiSASE, the ZTNA tags that tag rules match against, optionally limited to one endpoint.",
+      "category": "investigation",
+      "annotation": "get_endpoint_uid_tags",
+      "parameters": [
+        {
+          "title": "Device ID",
+          "description": "Specify the device id of the endpoint to limit the result to, as listed by Get Endpoints. Optional.",
+          "tooltip": "Specify the deviceId of the endpoint to limit the result to, as listed by Get Endpoints. Optional: leave empty for every endpoint.",
+          "type": "text",
+          "name": "device_id",
+          "required": false,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "uidTagLists": {}
+        }
+      }
+    },
+    {
+      "operation": "get_vulnerabilities",
+      "title": "Get Vulnerabilities",
+      "description": "Retrieves the vulnerabilities FortiSASE found on managed endpoints, with their title, category, severity, patch status and the endpoint count.",
+      "category": "investigation",
+      "annotation": "get_vulnerabilities",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_vulnerable_endpoints",
+      "title": "Get Vulnerable Endpoints",
+      "description": "Retrieves the endpoints affected by one vulnerability, based on the vulnerability id you have specified, as listed by Get Vulnerabilities.",
+      "category": "investigation",
+      "annotation": "get_vulnerable_endpoints",
+      "parameters": [
+        {
+          "title": "Vulnerability ID",
+          "description": "Specify the vulnerabilityId of the vulnerability to retrieve affected endpoints for, as listed by Get Vulnerabilities.",
+          "tooltip": "Specify the vulnerabilityId of the vulnerability to retrieve affected endpoints for, as listed by Get Vulnerabilities.",
+          "type": "text",
+          "name": "vulnerability_id",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "get_vpn_sessions",
+      "title": "Get VPN Sessions",
+      "description": "Retrieves the active VPN sessions on FortiSASE per PoP region: user name, remote host, duration, bytes and last login time.",
+      "category": "investigation",
+      "annotation": "get_vpn_sessions",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": [
+          {
+            "region": "",
+            "regionLabel": "",
+            "data": []
+          }
+        ]
+      }
+    },
+    {
+      "operation": "get_swg_sessions",
+      "title": "Get SWG Sessions",
+      "description": "Retrieves the active secure web gateway sessions on FortiSASE per PoP region: user name, remote host, duration, bytes and last login time.",
+      "category": "investigation",
+      "annotation": "get_swg_sessions",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": [
+          {
+            "region": "",
+            "regionLabel": "",
+            "data": []
+          }
+        ]
+      }
+    },
+    {
+      "operation": "deauth_vpn_sessions",
+      "title": "Deauthorize VPN Sessions",
+      "description": "Drops the active VPN sessions of the users you specify: the endpoint reconnects, or re-authenticates when MFA is on. The quick containment for an endpoint that cannot be quarantined.",
+      "category": "containment",
+      "annotation": "deauth_vpn_sessions",
+      "parameters": [
+        {
+          "title": "Usernames",
+          "description": "Select the users whose VPN sessions to drop.",
+          "tooltip": "Select the users whose VPN sessions to drop. Users without a session are reported as invalid and change nothing.",
+          "type": "multiselect",
+          "apiOperation": "get_user_options",
+          "name": "usernames",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "usernames": {}
+        }
+      }
+    },
+    {
+      "operation": "deauth_swg_sessions",
+      "title": "Deauthorize SWG Sessions",
+      "description": "Drops the active secure web gateway sessions of the users you specify: the next browsed page asks them to sign in again.",
+      "category": "containment",
+      "annotation": "deauth_swg_sessions",
+      "parameters": [
+        {
+          "title": "Usernames",
+          "description": "Select the users whose secure web gateway sessions to drop.",
+          "tooltip": "Select the users whose secure web gateway sessions to drop. Users without a session are reported as invalid and change nothing.",
+          "type": "multiselect",
+          "apiOperation": "get_user_options",
+          "name": "usernames",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "usernames": {}
+        }
+      }
+    },
+    {
+      "operation": "quarantine_endpoints",
+      "title": "Quarantine Endpoints",
+      "description": "Isolates managed endpoints from the network: only the resources needed for remediation stay reachable. Give the endpoint user the quarantine access code (listed by Get Endpoint) to let them into FortiClient while isolated.",
+      "category": "containment",
+      "annotation": "quarantine_endpoints",
+      "parameters": [
+        {
+          "title": "Device IDs",
+          "description": "Specify the device ids of the endpoints to quarantine, comma separated, as listed by Get Endpoints.",
+          "tooltip": "Specify the device ids of the endpoints to quarantine, comma separated, as listed by Get Endpoints (the numeric deviceId of each).",
+          "type": "text",
+          "name": "device_ids",
+          "placeholder": "e.g. 316",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200
+      }
+    },
+    {
+      "operation": "unquarantine_endpoints",
+      "title": "Unquarantine Endpoints",
+      "description": "Returns quarantined endpoints to their prior managed state. The undo of Quarantine Endpoints.",
+      "category": "remediation",
+      "annotation": "unquarantine_endpoints",
+      "parameters": [
+        {
+          "title": "Device IDs",
+          "description": "Specify the device ids of the endpoints to release from quarantine, comma separated, as listed by Get Endpoints.",
+          "tooltip": "Specify the device ids of the endpoints to release from quarantine, comma separated, as listed by Get Endpoints (the numeric deviceId of each).",
+          "type": "text",
+          "name": "device_ids",
+          "placeholder": "e.g. 316",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200
+      }
+    },
+    {
+      "operation": "get_traffic_history",
+      "title": "Get Traffic History",
+      "description": "Retrieves the traffic volume history of the PoP regions your tenant uses, per type and time period.",
+      "category": "investigation",
+      "annotation": "get_traffic_history",
+      "parameters": [
+        {
+          "title": "Traffic Type",
+          "description": "Select the traffic type to retrieve the history of. FortiSASE documents the Outbound type.",
+          "tooltip": "Select the traffic type to retrieve the history of.",
+          "type": "select",
+          "name": "traffic_type",
+          "options": [
+            "Outbound"
+          ],
+          "value": "Outbound",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Period",
+          "description": "Select the time period to retrieve the history for.",
+          "tooltip": "Select the time period to retrieve the history for.",
+          "type": "select",
+          "name": "period",
+          "options": [
+            "hour",
+            "day",
+            "week",
+            "month"
+          ],
+          "value": "hour",
+          "required": false,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "datasets": []
+        }
+      }
+    },
+    {
+      "operation": "get_spa_network_configuration",
+      "title": "Get SPA Network Configuration",
+      "description": "Retrieves the common secure private access network configuration: BGP design, AS number, SD-WAN rule state and config state.",
+      "category": "investigation",
+      "annotation": "get_spa_network_configuration",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {}
+      }
+    },
+    {
+      "operation": "get_spa_service_connections",
+      "title": "Get SPA Service Connections",
+      "description": "Retrieves the secure private access service connections (FortiGate SPA hubs) of the tenant, with their config state and tunnel configuration.",
+      "category": "investigation",
+      "annotation": "get_spa_service_connections",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "hubs": []
+      }
+    },
+    {
+      "operation": "get_spa_service_connection",
+      "title": "Get SPA Service Connection",
+      "description": "Retrieves one secure private access service connection based on the service connection id you have specified, as listed by Get SPA Service Connections.",
+      "category": "investigation",
+      "annotation": "get_spa_service_connection",
+      "parameters": [
+        {
+          "title": "Service Connection ID",
+          "description": "Specify the id of the service connection to retrieve, as listed by Get SPA Service Connections.",
+          "tooltip": "Specify the id of the service connection to retrieve, as listed by Get SPA Service Connections.",
+          "type": "text",
+          "name": "service_connection_id",
+          "placeholder": "e.g. 2f32617d-1c03-4ae7-9aa6-20027b0f5969",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {}
       }
     },
     {
@@ -482,6 +1663,108 @@
       "enabled": true,
       "output_schema": {
         "result": {}
+      }
+    },
+    {
+      "operation": "get_service_options",
+      "title": "Get Service Options",
+      "description": "Populates the service dropdown of the operations that take a service name. Hidden from the playbook palette.",
+      "category": "investigation",
+      "annotation": "get_service_options",
+      "parameters": [],
+      "visible": false,
+      "enabled": true,
+      "output_schema": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {}
+        }
+      }
+    },
+    {
+      "operation": "get_host_options",
+      "title": "Get Host Options",
+      "description": "Populates the address-object dropdown of the operations that take a host name. Hidden from the playbook palette.",
+      "category": "investigation",
+      "annotation": "get_host_options",
+      "parameters": [],
+      "visible": false,
+      "enabled": true,
+      "output_schema": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {}
+        }
+      }
+    },
+    {
+      "operation": "get_host_group_options",
+      "title": "Get Host Group Options",
+      "description": "Populates the address-group dropdown of the operations that take a host group name. Hidden from the playbook palette.",
+      "category": "investigation",
+      "annotation": "get_host_group_options",
+      "parameters": [],
+      "visible": false,
+      "enabled": true,
+      "output_schema": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {}
+        }
+      }
+    },
+    {
+      "operation": "get_user_options",
+      "title": "Get User Options",
+      "description": "Populates the user dropdown of the operations that take a user name. Hidden from the playbook palette.",
+      "category": "investigation",
+      "annotation": "get_user_options",
+      "parameters": [],
+      "visible": false,
+      "enabled": true,
+      "output_schema": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {}
+        }
+      }
+    },
+    {
+      "operation": "get_user_group_options",
+      "title": "Get User Group Options",
+      "description": "Populates the user-group dropdown of the operations that take a user group name. Hidden from the playbook palette.",
+      "category": "investigation",
+      "annotation": "get_user_group_options",
+      "parameters": [],
+      "visible": false,
+      "enabled": true,
+      "output_schema": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {}
+        }
+      }
+    },
+    {
+      "operation": "get_local_category_options",
+      "title": "Get Local Category Options",
+      "description": "Populates the local web-filter category dropdown of the operations that take a category name. Hidden from the playbook palette.",
+      "category": "investigation",
+      "annotation": "get_local_category_options",
+      "parameters": [],
+      "visible": false,
+      "enabled": true,
+      "output_schema": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {}
+        }
       }
     }
   ]

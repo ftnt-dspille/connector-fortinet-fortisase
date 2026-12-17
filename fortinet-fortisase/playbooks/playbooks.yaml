@@ -1,0 +1,584 @@
+# Fortinet FortiSASE SOC use-case playbooks.
+#
+# Build with `python3 playbooks/build.py`; do not hand-edit playbooks.json.
+#
+# These playbooks act on the connector's dedicated operations (1.0.4: address
+# groups, web-filter categories, users, sessions, endpoints). The Workshop
+# FortiSASE collection (workshop.yaml, compiled from the same build) keeps its
+# Generic API Call steps for the policy edit and stays the walkthrough for the
+# NOC automation workshop; this collection is the day-to-day SOC tooling:
+#
+# - "Block Host" is the one-click block of a single IP or domain: it creates the
+#   address object, then puts it on the blocklist group (creating the group once,
+#   keeping its other members). Safe to run again with the same inputs.
+# - "Disconnect User Sessions" drops a user's VPN and SWG sessions: the quick
+#   containment for an endpoint FortiSASE cannot quarantine.
+# - "Set User Status" disables (or re-enables) a FortiSASE user from an alert.
+# - "Enrich With Endpoint Posture" reads the managed-endpoint side of an alert's
+#   host and posts the posture as a comment on the alert.
+# - "Pull Vulnerability Alerts" turns the endpoint vulnerabilities FortiSASE
+#   reports into alerts, deduplicated by sourceId; run it by hand or on a
+#   FortiSOAR schedule.
+#
+# connectors: fortinet-fortisase
+
+collection: SOC Use-Cases - Fortinet FortiSASE
+description: >-
+  Use-case playbooks for the Fortinet FortiSASE connector: block a host on a
+  blocklist group, disconnect a user's sessions, disable or re-enable a user,
+  enrich an alert with its endpoint's FortiSASE posture, and pull the endpoint
+  vulnerabilities FortiSASE reports as alerts.
+visible: true
+tags:
+  - fortinet-fortisase
+  - Fortinet
+  - use-case
+
+playbooks:
+
+# ---------------------------------------------------------------------------
+# UC-1 The one-click block: create the address object, put it on the blocklist
+# ---------------------------------------------------------------------------
+- name: "FortiSASE - Block Host"
+  description: >-
+    Blocks one IP address or domain on FortiSASE. Creates the address object
+    (named SOAR-BLK-<value>-<date> unless a name is given), then adds it to the
+    blocklist group, creating the group once on the first block. Put that group
+    on a deny outbound policy; the playbook only fills it. Safe to run again
+    with the same inputs.
+  is_active: true
+  parameters:
+    value: string
+    host_type: string
+    group_name: string
+    host_name: string
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: false
+    button_label: FortiSASE - Block Host
+    inputVariables:
+      - {name: value, label: IP Address or Domain, type: string, dataType: text, formType: text, required: true, tooltip: "The IP address (IPv4) or domain to block, for example 203.0.113.10"}
+      - {name: host_type, label: Type, type: string, dataType: text, formType: text, required: false, tooltip: "IP Address or FQDN. Leave empty and the playbook takes FQDN for any value that is not an IPv4 address."}
+      - {name: group_name, label: Blocklist Group, type: string, dataType: text, formType: text, required: false, tooltip: "The FortiSASE address group on your deny policy. Default SOAR-Blocklist"}
+      - {name: host_name, label: Address Object Name, type: string, dataType: text, formType: text, required: false, tooltip: "Optional override of the address object name; default SOAR-BLK-<value>-<YYYYMMDD>"}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      value: "{{ vars.input.params.value | default('', true) | string | trim }}"
+      host_type: >-
+        {%- set v = vars.input.params.value | default('', true) | string | trim -%}
+        {%- if vars.input.params.host_type | default('', true) -%}
+        {{ vars.input.params.host_type }}
+        {%- elif v | regex_search('^((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$') -%}
+        IP Address
+        {%- else -%}
+        FQDN
+        {%- endif -%}
+      group_name: "{{ vars.input.params.group_name | default('SOAR-Blocklist', true) }}"
+      block_name: >-
+        {%- set given = vars.input.params.host_name | default('', true) -%}
+        {%- if given -%}
+        {{ given }}
+        {%- else -%}
+        {{ ('SOAR-BLK-' ~ (vars.value) ~ '-' ~ ('%Y%m%d' | strftime)) | truncate(79, true, '') }}
+        {%- endif -%}
+    next: Get Address
+
+  - name: Get Address
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_host
+    ignore_errors: true
+    comment: A missing address answers 404; the decision below creates it.
+    params:
+      host_name: "{{ vars.block_name }}"
+    next: Address Exists
+
+  - name: Address Exists
+    type: decision
+    conditions:
+    - display: Exists
+      when: "{{ vars.steps.Get_Address.data.data is defined and vars.steps.Get_Address.data.data | length > 0 }}"
+      next: Get Group
+    default: Which Kind
+
+  - name: Which Kind
+    type: decision
+    conditions:
+    - display: Domain
+      when: "{{ vars.host_type == 'FQDN' }}"
+      next: Create FQDN Address
+    default: Create IP Address
+
+  - name: Create IP Address
+    type: connector
+    connector: fortinet-fortisase
+    operation: create_host
+    params:
+      primaryKey: "{{ vars.block_name }}"
+      location: External
+      type: IP Mask
+      subnet: "{{ vars.value ~ '/32' }}"
+    next: Get Group
+
+  - name: Create FQDN Address
+    type: connector
+    connector: fortinet-fortisase
+    operation: create_host
+    params:
+      primaryKey: "{{ vars.block_name }}"
+      location: External
+      type: FQDN
+      fqdn: "{{ vars.value }}"
+    next: Get Group
+
+  - name: Get Group
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_host_group
+    ignore_errors: true
+    comment: A missing group answers 404; the decision below creates it once.
+    params:
+      host_group: "{{ vars.group_name }}"
+    next: Group Exists
+
+  - name: Group Exists
+    type: decision
+    conditions:
+    - display: Exists
+      when: "{{ vars.steps.Get_Group.data.data is defined and vars.steps.Get_Group.data.data | length > 0 }}"
+      next: Add To Group
+    default: Create Group
+
+  - name: Add To Group
+    type: connector
+    connector: fortinet-fortisase
+    operation: add_hosts_to_host_group
+    comment: "Idempotent: a host already in the group is left alone, the other members kept."
+    params:
+      host_group: "{{ vars.group_name }}"
+      hosts: ["{{ vars.block_name }}"]
+    next: Done
+
+  - name: Create Group
+    type: connector
+    connector: fortinet-fortisase
+    operation: create_host_group
+    params:
+      host_group: "{{ vars.group_name }}"
+      hosts: ["{{ vars.block_name }}"]
+    next: Done
+
+  - name: Done
+    type: end
+
+# ---------------------------------------------------------------------------
+# UC-2 Disconnect the user: drop the VPN and SWG sessions
+# ---------------------------------------------------------------------------
+- name: "FortiSASE - Disconnect User Sessions"
+  description: >-
+    Record action on an alert: drops the VPN and secure web gateway sessions of
+    the given FortiSASE users. The endpoint has to reconnect, and
+    re-authenticates when the user's sign-in needs it: the quick containment
+    for an endpoint FortiSASE cannot quarantine. Users without a session are
+    reported as invalid by FortiSASE and change nothing. Reads both session
+    lists first for the run log, then posts a comment on the alert with the
+    result per user.
+  is_active: true
+  parameters:
+    usernames: string
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: true
+    button_label: FortiSASE - Disconnect User Sessions
+    inputVariables:
+      - {name: usernames, label: FortiSASE Users, type: string, dataType: text, formType: textarea, required: true, tooltip: "User names, comma separated or one per line, whose sessions to drop"}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      usernames: "{{ vars.input.params.usernames | default('', true) | string }}"
+    next: Read VPN Sessions
+
+  - name: Read VPN Sessions
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_vpn_sessions
+    ignore_errors: true
+    comment: The VPN sessions before the drop, for the run log. Read-only.
+    next: Read SWG Sessions
+
+  - name: Read SWG Sessions
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_swg_sessions
+    ignore_errors: true
+    comment: The secure web gateway sessions before the drop, for the run log.
+    next: Deauth VPN
+
+  - name: Deauth VPN
+    type: connector
+    connector: fortinet-fortisase
+    operation: deauth_vpn_sessions
+    comment: The operation splits the list itself; users without a session are reported as invalid.
+    params:
+      usernames: "{{ vars.usernames }}"
+    next: Deauth SWG
+
+  - name: Deauth SWG
+    type: connector
+    connector: fortinet-fortisase
+    operation: deauth_swg_sessions
+    params:
+      usernames: "{{ vars.usernames }}"
+    next: Report
+
+  - name: Report
+    type: set_variable
+    comment: >-
+      FortiSASE answers per user: a name with no session comes back as
+      invalid, a dropped one as success or a per-portal message.
+    vars:
+      users: "{{ vars.usernames }}"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: >-
+        FortiSASE: dropping the sessions of {{ vars.users }}.
+        VPN: {{ vars.steps.Deauth_VPN.data.data.usernames | default({}, true) }}.
+        SWG: {{ vars.steps.Deauth_SWG.data.data.usernames | default({}, true) }}.
+    next: Done
+
+  - name: Done
+    type: end
+
+# ---------------------------------------------------------------------------
+# UC-3 Disable (or re-enable) the user behind the alert
+# ---------------------------------------------------------------------------
+- name: "FortiSASE - Set User Status"
+  description: >-
+    Record action on an alert: disables a FortiSASE user (they cannot sign in
+    and hold no sessions) or re-enables one, from the same playbook. Reads the
+    user first so the playbook reports clearly when the user does not exist
+    instead of failing on a 404.
+  is_active: true
+  parameters:
+    username: string
+    target_status: string
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: true
+    button_label: FortiSASE - Set User Status
+    inputVariables:
+      - {name: username, label: FortiSASE User, type: string, dataType: text, formType: text, required: true, tooltip: "The FortiSASE user to disable or enable"}
+      - {name: target_status, label: New Status, type: string, dataType: text, formType: text, required: false, tooltip: "disable (the containment) or enable (the undo). Default disable"}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      username: "{{ vars.input.params.username }}"
+      target_status: "{{ vars.input.params.target_status | default('disable', true) }}"
+    next: Get User
+
+  - name: Get User
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_user
+    ignore_errors: true
+    comment: A missing user answers 404; the decision below says so in the comment instead of failing.
+    params:
+      username: "{{ vars.username }}"
+    next: User Exists
+
+  - name: User Exists
+    type: decision
+    conditions:
+    - display: User found
+      when: "{{ vars.steps.Get_User.data.data is defined and vars.steps.Get_User.data.data | length > 0 }}"
+      next: Which Status
+    default: Report Not Found
+
+  - name: Which Status
+    type: decision
+    conditions:
+    - display: Disable
+      when: "{{ vars.target_status == 'disable' }}"
+      next: Disable User
+    default: Enable User
+
+  - name: Disable User
+    type: connector
+    connector: fortinet-fortisase
+    operation: disable_user
+    params:
+      username: "{{ vars.username }}"
+    next: Report
+
+  - name: Enable User
+    type: connector
+    connector: fortinet-fortisase
+    operation: enable_user
+    params:
+      username: "{{ vars.username }}"
+    next: Report
+
+  - name: Report
+    type: set_variable
+    vars:
+      new_status: "{{ 'disabled' if vars.target_status == 'disable' else 'enabled' }}"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: >-
+        FortiSASE: user {{ vars.username }} is now {{ vars.new_status }}.
+    next: Done
+
+  - name: Report Not Found
+    type: set_variable
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: >-
+        FortiSASE: user {{ vars.username }} was not found on this tenant;
+        nothing was changed.
+    next: Done
+
+  - name: Done
+    type: end
+
+# ---------------------------------------------------------------------------
+# UC-4 Enrich the alert with the endpoint's FortiSASE posture
+# ---------------------------------------------------------------------------
+- name: "FortiSASE - Enrich With Endpoint Posture"
+  description: >-
+    Record action on an alert: finds the FortiSASE managed endpoint for the
+    alert's host (or takes an explicit device id), and posts its posture - OS,
+    FortiClient version, addresses, management and quarantine state, last seen
+    time and UID tags - as a comment on the alert. Read-only on FortiSASE.
+  is_active: true
+  parameters:
+    device_id: string
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: true
+    button_label: FortiSASE - Enrich With Endpoint Posture
+    inputVariables:
+      - {name: device_id, label: FortiSASE Device ID, type: string, dataType: text, formType: text, required: false, tooltip: "Optional: the deviceId from Get Endpoints. Leave empty to match the alert's host."}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      device_id: "{{ vars.input.params.device_id | default('', true) | string | trim }}"
+      alert_host: "{{ vars.input.records[0].hostName | default('', true) }}"
+      match_id: ''
+    next: Device Given
+
+  - name: Device Given
+    type: decision
+    conditions:
+    - display: Device id given
+      when: "{{ vars.device_id != '' }}"
+      next: Get Endpoint
+    default: Get Endpoints
+
+  - name: Get Endpoints
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_endpoints
+    comment: "Read-only: the managed endpoints, to find the alert's host."
+    next: Match By Host
+
+  - name: Match By Host
+    type: set_variable
+    comment: >-
+      Finds the first deviceId whose host name matches the alert's hostName,
+      so an unmatched alert explains itself instead of failing.
+    vars:
+      match_id: >-
+        {{ (((vars.steps.Get_Endpoints.data.data.endpoints | default([], true)) | selectattr('host', 'equalto', vars.alert_host) | list | first | default({}, true)).deviceId | default('', true)) }}
+    next: Match Found
+
+  - name: Match Found
+    type: decision
+    conditions:
+    - display: Endpoint matches
+      when: "{{ vars.match_id != '' }}"
+      next: Get Endpoint
+    default: Report No Match
+
+  - name: Get Endpoint
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_endpoint
+    params:
+      device_id: "{{ vars.device_id if vars.device_id != '' else vars.match_id }}"
+    next: Get UID Tags
+
+  - name: Get UID Tags
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_endpoint_uid_tags
+    ignore_errors: true
+    comment: "Read-only: the endpoint's UID tags; an offline endpoint can answer empty."
+    params:
+      device_id: "{{ vars.device_id if vars.device_id != '' else vars.match_id }}"
+    next: Report
+
+  - name: Report
+    type: set_variable
+    vars:
+      tag_names: >-
+        {%- set ns = namespace(out=[]) -%}
+        {%- for k, v in (vars.steps.Get_UID_Tags.data.data.uidTagLists | default({}, true)) | dictsort -%}
+        {%- for m in v.members | default([], true) -%}
+        {%- set ns.out = ns.out + [m.tagName | default(m.tagUid)] -%}
+        {%- endfor -%}
+        {%- endfor -%}
+        {{ ns.out | unique | join(', ') }}
+      last_seen: >-
+        {%- set ls = vars.steps.Get_Endpoint.data.data.lastSeen | default('', true) -%}
+        {%- if ls is number -%}
+        {{ '%Y-%m-%d %H:%M' | strftime(second=ls) }}
+        {%- else -%}
+        {{ ls | default('unknown', true) }}
+        {%- endif -%}
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: >-
+        FortiSASE posture for endpoint {{ vars.steps.Get_Endpoint.data.data.host | default('?') }} (device
+        {{ vars.steps.Get_Endpoint.data.data.deviceId | default('?') }}): OS
+        {{ vars.steps.Get_Endpoint.data.data.osVersion | default('unknown') }}, FortiClient
+        {{ vars.steps.Get_Endpoint.data.data.fctVersion | default('unknown') }}, last seen
+        {{ vars.last_seen | default('unknown') }}, managed
+        {{ vars.steps.Get_Endpoint.data.data.isManaged | default('?') }}, quarantined
+        {{ vars.steps.Get_Endpoint.data.data.isQuarantined | default('?') }}, UID tags
+        {{ vars.tag_names | default('none') }}.
+    next: Done
+
+  - name: Report No Match
+    type: set_variable
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: >-
+        FortiSASE: no managed endpoint matches host
+        {{ vars.alert_host if vars.alert_host != '' else '(no host on the alert)' }};
+        nothing was changed.
+    next: Done
+
+  - name: Done
+    type: end
+
+# ---------------------------------------------------------------------------
+# UC-5 Scheduled pull: FortiSASE endpoint vulnerabilities as alerts
+# ---------------------------------------------------------------------------
+- name: "FortiSASE - Pull Vulnerability Alerts"
+  description: >-
+    Turns the endpoint vulnerabilities FortiSASE found into alerts, one per
+    vulnerability with the severity you choose. Each alert carries the
+    FortiSASE vulnerability id in sourceId, so a repeat run - from the schedule
+    that runs this playbook or a manual one - updates the same alert instead of
+    creating a duplicate. Use the connector's Get Vulnerable Endpoints
+    operation to list the affected endpoints of an alert's vulnerability.
+  is_active: true
+  parameters:
+    severity: string
+    max_alerts: integer
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: false
+    button_label: FortiSASE - Pull Vulnerability Alerts
+    inputVariables:
+      - {name: severity, label: Minimum Severity, type: string, dataType: text, formType: text, required: false, tooltip: "Critical (default), High, Medium, Low or Minimal. Pull only vulnerabilities at or above it."}
+      - {name: max_alerts, label: Maximum Alerts Per Run, type: integer, dataType: number, formType: integer, required: false, tooltip: "Default 10"}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      severity: "{{ vars.input.params.severity | default('Critical', true) }}"
+      max_alerts: "{{ vars.input.params.max_alerts | default(10, true) | int }}"
+    next: Get Vulnerabilities
+
+  - name: Get Vulnerabilities
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_vulnerabilities
+    comment: "Read-only: every vulnerability FortiSASE reports on managed endpoints."
+    next: Plan
+
+  - name: Plan
+    type: set_variable
+    comment: >-
+      Keeps the vulnerabilities at or above the chosen severity, capped at
+      max_alerts. FortiSASE and the FortiSOAR alert Severity picklist use the
+      same names; the result is JSON text, read back with from_json.
+    vars:
+      plan_json: >-
+        {%- set ns = namespace(out=[]) -%}
+        {%- set ranks = {'Minimal': 0, 'Low': 1, 'Medium': 2, 'High': 3, 'Critical': 4} -%}
+        {%- set wanted = ranks.get(vars.severity, 4) -%}
+        {%- for v in vars.steps.Get_Vulnerabilities.data.data | default([]) -%}
+          {%- set s = v.severity | default('', true) | string -%}
+          {%- if ranks.get(s, -1) >= wanted and ns.out | length < (vars.max_alerts | int) -%}
+            {%- set ns.out = ns.out + [{'id': v.vulnerabilityId, 'title': v.title | default('vulnerability ' ~ v.vulnerabilityId), 'severity': s, 'category': v.category | default('', true), 'patchStatus': v.patchStatus | default('', true), 'sourceId': 'FS-VULN-' ~ v.vulnerabilityId}] -%}
+          {%- endif -%}
+        {%- endfor -%}
+        {{ ns.out | toJSON }}
+    next: Anything To Pull
+
+  - name: Anything To Pull
+    type: decision
+    conditions:
+    - display: Vulnerabilities to pull
+      when: "{{ (vars.plan_json | from_json) | length > 0 }}"
+      next: Create Alerts
+    default: Summarize
+
+  - name: Create Alerts
+    type: create_record
+    module: alerts
+    ignore_errors: true
+    comment: >-
+      One alert per vulnerability, deduplicated by sourceId: a repeat run
+      updates the same row. Only name, severity and description are refreshed
+      on an existing alert; everything else an analyst set is kept.
+    is_upsert: true
+    on_conflict: update_listed
+    update_fields: [name, severity, description]
+    for_each:
+      item: "{{ (vars.plan_json | from_json) }}"
+    fields:
+      sourceId: "{{ vars.item.sourceId }}"
+      name: "[FortiSASE] {{ vars.item.title }}"
+      severity: "{{ 'Severity' | picklist(vars.item.severity) }}"
+      description: >-
+        FortiSASE endpoint vulnerability {{ vars.item.id }} ({{ vars.item.title }}),
+        severity {{ vars.item.severity }}, category {{ vars.item.category }}, patch
+        status {{ vars.item.patchStatus }}. Pulled from FortiSASE by the
+        FortiSASE - Pull Vulnerability Alerts playbook; list the affected
+        endpoints with the connector's Get Vulnerable Endpoints operation,
+        vulnerability_id {{ vars.item.id }}.
+    next: Summarize
+
+  - name: Summarize
+    type: find_record
+    module: alerts
+    filters:
+    - {field: sourceId, operator: like, value: "FS-VULN-%"}
+    limit: 200
+    next: Done
+
+  - name: Done
+    type: end

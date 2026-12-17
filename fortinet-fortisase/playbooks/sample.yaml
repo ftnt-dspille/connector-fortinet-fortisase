@@ -1,0 +1,238 @@
+# Sample playbooks for the "Fortinet FortiSASE" connector: the connector's
+# plain single-action examples, one start step and one action each. Converted
+# from the playbooks.json that shipped with 1.0.3 by `fsrpb decompile`, with
+# the Create Host example updated to the 1.0.4 label values (IP Mask /
+# Unspecified).
+#
+# Build with `python3 playbooks/build.py`; do not hand-edit playbooks.json.
+#
+# connectors: fortinet-fortisase
+
+collection: Sample - Fortinet FortiSASE - 1.0.4
+uuid: 623704ed-ab0f-4a91-8a0e-1174e5b4decf
+description: FortiSASE is a cloud-delivered security service edge (SSE) solution
+  that provides always-on secure access to private applications. This connector
+  facilitates automated operations to manage services, address objects and
+  groups, local web-filter categories, users, endpoints, sessions and policies.
+visible: true
+tags:
+- Fortinet
+- fortinet-fortisase
+playbooks:
+- name: Get Service
+  uuid: 1dcbcbd9-0db7-4ed8-9530-77db7d5efae6
+  description: Retrieves a service based on the service name you have specified.
+  tag: '#Fortinet FortiSASE'
+  tags:
+  - Fortinet
+  - fortinet-fortisase
+  is_active: false
+  trigger_step_id: start
+  steps:
+  - type: start
+    name: Start
+    module: alerts
+    route: eee19917-4098-4d9a-8aff-750671458bf5
+    requires_record: false
+    button_label: 'Fortinet FortiSASE: Get Service'
+    next: get_service
+  - type: connector
+    name: Get Service
+    config: ''
+    params:
+      service_name: HTTP
+    connector: fortinet-fortisase
+    operation: get_service
+    operationTitle: Get Service
+    display_name: Fortinet FortiSASE
+- name: Get Services List
+  uuid: dfa3eb2e-7fde-4cac-9686-f155b99ac0f4
+  description: Retrieves a list of all services.
+  tag: '#Fortinet FortiSASE'
+  tags:
+  - Fortinet
+  - fortinet-fortisase
+  is_active: false
+  trigger_step_id: start
+  steps:
+  - type: start
+    name: Start
+    module: alerts
+    route: 499aac93-cb99-4bd6-8a86-fbcb3f8cb092
+    requires_record: false
+    button_label: 'Fortinet FortiSASE: Get Services List'
+    next: get_services_list
+  - type: connector
+    name: Get Services List
+    config: ''
+    params: []
+    connector: fortinet-fortisase
+    operation: get_services
+    operationTitle: Get Services List
+    display_name: Fortinet FortiSASE
+- name: Create Service
+  uuid: 58028bf6-7bb0-4fe7-af96-60c4bad51831
+  description: Creates a new service based on the primary key, category, protocol
+    and TCP port range you have specified.
+  tag: '#Fortinet FortiSASE'
+  tags:
+  - Fortinet
+  - fortinet-fortisase
+  is_active: false
+  trigger_step_id: start
+  steps:
+  - type: start
+    name: Start
+    module: alerts
+    route: bd016167-c4b3-4d06-8229-5b584beca241
+    requires_record: false
+    button_label: 'Fortinet FortiSASE: Create Service'
+    next: create_service
+  - type: connector
+    name: Create Service
+    config: ''
+    params:
+      primaryKey: SOAR-TEST-SERVICE
+      category: General
+      protocol: TCP/UDP/SCTP
+      proxy: false
+      tcpPortrange: [{"destination": {"low": 8080}}]
+    connector: fortinet-fortisase
+    operation: create_service
+    operationTitle: Create Service
+    display_name: Fortinet FortiSASE
+- name: Delete Service
+  uuid: df9afe5a-ac72-4549-8532-1cc3e100b0d6
+  description: Deletes a service based on the primary key you have specified.
+  tag: '#Fortinet FortiSASE'
+  tags:
+  - Fortinet
+  - fortinet-fortisase
+  is_active: false
+  trigger_step_id: start
+  steps:
+  - type: start
+    name: Start
+    module: alerts
+    route: 5c30114b-c5fb-48a2-b934-d27b09504c33
+    requires_record: false
+    button_label: 'Fortinet FortiSASE: Delete Service'
+    next: delete_service
+  - type: connector
+    name: Delete Service
+    config: ''
+    params:
+      primaryKey: SOAR-TEST-SERVICE
+    connector: fortinet-fortisase
+    operation: delete_service
+    operationTitle: Delete Service
+    display_name: Fortinet FortiSASE
+- name: Get Host
+  uuid: 4ae26c43-e2bf-4d75-b662-7374ef3ea1b0
+  description: Retrieves a host based on the host name you have specified.
+  tag: '#Fortinet FortiSASE'
+  tags:
+  - Fortinet
+  - fortinet-fortisase
+  is_active: false
+  trigger_step_id: start
+  steps:
+  - type: start
+    name: Start
+    module: alerts
+    route: 862f8e20-2317-4e42-9667-02faa912fb0a
+    requires_record: false
+    button_label: 'Fortinet FortiSASE: Get Host'
+    next: get_host
+  - type: connector
+    name: Get Host
+    config: ''
+    params:
+      host_name: all
+    connector: fortinet-fortisase
+    operation: get_host
+    operationTitle: Get Host
+    display_name: Fortinet FortiSASE
+- name: Create Host
+  uuid: 435c08ca-c58e-4147-afa4-855436ae14bf
+  description: Creates a new host based on the host name, type and location you have
+    specified.
+  tag: '#Fortinet FortiSASE'
+  tags:
+  - Fortinet
+  - fortinet-fortisase
+  is_active: false
+  trigger_step_id: start
+  steps:
+  - type: start
+    name: Start
+    module: alerts
+    route: 814cdf3d-ea4a-4187-b0b1-13284a9df556
+    requires_record: false
+    button_label: 'Fortinet FortiSASE: Create Host'
+    next: create_host
+  - type: connector
+    name: Create Host
+    config: ''
+    params:
+      primaryKey: SOAR-TEST-HOST
+      type: IP Mask
+      location: Unspecified
+      subnet: 203.0.113.10/32
+    connector: fortinet-fortisase
+    operation: create_host
+    operationTitle: Create Host
+    display_name: Fortinet FortiSASE
+- name: Delete Host
+  uuid: bcb80f7c-71a1-479d-a4e5-5ddb923ede32
+  description: Deletes a host based on the primary key you have specified.
+  tag: '#Fortinet FortiSASE'
+  tags:
+  - Fortinet
+  - fortinet-fortisase
+  is_active: false
+  trigger_step_id: start
+  steps:
+  - type: start
+    name: Start
+    module: alerts
+    route: 55f17a7a-f738-4f95-ad5e-09bc207d4bf6
+    requires_record: false
+    button_label: 'Fortinet FortiSASE: Delete Host'
+    next: delete_host
+  - type: connector
+    name: Delete Host
+    config: ''
+    params:
+      primaryKey: SOAR-TEST-HOST
+    connector: fortinet-fortisase
+    operation: delete_host
+    operationTitle: Delete Host
+    display_name: Fortinet FortiSASE
+- name: Generic API Call
+  uuid: 6e280077-82f4-4758-9581-5247bc916c73
+  description: Make a generic API call to Fortinet FortiSASE
+  tag: '#Fortinet FortiSASE'
+  tags:
+  - Fortinet
+  - fortinet-fortisase
+  is_active: false
+  trigger_step_id: start
+  steps:
+  - type: start
+    name: Start
+    module: alerts
+    route: 1a78ced8-d053-4de8-aa1b-4d39df89a9ce
+    requires_record: false
+    button_label: 'Fortinet FortiSASE: Generic API Call'
+    next: generic_api_call
+  - type: connector
+    name: Generic API Call
+    config: ''
+    params:
+      method: GET
+      endpoint: "/resource-api/v2/security/services"
+    connector: fortinet-fortisase
+    operation: generic_api_call
+    operationTitle: Generic API Call
+    display_name: Fortinet FortiSASE

@@ -17,5 +17,9 @@ inputs. Blocks are named `SOAR-BLK-<value>-<YYYYMMDD>`, which is how the expiry 
 
 Walkthrough with screenshots: the FortiSASE lab in the FortiSOAR NOC automation workshop.
 
-The same five playbooks ship inside the connector package as the **Workshop FortiSASE** collection in
-`fortinet-fortisase/playbooks/playbooks.json`. The JSON here is the importable export.
+The same five playbooks ship inside the connector package as the **Workshop FortiSASE** collection built by
+`fortinet-fortisase/playbooks/build.py` (source: `playbooks/workshop.yaml`). The shipped copy uses the
+connector's first-class operations from 1.0.4 wherever one is an exact equivalent; only the outbound-policy
+edit stays on **Generic API Call**. This copy keeps every step on **Generic API Call**, which is what the
+workshop teaches. `fortisase-address-to-policy.json` is its compiled importable export; the JSON in
+`fortinet-fortisase/playbooks/` is compiled from the YAML sources, not this file.
