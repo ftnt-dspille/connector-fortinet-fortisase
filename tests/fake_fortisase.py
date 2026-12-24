@@ -79,7 +79,7 @@ ENDPOINTS = {"endpoints": [
      "isManaged": True, "isQuarantined": 0, "lastSeen": "2026-12-17T00:51:25",
      "ipAddr": "203.0.113.11", "name": "Laptop Two", "sn": "FCT102"}]}
 
-SINGLE_ENDPOINT = {"deviceId": 101, "host": "laptop-one", "osVersion": "Windows 11",
+SINGLE_ENDPOINT = {"deviceId": 101, "uid": "0101", "host": "laptop-one", "osVersion": "Windows 11",
                    "fctVersion": "7.4.7", "isManaged": True, "isQuarantined": 0,
                    "lastSeen": "2026-12-17T00:51:25", "ipAddr": "203.0.113.10"}
 

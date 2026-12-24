@@ -13,6 +13,7 @@ FortiSASE is a cloud-delivered security service edge (SSE) solution that provide
 |---|---|---|---|
 | `server` | Server URL | text | yes |
 | `auth_method` | Authentication Method | select | yes |
+| `auth_server` | Sign-in Server (override), with Username/Password; leave empty for FortiCloud | text | no |
 | `verify_ssl` | Verify SSL | checkbox | no |
 
 Reads need a FortiSASE API user with read access; the containment operations

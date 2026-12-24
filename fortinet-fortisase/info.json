@@ -68,6 +68,17 @@
               "name": "client_id",
               "description": "Client to access the Fortinet FortiSASE server to which you will connect and perform the automated operations.",
               "tooltip": "Client ID to access the Fortinet FortiSASE server to which you will connect and perform the automated operations."
+            },
+            {
+              "title": "Sign-in Server (override)",
+              "required": false,
+              "editable": true,
+              "visible": true,
+              "type": "text",
+              "name": "auth_server",
+              "value": "",
+              "description": "Leave empty to sign in at FortiCloud (customerapiauth.fortinet.com). Set only for a proxy or test server.",
+              "tooltip": "Leave empty to sign in at FortiCloud (customerapiauth.fortinet.com). Set only for a proxy or test server."
             }
           ],
           "Token": [
@@ -792,8 +803,8 @@
         },
         {
           "title": "Threat Weight",
-          "description": "Specify the new FortiGuard threat weight of the category. Leave empty to keep the current weight.",
-          "tooltip": "Specify the new FortiGuard threat weight of the category, for example low, medium, high, critical. Leave empty to keep the current weight.",
+          "description": "Specify the FortiGuard threat weight of the category. FortiSASE requires one on every write and does not show the current one, so leave empty only when it is low.",
+          "tooltip": "Specify the FortiGuard threat weight of the category. FortiSASE requires one on every write and does not show the current one, so leave empty only when it is low.",
           "type": "text",
           "name": "threat_weight",
           "required": false,
@@ -834,6 +845,16 @@
           "required": true,
           "visible": true,
           "editable": true
+        },
+        {
+          "title": "Threat Weight",
+          "description": "Specify the FortiGuard threat weight of the category. FortiSASE requires one on every write and does not show the current one, so leave empty only when it is low.",
+          "tooltip": "Specify the FortiGuard threat weight of the category. FortiSASE requires one on every write and does not show the current one, so leave empty only when it is low.",
+          "type": "text",
+          "name": "threat_weight",
+          "required": false,
+          "visible": true,
+          "editable": true
         }
       ],
       "enabled": true,
@@ -868,6 +889,16 @@
           "type": "textarea",
           "name": "urls",
           "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Threat Weight",
+          "description": "Specify the FortiGuard threat weight of the category. FortiSASE requires one on every write and does not show the current one, so leave empty only when it is low.",
+          "tooltip": "Specify the FortiGuard threat weight of the category. FortiSASE requires one on every write and does not show the current one, so leave empty only when it is low.",
+          "type": "text",
+          "name": "threat_weight",
+          "required": false,
           "visible": true,
           "editable": true
         }

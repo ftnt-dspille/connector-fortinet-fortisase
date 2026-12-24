@@ -140,9 +140,11 @@ def test_endpoints_read_returns_the_full_list(fake):
     assert result["data"]["endpoints"][0]["deviceId"] == 101
 
 
-def test_uid_tags_device_filter_is_a_query_param(fake):
+def test_uid_tags_are_filtered_by_the_uid_of_the_device(fake):
     get_endpoint_uid_tags(CONFIG, {"device_id": "101"})
-    assert fake.capture[-1]["query"] == {"deviceId": "101"}
+    assert fake.capture[-1]["query"] == {"uid-list": "0101"}
+    with pytest.raises(ConnectorError, match="999"):  # never the tags of every endpoint for one that is not there
+        get_endpoint_uid_tags(CONFIG, {"device_id": "999"})
     get_endpoint_uid_tags(CONFIG, {})
     assert fake.capture[-1]["query"] == {}
 
@@ -254,7 +256,7 @@ def test_local_category_add_and_remove_urls(fake):
     body = fake.capture[-1]["data"]
     assert body["urls"] == ["https://a.example.test", "b.example.test", "https://c.example.test"]
     assert "$meta" not in body
-    assert body["threatWeight"] == "low"  # preserved from the read when not given
+    assert body["threatWeight"] == "low"
     assert result["added_urls"] == ["b.example.test", "https://c.example.test"]
 
     # the category as the add left it
@@ -280,6 +282,31 @@ def test_local_category_write_defaults_the_threat_weight(fake):
     update_fortiguard_local_category(CONFIG, {"category": "thin",
                                               "urls": "x.example.test"})
     assert fake.capture[-1]["data"]["threatWeight"] == "low"
+
+
+@pytest.mark.parametrize("operation", [update_fortiguard_local_category, add_urls_to_fortiguard_local_category,
+                                       remove_urls_from_fortiguard_local_category])
+def test_local_category_write_takes_the_threat_weight_and_says_which_one_it_wrote(fake, operation):
+    fake.add("GET", PORTAL + "/resource-api/v2/security/fortiguard-local-categories/thin",
+             {"code": 200, "data": [{"primaryKey": "thin", "urls": []}]})
+    fake.add("PUT", PORTAL + "/resource-api/v2/security/fortiguard-local-categories/thin", {"code": 200})
+    out = operation(CONFIG, {"category": "thin", "urls": "x.example.test", "threat_weight": "high"})
+    assert fake.capture[-1]["data"]["threatWeight"] == "high" == out["threat_weight"] and "threat_weight_note" not in out
+    fake.add("PUT", PORTAL + "/resource-api/v2/security/fortiguard-local-categories/thin", {"code": 200})
+    out = operation(CONFIG, {"category": "thin", "urls": "x.example.test"})
+    assert out["threat_weight"] == "low" and "does not return" in out["threat_weight_note"]
+
+
+@pytest.mark.parametrize("value,host", [(None, "https://customerapiauth.fortinet.com"), ("", "https://customerapiauth.fortinet.com"),
+                                        ("https://proxy.example.com/sase/", "https://proxy.example.com/sase"), ("proxy.example.com", "https://proxy.example.com")])
+def test_the_sign_in_server_can_be_set_and_the_password_is_not_logged(fake, monkeypatch, value, host):
+    lines = []
+    monkeypatch.setattr(_auth_mod, "logger", type("L", (), {n: staticmethod(lambda *a, **k: lines.append(str(a))) for n in ("debug", "info", "error", "warning")}))
+    fake.add("POST", host + "/api/v1/oauth/token/", {"access_token": "t"})
+    config = {**CONFIG, "auth_method": "Username/Password", "username": "u", "password": "not-in-the-log", "client_id": "c", "auth_server": value}
+    assert _auth_mod.FortiSASE(config)._get_auth_token() == "Bearer t"
+    assert fake.capture[-1]["url"] == host + "/api/v1/oauth/token/"
+    assert "not-in-the-log" not in "".join(lines)
 
 
 # --- services and policies: json-typed parameters ------------------------

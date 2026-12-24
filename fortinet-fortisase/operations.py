@@ -298,11 +298,25 @@ def _local_category_record(co, category):
     if response.get('code') == 404 or not rows:
         raise ConnectorError(f"Local web-filter category '{category}' was not found on FortiSASE")
     record = {k: v for k, v in rows[0].items() if k != '$meta'}
-    # The API requires threatWeight on every write but does not always return it on a
-    # read: without it the whole PUT body is rejected.
-    if not record.get('threatWeight'):
-        record['threatWeight'] = 'low'
     return record
+
+
+def _put_local_category(co, category, record, params):
+    """Write a local category back. The API requires threatWeight on every write but does not return it on a
+    read, so the current weight cannot be kept unless the caller names it. The answer says which weight was written."""
+    weight, known = params.get('threat_weight') or record.get('threatWeight'), True
+    if not weight:
+        weight, known = 'low', False
+    response = co.make_rest_call(
+        f"/resource-api/v2/security/fortiguard-local-categories/{_quote(category)}", 'PUT',
+        data=json.dumps({**record, 'threatWeight': weight}))
+    if isinstance(response, dict):
+        response['threat_weight'] = weight
+        if not known:
+            logger.warning("No threat weight given for a local category and FortiSASE does not return it: set to low")
+            response['threat_weight_note'] = ("FortiSASE does not return the current threat weight, so it was set to low. "
+                                              "Give Threat Weight to keep another one.")
+    return response
 
 
 def create_fortiguard_local_category(config, params):
@@ -319,18 +333,13 @@ def create_fortiguard_local_category(config, params):
 
 def update_fortiguard_local_category(config, params):
     """Read-modify-write of the whole category: the URL list given replaces the
-    current one (empty keeps it), the threat weight is preserved from the read when
-    not given."""
+    current one (empty keeps it)."""
     category = _require(params, 'category', 'update_fortiguard_local_category')
     co = FortiSASE(config)
     record = _local_category_record(co, category)
-    if params.get('threat_weight'):
-        record['threatWeight'] = params.get('threat_weight')
     if params.get('urls'):
         record['urls'] = as_list(params.get('urls'))
-    return co.make_rest_call(
-        f"/resource-api/v2/security/fortiguard-local-categories/{_quote(category)}", 'PUT',
-        data=json.dumps(record))
+    return _put_local_category(co, category, record, params)
 
 
 def add_urls_to_fortiguard_local_category(config, params):
@@ -342,9 +351,7 @@ def add_urls_to_fortiguard_local_category(config, params):
     current = [str(u) for u in record.get('urls', []) or []]
     added = [u for u in urls if u not in current]
     record['urls'] = current + added
-    response = co.make_rest_call(
-        f"/resource-api/v2/security/fortiguard-local-categories/{_quote(category)}", 'PUT',
-        data=json.dumps(record))
+    response = _put_local_category(co, category, record, params)
     if isinstance(response, dict):
         response['added_urls'] = added
     return response
@@ -358,9 +365,7 @@ def remove_urls_from_fortiguard_local_category(config, params):
     record = _local_category_record(co, category)
     removed = [str(u) for u in record.get('urls', []) or [] if str(u) in urls]
     record['urls'] = [str(u) for u in record.get('urls', []) or [] if str(u) not in urls]
-    response = co.make_rest_call(
-        f"/resource-api/v2/security/fortiguard-local-categories/{_quote(category)}", 'PUT',
-        data=json.dumps(record))
+    response = _put_local_category(co, category, record, params)
     if isinstance(response, dict):
         response['removed_urls'] = removed
     return response
@@ -538,8 +543,14 @@ def get_endpoint_software(config, params):
 def get_endpoint_uid_tags(config, params=None):
     co = FortiSASE(config)
     query = None
-    if params and params.get('device_id'):
-        query = {'deviceId': params.get('device_id')}
+    device_id = (params or {}).get('device_id')
+    if device_id:
+        # The API filters by the endpoint's uid, not by its device id.
+        endpoint = _get(co, f"/monitor-api/v1/endpoints/details/{_quote(device_id)}").get('data')
+        uid = endpoint.get('uid') if isinstance(endpoint, dict) else None
+        if not uid:
+            raise ConnectorError(f"Endpoint '{device_id}' was not found on FortiSASE, or it has no uid")
+        query = {'uid-list': uid}
     return co.make_rest_call("/monitor-api/v1/endpoints/uid-tags", 'GET', params=query)
 
 

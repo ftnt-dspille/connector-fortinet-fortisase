@@ -10,6 +10,7 @@ import requests
 from connectors.core.connector import get_logger, ConnectorError
 
 logger = get_logger('fortinet-fortisase')
+DEFAULT_SIGN_IN_SERVER = 'https://customerapiauth.fortinet.com'
 
 
 class FortiSASE:
@@ -23,6 +24,9 @@ class FortiSASE:
         self.host = config.get("server")
         if not self.host.startswith('https://'):
             self.host = f"https://{self.host}"
+        self.sign_in_server = (config.get("auth_server") or '').strip().rstrip('/') or DEFAULT_SIGN_IN_SERVER
+        if '://' not in self.sign_in_server:
+            self.sign_in_server = f"https://{self.sign_in_server}"
         self._auth_token = None
 
     def _generate_token(self):
@@ -42,8 +46,7 @@ class FortiSASE:
                 "client_id": self.client_id,
                 "grant_type": "password"
             }
-            logger.debug(f"Payload: {data}")
-            endpoint = 'https://customerapiauth.fortinet.com/api/v1/oauth/token/'
+            endpoint = f'{self.sign_in_server}/api/v1/oauth/token/'
             logger.debug(f"Endpoint: {endpoint}")
             response = requests.post(endpoint, data=json.dumps(data), headers=headers, verify=self.verify_ssl,
                                      timeout=60)
