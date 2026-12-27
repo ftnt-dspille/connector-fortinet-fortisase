@@ -8,7 +8,7 @@
 #
 # connectors: fortinet-fortisase
 
-collection: Sample - Fortinet FortiSASE - 1.0.4
+collection: Sample - Fortinet FortiSASE - 1.0.5
 uuid: 623704ed-ab0f-4a91-8a0e-1174e5b4decf
 description: FortiSASE is a cloud-delivered security service edge (SSE) solution
   that provides always-on secure access to private applications. This connector

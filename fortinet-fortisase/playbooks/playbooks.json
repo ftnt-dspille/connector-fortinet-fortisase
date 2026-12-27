@@ -2,7 +2,7 @@
   "data": [
     {
       "@type": "WorkflowCollection",
-      "name": "Sample - Fortinet FortiSASE - 1.0.4",
+      "name": "Sample - Fortinet FortiSASE - 1.0.5",
       "description": "FortiSASE is a cloud-delivered security service edge (SSE) solution that provides always-on secure access to private applications. This connector facilitates automated operations to manage services, address objects and groups, local web-filter categories, users, endpoints, sessions and policies.",
       "visible": true,
       "image": null,
@@ -88,7 +88,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "get_service",
                 "operationTitle": "Get Service",
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -195,7 +195,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "get_services",
                 "operationTitle": "Get Services List",
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -314,7 +314,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "create_service",
                 "operationTitle": "Create Service",
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -423,7 +423,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "delete_service",
                 "operationTitle": "Delete Service",
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -532,7 +532,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "get_host",
                 "operationTitle": "Get Host",
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -644,7 +644,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "create_host",
                 "operationTitle": "Create Host",
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -753,7 +753,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "delete_host",
                 "operationTitle": "Delete Host",
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -863,7 +863,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "generic_api_call",
                 "operationTitle": "Generic API Call",
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -1046,7 +1046,7 @@
                 "params": {
                   "host_name": "{{ vars.address_name }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Host",
                 "step_variables": [],
@@ -1100,7 +1100,7 @@
                   "type": "IP Mask",
                   "subnet": "{{ vars.subnet }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host",
                 "step_variables": [],
@@ -1125,7 +1125,7 @@
                 "params": {
                   "host_group": "{{ vars.group_name }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Host Group",
                 "step_variables": [],
@@ -1179,7 +1179,7 @@
                     "{{ vars.address_name }}"
                   ]
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host Group",
                 "step_variables": [],
@@ -1206,7 +1206,7 @@
                     "{{ vars.address_name }}"
                   ]
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Add Hosts To Host Group",
                 "step_variables": [],
@@ -1231,7 +1231,7 @@
                   "method": "GET",
                   "endpoint": "/resource-api/v2/security/outbound-policies/{{ vars.policy_name }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Generic API Call",
                 "step_variables": [],
@@ -1284,7 +1284,7 @@
                   "endpoint": "/resource-api/v2/security/outbound-policies/{{ vars.policy_name }}",
                   "data": "{{ vars.steps.Get_Policy.data.data[0] | combine({'destinations': (vars.steps.Get_Policy.data.data[0].destinations | default([])) + [{'primaryKey': vars.group_name, 'datasource': 'network/host-groups'}]}) }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Generic API Call",
                 "step_variables": [],
@@ -1689,7 +1689,7 @@
                 "params": {
                   "host_group": "{{ vars.group_name }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Host Group",
                 "step_variables": [],
@@ -1743,7 +1743,7 @@
                     "{{ vars.address_name }}"
                   ]
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Remove Hosts From Host Group",
                 "step_variables": [],
@@ -1795,7 +1795,7 @@
                 "params": {
                   "primaryKey": "{{ vars.address_name }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Delete Host",
                 "step_variables": [],
@@ -2127,7 +2127,7 @@
                 "params": {
                   "host_group": "{{ vars.group_name }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Host Group",
                 "step_variables": [],
@@ -2197,7 +2197,7 @@
                   "type": "IP Mask",
                   "subnet": "{{ vars.item.body.subnet }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host",
                 "step_variables": [],
@@ -2230,7 +2230,7 @@
                   "type": "FQDN",
                   "fqdn": "{{ vars.item.body.fqdn }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host",
                 "step_variables": [],
@@ -2287,7 +2287,7 @@
                   "host_group": "{{ vars.group_name }}",
                   "hosts": "{{ (vars.plan_json | from_json).add | map(attribute='name') | list }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Add Hosts To Host Group",
                 "step_variables": [],
@@ -2312,7 +2312,7 @@
                   "host_group": "{{ vars.group_name }}",
                   "hosts": "{{ (vars.plan_json | from_json).add | map(attribute='name') | list }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host Group",
                 "step_variables": [],
@@ -2718,7 +2718,7 @@
                 "params": {
                   "host_group": "{{ vars.group_name }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Host Group",
                 "step_variables": [],
@@ -2784,7 +2784,7 @@
                   "host_group": "{{ vars.group_name }}",
                   "hosts": "{{ (vars.plan_json | from_json).expired }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Remove Hosts From Host Group",
                 "step_variables": [],
@@ -2809,7 +2809,7 @@
                 "params": {
                   "primaryKey": "{{ vars.item }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Delete Host",
                 "step_variables": [],
@@ -3061,7 +3061,7 @@
               "arguments": {
                 "connector": "fortinet-fortisase",
                 "operation": "get_outbound_policies",
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Outbound Policies",
                 "step_variables": [],
@@ -3082,7 +3082,7 @@
               "arguments": {
                 "connector": "fortinet-fortisase",
                 "operation": "get_hosts",
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Hosts List",
                 "step_variables": [],
@@ -3357,7 +3357,7 @@
                 "params": {
                   "host_name": "{{ vars.block_name }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Host",
                 "step_variables": [],
@@ -3438,7 +3438,7 @@
                   "type": "IP Mask",
                   "subnet": "{{ vars.value ~ '/32' }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host",
                 "step_variables": [],
@@ -3465,7 +3465,7 @@
                   "type": "FQDN",
                   "fqdn": "{{ vars.value }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host",
                 "step_variables": [],
@@ -3490,7 +3490,7 @@
                 "params": {
                   "host_group": "{{ vars.group_name }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Host Group",
                 "step_variables": [],
@@ -3544,7 +3544,7 @@
                     "{{ vars.block_name }}"
                   ]
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Add Hosts To Host Group",
                 "step_variables": [],
@@ -3571,7 +3571,7 @@
                     "{{ vars.block_name }}"
                   ]
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host Group",
                 "step_variables": [],
@@ -3907,7 +3907,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "get_vpn_sessions",
                 "ignore_errors": true,
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get VPN Sessions",
                 "step_variables": [],
@@ -3929,7 +3929,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "get_swg_sessions",
                 "ignore_errors": true,
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get SWG Sessions",
                 "step_variables": [],
@@ -3953,7 +3953,7 @@
                 "params": {
                   "usernames": "{{ vars.usernames }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Deauthorize VPN Sessions",
                 "step_variables": [],
@@ -3977,7 +3977,7 @@
                 "params": {
                   "usernames": "{{ vars.usernames }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Deauthorize SWG Sessions",
                 "step_variables": [],
@@ -4296,7 +4296,7 @@
                 "params": {
                   "username": "{{ vars.username }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get User",
                 "step_variables": [],
@@ -4374,7 +4374,7 @@
                 "params": {
                   "username": "{{ vars.username }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Disable User",
                 "step_variables": [],
@@ -4398,7 +4398,7 @@
                 "params": {
                   "username": "{{ vars.username }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Enable User",
                 "step_variables": [],
@@ -4739,7 +4739,7 @@
               "arguments": {
                 "connector": "fortinet-fortisase",
                 "operation": "get_endpoints",
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Endpoints",
                 "step_variables": [],
@@ -4804,7 +4804,7 @@
                 "params": {
                   "device_id": "{{ vars.device_id if vars.device_id != '' else vars.match_id }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Endpoint",
                 "step_variables": [],
@@ -4829,7 +4829,7 @@
                 "params": {
                   "device_id": "{{ vars.device_id if vars.device_id != '' else vars.match_id }}"
                 },
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Endpoint UID Tags",
                 "step_variables": [],
@@ -5198,7 +5198,7 @@
               "arguments": {
                 "connector": "fortinet-fortisase",
                 "operation": "get_vulnerabilities",
-                "version": "1.0.4",
+                "version": "1.0.5",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Vulnerabilities",
                 "step_variables": [],
