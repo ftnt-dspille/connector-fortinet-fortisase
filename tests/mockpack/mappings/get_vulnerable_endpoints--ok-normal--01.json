@@ -1,0 +1,54 @@
+{
+  "name": "get_vulnerable_endpoints ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/monitor-api/v1/endpoints/vulnerabilities/6866/endpoints"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "clientUserId": 674,
+          "uid": "bfeed14964d65a1688a7f4aea22b6e0a",
+          "host": "host-8cfcb7b3",
+          "osVersion": "Microsoft Windows 10 , 64-bit (build 19045)",
+          "lastSeen": 83710,
+          "scanTime": 63815,
+          "detectedPaths": [
+            "text-571b8960"
+          ],
+          "registryPaths": [],
+          "username": "user-439577f2",
+          "avatar": "text-85e86297"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_vulnerable_endpoints",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_vulnerable_endpoints--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

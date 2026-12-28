@@ -1,0 +1,41 @@
+{
+  "name": "create_host_group ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/resource-api/v2/network/host-groups"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "primaryKey": "id-9051c04dc2ed"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_host_group",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"primaryKey\":\"id-9051c04dc2ed\",\"members\":[{\"primaryKey\":\"id-d5d14c43f4df\",\"datasource\":\"text-a5f8cb2b\"}]}"
+      }
+    }
+  },
+  "scenarioName": "create_host_group--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

@@ -1,0 +1,52 @@
+{
+  "name": "get_user ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/auth/users/id-8826685ea12f"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "primaryKey": "id-8826685ea12f",
+          "authType": "text-79938cec",
+          "status": "enable",
+          "email": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-8826685ea12f"
+          },
+          "password": "REDACTED"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_user",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_user--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

@@ -1,0 +1,52 @@
+{
+  "name": "get_host ok-02 step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/network/hosts/id-d5d14c43f4df"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.81/32",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-d5d14c43f4df",
+            "uuid": "607ddb30-00da-5b30-9dc8-700869b627cb"
+          },
+          "primaryKey": "id-d5d14c43f4df"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_host",
+      "case": "ok-02",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_host--ok-02",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

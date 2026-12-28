@@ -1,0 +1,571 @@
+{
+  "name": "get_ztna_tag_rules ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/v1/oauth/token/"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "access_token": "REDACTED",
+      "expires_in": 3660,
+      "token_type": "Bearer",
+      "scope": "read write",
+      "refresh_token": "REDACTED",
+      "message": "successfully authenticated",
+      "status": "success"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_ztna_tag_rules",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"username\":\"user-45eead4f\",\"password\":\"REDACTED\",\"client_id\":\"id-9945bc3cd7d3\",\"grant_type\":\"password\"}"
+      },
+      "case_meta": {
+        "config": {
+          "server": "https://h2c9a0bf7.example.com",
+          "auth_method": "Username/Password",
+          "username": "user-45eead4f",
+          "password": "REDACTED",
+          "client_id": "id-9945bc3cd7d3",
+          "verify_ssl": true
+        },
+        "params": {},
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "code": 200,
+          "data": [
+            {
+              "primaryKey": "id-ebbc611b1055",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "7"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-8dc6a52ec422",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "54"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-60e2d7773cc1",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "16"
+              },
+              "description": "text-ac8e7540"
+            },
+            {
+              "primaryKey": "id-b7743e39957e",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "27"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-0620ac195c49",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "67"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-dfef18a6ff0a",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "72"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-86a5261df9d4",
+              "status": "enable",
+              "comments": "text-18138bce",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "47"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-6d5e1907281d",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "66"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-ab94a34d09be",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "15"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-f78c7f6f6315",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "91"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-6bac09944fe1",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "38"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-9d08b346e5c1",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "13"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-2e70f2ea9913",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "51"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-b301155f5861",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "48"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-f76e45f70cdc",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "21"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-e34e786720af",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "13"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-60eb6ca28f1c",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "36"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-c88b8aece074",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "25"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-e760870e0563",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "48"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-26978d09bb7c",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "56"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-a9338657f466",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "16"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-b555d0941762",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "27"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-c948332a42f5",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "22"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-9a892bd6e825",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "59"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-b2d654fe6e53",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "53"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-3a5b69f17d84",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "15"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-ec5088febf44",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "15"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-90ffe557e99d",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "25"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-a4646e70c117",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "12"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-69400bbf5fe2",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "50"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-2a3ed6386f56",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "82"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-c362c52f6cf1",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "737"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-d0417f9a96b4",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "890"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-8c2a0695b952",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "230"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-bf17d21ad87a",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "988"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-b39fb687690b",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "128"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-e80a190fa7cc",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "862"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-331b51076d9a",
+              "status": "enable",
+              "comments": "text-0e5c8787",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "566"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-45518bb8a2e3",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "323"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-89fd6d06b030",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "104"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-46907a4fa751",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "513"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-80f86600252d",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "636"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-8093941d2280",
+              "status": "disable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "622"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-40d37bbd280e",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "340"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-8af77cc1edec",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "433"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-314e2690c91f",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "963"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-90ab3017f873",
+              "status": "enable",
+              "comments": "text-90767dd8",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "342"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-0f92eb2dec3b",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "576"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-9e664bf952e9",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "508"
+              },
+              "description": ""
+            },
+            {
+              "primaryKey": "id-3734f5ad9877",
+              "status": "enable",
+              "comments": "",
+              "$meta": {
+                "static": false,
+                "secondaryKey": "511"
+              },
+              "description": ""
+            }
+          ]
+        },
+        "error": null,
+        "result_truncated": [
+          {
+            "path": "$.data",
+            "kept": 50,
+            "total": 103
+          }
+        ]
+      }
+    }
+  },
+  "scenarioName": "get_ztna_tag_rules--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

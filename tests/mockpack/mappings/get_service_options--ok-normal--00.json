@@ -1,0 +1,118 @@
+{
+  "name": "get_service_options ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/v1/oauth/token/"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "access_token": "REDACTED",
+      "expires_in": 3660,
+      "token_type": "Bearer",
+      "scope": "read write",
+      "refresh_token": "REDACTED",
+      "message": "successfully authenticated",
+      "status": "success"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_service_options",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"username\":\"user-45eead4f\",\"password\":\"REDACTED\",\"client_id\":\"id-9945bc3cd7d3\",\"grant_type\":\"password\"}"
+      },
+      "case_meta": {
+        "config": {
+          "server": "https://h2c9a0bf7.example.com",
+          "auth_method": "Username/Password",
+          "username": "user-45eead4f",
+          "password": "REDACTED",
+          "client_id": "id-9945bc3cd7d3",
+          "verify_ssl": true
+        },
+        "params": {},
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": [
+          "text-894b5310",
+          "text-d132d044",
+          "text-3e20ac7d",
+          "ALL",
+          "text-d81c1aa2",
+          "text-9f5f51cd",
+          "text-2ec9033d",
+          "text-936a08ff",
+          "text-0d7f6068",
+          "text-6a2e67f2",
+          "text-03a08527",
+          "text-ae844f07",
+          "text-7b35286d",
+          "text-7fd37929",
+          "text-4bb8beff",
+          "DNS",
+          "text-c36b9848",
+          "text-3a234d18",
+          "text-9b5a6e1a",
+          "text-cf017309",
+          "text-ebdc95aa",
+          "text-2d79e30a",
+          "text-5c322c7f",
+          "text-8ac31715",
+          "HTTP",
+          "HTTPS",
+          "text-54b612d8",
+          "text-f6e9119e",
+          "text-e58e3a30",
+          "text-087f056d",
+          "text-d31e2290",
+          "text-911e3c5e",
+          "text-8e49d7aa",
+          "text-19394af3",
+          "text-9d1abe1b",
+          "LDAP",
+          "text-9541ae5a",
+          "text-bf129aa7",
+          "text-3d35f8b9",
+          "text-850d8b34",
+          "text-31909f50",
+          "text-900b1488",
+          "text-f9e782b9",
+          "text-ea24c9a5",
+          "text-1fbb04f8",
+          "NONE",
+          "text-e554642c",
+          "text-b4042d2e",
+          "text-2dcc3dc2",
+          "text-0baf5405"
+        ],
+        "error": null,
+        "result_truncated": [
+          {
+            "path": "$",
+            "kept": 50,
+            "total": 99
+          }
+        ]
+      }
+    }
+  },
+  "scenarioName": "get_service_options--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "create_fortiguard_local_category err-duplicate step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/resource-api/v2/security/fortiguard-local-categories"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 400,
+      "error": {
+        "code": 51902,
+        "message": "A duplicate entry with primary key 'id-ae04ca906240' already exists."
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_fortiguard_local_category",
+      "case": "err-duplicate",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"primaryKey\":\"id-ae04ca906240\",\"urls\":[\"text-33878844\"],\"threatWeight\":\"low\"}"
+      }
+    }
+  },
+  "scenarioName": "create_fortiguard_local_category--err-duplicate",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

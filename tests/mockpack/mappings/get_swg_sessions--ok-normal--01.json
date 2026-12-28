@@ -1,0 +1,65 @@
+{
+  "name": "get_swg_sessions ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/monitor-api/v1/user/swg/sessions"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "region": "text-4f7b7b72",
+          "regionLabel": "text-31de5564",
+          "data": []
+        },
+        {
+          "region": "text-2b9576e1",
+          "regionLabel": "text-6d01851d",
+          "data": []
+        },
+        {
+          "region": "text-4cb46623",
+          "regionLabel": "text-92f46b46",
+          "data": []
+        },
+        {
+          "region": "text-0c6026cc",
+          "regionLabel": "text-bfc6f3ee",
+          "data": []
+        },
+        {
+          "region": "text-e27cc265",
+          "regionLabel": "text-ef1ab7e4",
+          "data": []
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_swg_sessions",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_swg_sessions--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

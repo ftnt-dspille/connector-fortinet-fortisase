@@ -1,0 +1,43 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/__local/unquarantine_endpoints/err-bad-id"
+  },
+  "response": {
+    "status": 204
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "unquarantine_endpoints",
+      "case": "err-bad-id",
+      "step": 0,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": false,
+      "local": {
+        "reason": "the case ends inside the connector"
+      },
+      "case_meta": {
+        "config": {
+          "server": "https://h2c9a0bf7.example.com",
+          "auth_method": "Username/Password",
+          "username": "user-45eead4f",
+          "password": "REDACTED",
+          "client_id": "id-9945bc3cd7d3",
+          "verify_ssl": true
+        },
+        "params": {
+          "device_ids": "text-d0dd57c6"
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": null,
+        "error": {
+          "type": "ConnectorError",
+          "message": "'00000000-0000-0000-0000-000000000000' is not a numeric endpoint device id (from id-9945bc3cd7d3 Endpoints, the deviceId of an endpoint)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "get_vulnerable_endpoints err-bad step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/monitor-api/v1/endpoints/vulnerabilities/mockpack-no-such-vuln/endpoints"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 404,
+      "error": {
+        "code": 44000,
+        "message": "Not Found"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_vulnerable_endpoints",
+      "case": "err-bad",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_vulnerable_endpoints--err-bad",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

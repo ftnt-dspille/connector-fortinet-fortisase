@@ -1,0 +1,81 @@
+{
+  "name": "get_spa_network_configuration ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/v1/oauth/token/"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "access_token": "REDACTED",
+      "expires_in": 3660,
+      "token_type": "Bearer",
+      "scope": "read write",
+      "refresh_token": "REDACTED",
+      "message": "successfully authenticated",
+      "status": "success"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_spa_network_configuration",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"username\":\"user-45eead4f\",\"password\":\"REDACTED\",\"client_id\":\"id-9945bc3cd7d3\",\"grant_type\":\"password\"}"
+      },
+      "case_meta": {
+        "config": {
+          "server": "https://h2c9a0bf7.example.com",
+          "auth_method": "Username/Password",
+          "username": "user-45eead4f",
+          "password": "REDACTED",
+          "client_id": "id-9945bc3cd7d3",
+          "verify_ssl": true
+        },
+        "params": {},
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "code": 200,
+          "data": {
+            "config_state": "failed",
+            "bgp_design": "text-c5291a0e",
+            "bgp_router_ids_subnet": "text-f93aa9b8",
+            "as_number": "65206",
+            "recursive_next_hop": true,
+            "sdwan_rule_enable": true,
+            "sdwan_health_check_vm": "text-f2611dbf",
+            "multi_as": false,
+            "end_to_end_traffic_enable": true,
+            "branch_to_branch_traffic_enable": false,
+            "branch_to_client_traffic_enable": true,
+            "advertise_hub_priority": false,
+            "always_compare_med": false,
+            "deterministic_med": false,
+            "hub_solution": "text-e779bbd7",
+            "remote_asn": null,
+            "spac_bgp_router_ids_subnet": null
+          }
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "get_spa_network_configuration--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

@@ -1,0 +1,119 @@
+{
+  "name": "get_vpn_sessions ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/v1/oauth/token/"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "access_token": "REDACTED",
+      "expires_in": 3660,
+      "token_type": "Bearer",
+      "scope": "read write",
+      "refresh_token": "REDACTED",
+      "message": "successfully authenticated",
+      "status": "success"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_vpn_sessions",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"username\":\"user-45eead4f\",\"password\":\"REDACTED\",\"client_id\":\"id-9945bc3cd7d3\",\"grant_type\":\"password\"}"
+      },
+      "case_meta": {
+        "config": {
+          "server": "https://h2c9a0bf7.example.com",
+          "auth_method": "Username/Password",
+          "username": "user-45eead4f",
+          "password": "REDACTED",
+          "client_id": "id-9945bc3cd7d3",
+          "verify_ssl": true
+        },
+        "params": {},
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "code": 200,
+          "data": [
+            {
+              "region": "text-4cb46623",
+              "regionLabel": "text-92f46b46",
+              "data": [
+                {
+                  "duration": 1132426,
+                  "sessionId": "text-75fe021e",
+                  "username": "user-50dbad1f",
+                  "remoteHost": "text-6ad339b6",
+                  "lastLoginTimestamp": "1970-01-01T20:56:29.851Z",
+                  "index": 0,
+                  "uid": "fbc872f308e357ee8698355452415313",
+                  "sentBytes": 444903861,
+                  "receivedBytes": 61667365,
+                  "tunnelIp": "text-afa3fa18",
+                  "tunnelName": "text-61484c91",
+                  "userGroups": [
+                    {
+                      "type": "group",
+                      "name": "text-4b6d3687"
+                    },
+                    {
+                      "type": "group",
+                      "name": "text-59b67f0a"
+                    },
+                    {
+                      "type": "group",
+                      "name": "text-e99218eb"
+                    }
+                  ],
+                  "type": "ipsec",
+                  "siteId": "text-2602f67f"
+                }
+              ]
+            },
+            {
+              "region": "text-2b9576e1",
+              "regionLabel": "text-6d01851d",
+              "data": []
+            },
+            {
+              "region": "text-0c6026cc",
+              "regionLabel": "text-bfc6f3ee",
+              "data": []
+            },
+            {
+              "region": "text-e27cc265",
+              "regionLabel": "text-ef1ab7e4",
+              "data": []
+            },
+            {
+              "region": "text-4f7b7b72",
+              "regionLabel": "text-31de5564",
+              "data": []
+            }
+          ]
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "get_vpn_sessions--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

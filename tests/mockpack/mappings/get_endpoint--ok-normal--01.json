@@ -1,0 +1,390 @@
+{
+  "name": "get_endpoint ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/monitor-api/v1/endpoints/details/316"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "deviceId": 561,
+        "host": "host-703f8488",
+        "owner": "",
+        "name": "text-36c9b3c9",
+        "ipAddr": "198.51.100.32",
+        "macAddr": "text-ce887358",
+        "publicIpAddr": "text-d9be0d12",
+        "osVersion": "Microsoft Windows 10 , 64-bit (build 17763)",
+        "osServicePack": "",
+        "distinguishedName": "",
+        "groupTag": "",
+        "sn": "text-56d32256",
+        "hdd": 59,
+        "model": "text-fd9aeef2",
+        "vendor": "VMware, Inc.",
+        "cpu": "text-85de973d",
+        "memory": "8191",
+        "desktop": false,
+        "forticlientId": 282,
+        "uid": "92fcdedf85645ee88426dfcb39be6c98",
+        "caps": 16777215,
+        "fctSn": "text-4d5faa33",
+        "lastSeen": 84701,
+        "deregister": 0,
+        "runCmd": 0,
+        "avProduct": "",
+        "diskenc": "",
+        "userDomain": "",
+        "edrAgentId": 0,
+        "edrVersion": "",
+        "isInstalled": true,
+        "isManaged": true,
+        "isMigrating": false,
+        "isEmsRegistered": true,
+        "canQuarantine": true,
+        "isEmsOnline": true,
+        "isExcluded": false,
+        "isQuarantined": 0,
+        "fctVersion": "7.4.7.2003",
+        "comparableFctVersion": 7004007,
+        "forensicsEnabled": true,
+        "service": "text-ead7e07f",
+        "endpointPolicyName": "text-2a6d8301",
+        "endpointPolicyId": 43,
+        "isIpListSynced": true,
+        "ztnaProfileEnabled": true,
+        "ztnaSerial": "text-601cc3dc",
+        "mdmEnabled": false,
+        "mdmEnrolled": false,
+        "mdmDeployStatus": 1,
+        "avInstalled": true,
+        "avEnabled": true,
+        "avHidden": false,
+        "rtpInstalled": false,
+        "rtpEnabled": true,
+        "rtpHidden": false,
+        "rsInstalled": true,
+        "rsEnabled": true,
+        "rsHidden": false,
+        "aeInstalled": true,
+        "aeEnabled": false,
+        "aeHidden": false,
+        "csInstalled": true,
+        "csEnabled": true,
+        "csHidden": false,
+        "rmInstalled": true,
+        "rmEnabled": true,
+        "rmHidden": false,
+        "fwInstalled": false,
+        "fwEnabled": false,
+        "fwHidden": true,
+        "wfInstalled": false,
+        "wfEnabled": false,
+        "wfHidden": true,
+        "vfInstalled": false,
+        "vfEnabled": false,
+        "vfHidden": true,
+        "vpnInstalled": true,
+        "vpnEnabled": true,
+        "vpnHidden": false,
+        "vulnInstalled": true,
+        "vulnEnabled": true,
+        "vulnHidden": false,
+        "ssomaInstalled": true,
+        "ssomaEnabled": false,
+        "ssomaHidden": false,
+        "sbInstalled": true,
+        "sbEnabled": false,
+        "sbHidden": true,
+        "sbCloudInstalled": true,
+        "sbCloudEnabled": false,
+        "sbCloudHidden": false,
+        "fdInstalled": false,
+        "fdEnabled": false,
+        "fdHidden": false,
+        "ztnaInstalled": true,
+        "ztnaEnabled": true,
+        "ztnaHidden": false,
+        "pamInstalled": false,
+        "pamEnabled": false,
+        "pamHidden": false,
+        "edrInstalled": false,
+        "edrAppEnabled": false,
+        "edrFeatureEnabled": false,
+        "edrDeviceDeploymentStatus": 0,
+        "isAvScanning": false,
+        "isVulnScanning": false,
+        "lastVulnScan": 42257,
+        "avSigVersion": "93.08546",
+        "avEngVersion": "7.00048",
+        "vulnSigVersion": "2.00093",
+        "vulnEngVersion": "3.00016",
+        "appSigVersion": "",
+        "appEngVersion": "",
+        "rsEngVersion": "1.00189",
+        "onboardingSupported": true,
+        "isUserVerified": false,
+        "clientVersionUpToDate": false,
+        "clientAvSigVersionUpToDate": true,
+        "clientPolicySynced": true,
+        "clientPolicyPrimarySynced": true,
+        "clientPolicyOffnetSynced": true,
+        "clientPolicyIplistSynced": true,
+        "clientPolicyOnnetRuleSynced": true,
+        "clientPolicyVerificationRuleSynced": true,
+        "invitationName": "text-72a6f7c3",
+        "invitationCode": "text-a5186356",
+        "invitationVersion": 1,
+        "complianceVerificationTags": [
+          {
+            "name": "text-f996d4b9",
+            "id": 54
+          },
+          {
+            "name": "text-0a36db8b",
+            "id": 1
+          },
+          {
+            "name": "text-5d0ca1bf",
+            "id": 613
+          },
+          {
+            "name": "text-1a203e54",
+            "id": 896
+          },
+          {
+            "name": "text-db5dc3b8",
+            "id": 66
+          },
+          {
+            "name": "text-a80b7046",
+            "id": 36
+          },
+          {
+            "name": "text-ee5f00c9",
+            "id": 72
+          },
+          {
+            "name": "text-35250b3a",
+            "id": 340
+          },
+          {
+            "name": "text-13698ee4",
+            "id": 433
+          },
+          {
+            "name": "text-3f07592d",
+            "id": 508
+          },
+          {
+            "name": "text-faf68421",
+            "id": 280
+          },
+          {
+            "name": "text-799ee024",
+            "id": 611
+          }
+        ],
+        "classificationImportanceTagId": 2,
+        "avLastScanDate": "1970-01-01T06:07:37",
+        "avLastFullScanDate": "1970-01-01T06:07:37",
+        "avLastScanType": 6,
+        "vulnEventsCount": 541,
+        "vulnEventsMaxSeverity": 9.800000190734863,
+        "vulnScanStatus": "text-e2594014",
+        "avEventsCount": 0,
+        "wfEventsCount": 0,
+        "vfEventsCount": 0,
+        "fwEventsCount": 0,
+        "sbEventsCount": 0,
+        "fdEventsCount": 0,
+        "aeEventsCount": 0,
+        "rmEventsCount": 0,
+        "csEventsCount": 0,
+        "rsEventsCount": 0,
+        "sysEventsCount": 19,
+        "fdcEventsCount": 0,
+        "healthCheckSummary": {
+          "av": 0,
+          "sb": -1,
+          "wf": -2,
+          "vf": -2,
+          "vpn": 0,
+          "vuln": 0,
+          "ztna": 0,
+          "edr": -2,
+          "ar": 0,
+          "cloudMwOutbreak": 0,
+          "sbCloud": -1,
+          "appFw": -2,
+          "ssoma": -1,
+          "userVerification": 1,
+          "pam": -2,
+          "fd": -2
+        },
+        "puaEventsCount": 0,
+        "fgdAlerts": [
+          {
+            "name": "text-3bb3b787",
+            "id": 154
+          }
+        ],
+        "connDetails": [
+          {
+            "intfName": "text-bd033bb3",
+            "collapsed": true,
+            "connections": {
+              "ipv4 address": "text-bb71b689",
+              "gateway ipv4": "text-bcd2d9c8",
+              "ipv6 address": "",
+              "gateway ipv6": "",
+              "mac": "text-ce887358",
+              "gateway mac": "text-2cd165cf"
+            },
+            "icon": "text-705cd2b0",
+            "connectedIcon": "text-72d47cde",
+            "connectedIconColor": "text-e40001bf",
+            "active": true
+          }
+        ],
+        "hardwareDetails": {
+          "model": "text-fd9aeef2",
+          "vendor": "VMware, Inc.",
+          "cpu": "text-85de973d",
+          "ram": "text-b027d353",
+          "s/n": "text-56d32256",
+          "hdd": "text-bdaf9145"
+        },
+        "groups": [
+          {
+            "groupId": 229,
+            "groupName": "text-5f78e8cb",
+            "groupPath": "text-c117870e"
+          }
+        ],
+        "profileComponents": {
+          "malware": {
+            "id": 64,
+            "name": "text-585a9d91"
+          },
+          "sandbox": {
+            "id": 64,
+            "name": "text-585a9d91"
+          },
+          "webfilter": {
+            "id": 27,
+            "name": "text-585a9d91"
+          },
+          "firewall": {
+            "id": 64,
+            "name": "text-585a9d91"
+          },
+          "vpn": {
+            "id": 34,
+            "name": "text-585a9d91"
+          },
+          "vulnerabilityScan": {
+            "id": 64,
+            "name": "text-585a9d91"
+          },
+          "system": {
+            "id": 27,
+            "name": "text-585a9d91"
+          },
+          "ztna": {
+            "id": 64,
+            "name": "text-585a9d91"
+          },
+          "videofilter": {
+            "id": 54,
+            "name": "text-585a9d91"
+          },
+          "ftdataScan": {
+            "id": 4,
+            "name": "text-12e0a031"
+          }
+        },
+        "offNetProfileComponents": {
+          "malware": {
+            "id": 64,
+            "name": "text-585a9d91"
+          },
+          "sandbox": {
+            "id": 64,
+            "name": "text-585a9d91"
+          },
+          "webfilter": {
+            "id": 27,
+            "name": "text-585a9d91"
+          },
+          "firewall": {
+            "id": 64,
+            "name": "text-585a9d91"
+          },
+          "vpn": {
+            "id": 48,
+            "name": "text-2d9dda51"
+          },
+          "vulnerabilityScan": {
+            "id": 64,
+            "name": "text-585a9d91"
+          },
+          "system": {
+            "id": 27,
+            "name": "text-585a9d91"
+          },
+          "ztna": {
+            "id": 64,
+            "name": "text-585a9d91"
+          },
+          "videofilter": {
+            "id": 54,
+            "name": "text-585a9d91"
+          },
+          "ftdataScan": {
+            "id": 4,
+            "name": "text-12e0a031"
+          }
+        },
+        "avNextScanType": "text-32a9bf20",
+        "avScanScheduled": 1,
+        "avNextSchType": 1,
+        "avNextScanOn": 1,
+        "avNextScanHour": "00",
+        "avNextScanMin": "00",
+        "vulnNextScheduled": 0,
+        "vulnNextSchType": 1,
+        "vulnNextScanOn": 1,
+        "vulnNextStartHour": "00",
+        "vulnNextStartMin": "00"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_endpoint",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_endpoint--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

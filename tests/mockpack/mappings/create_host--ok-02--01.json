@@ -1,0 +1,41 @@
+{
+  "name": "create_host ok-02 step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/resource-api/v2/network/hosts"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "primaryKey": "id-96b1581ba61b"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_host",
+      "case": "ok-02",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"type\":\"iprange\",\"location\":\"internal\",\"primaryKey\":\"id-96b1581ba61b\",\"startIp\":\"198.51.100.73\",\"endIp\":\"198.51.100.45\"}"
+      }
+    }
+  },
+  "scenarioName": "create_host--ok-02",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

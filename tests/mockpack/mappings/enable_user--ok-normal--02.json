@@ -1,0 +1,41 @@
+{
+  "name": "enable_user ok-normal step 2",
+  "priority": 5,
+  "request": {
+    "method": "PUT",
+    "urlPath": "/resource-api/v2/auth/users/user-f238e00d"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "primaryKey": "id-89652ad524a1"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "enable_user",
+      "case": "ok-normal",
+      "step": 2,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"primaryKey\":\"id-89652ad524a1\",\"authType\":\"text-79938cec\",\"status\":\"enable\",\"email\":\"text-4d733e35\",\"password\":\"REDACTED\"}"
+      }
+    }
+  },
+  "scenarioName": "enable_user--ok-normal",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "add_hosts_to_host_group ok-normal step 2",
+  "priority": 5,
+  "request": {
+    "method": "PUT",
+    "urlPath": "/resource-api/v2/network/host-groups/id-9051c04dc2ed"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "primaryKey": "id-9051c04dc2ed"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "add_hosts_to_host_group",
+      "case": "ok-normal",
+      "step": 2,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"primaryKey\":\"id-9051c04dc2ed\",\"members\":[{\"primaryKey\":\"id-d5d14c43f4df\",\"datasource\":\"text-a5f8cb2b\"},{\"primaryKey\":\"id-96b1581ba61b\",\"datasource\":\"text-a5f8cb2b\"}]}"
+      }
+    }
+  },
+  "scenarioName": "add_hosts_to_host_group--ok-normal",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "add_hosts_to_host_group err-missing-member step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/network/host-groups/id-9051c04dc2ed"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "members": [
+            {
+              "primaryKey": "id-d5d14c43f4df",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-96b1581ba61b",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-9051c04dc2ed",
+            "uuid": "id-b3f356ae00dc"
+          },
+          "primaryKey": "id-9051c04dc2ed"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "add_hosts_to_host_group",
+      "case": "err-missing-member",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "add_hosts_to_host_group--err-missing-member",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

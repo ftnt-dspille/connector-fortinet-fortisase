@@ -1,0 +1,80 @@
+{
+  "name": "get_vulnerable_endpoints ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/v1/oauth/token/"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "access_token": "REDACTED",
+      "expires_in": 3660,
+      "token_type": "Bearer",
+      "scope": "read write",
+      "refresh_token": "REDACTED",
+      "message": "successfully authenticated",
+      "status": "success"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_vulnerable_endpoints",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"username\":\"user-45eead4f\",\"password\":\"REDACTED\",\"client_id\":\"id-9945bc3cd7d3\",\"grant_type\":\"password\"}"
+      },
+      "case_meta": {
+        "config": {
+          "server": "https://h2c9a0bf7.example.com",
+          "auth_method": "Username/Password",
+          "username": "user-45eead4f",
+          "password": "REDACTED",
+          "client_id": "id-9945bc3cd7d3",
+          "verify_ssl": true
+        },
+        "params": {
+          "vulnerability_id": "2705"
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "code": 200,
+          "data": [
+            {
+              "clientUserId": 674,
+              "uid": "bfeed14964d65a1688a7f4aea22b6e0a",
+              "host": "host-8cfcb7b3",
+              "osVersion": "Microsoft Windows 10 , 64-bit (build 19045)",
+              "lastSeen": 83710,
+              "scanTime": 63815,
+              "detectedPaths": [
+                "text-571b8960"
+              ],
+              "registryPaths": [],
+              "username": "user-439577f2",
+              "avatar": "text-85e86297"
+            }
+          ]
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "get_vulnerable_endpoints--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

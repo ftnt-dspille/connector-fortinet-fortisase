@@ -1,0 +1,2065 @@
+{
+  "name": "get_endpoints ok-02 step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/monitor-api/v1/endpoints/details"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "endpoints": [
+          {
+            "deviceId": 561,
+            "host": "host-703f8488",
+            "name": "text-36c9b3c9",
+            "ipAddr": "198.51.100.32",
+            "osVersion": "Microsoft Windows 10 , 64-bit (build 17763)",
+            "model": "text-fd9aeef2",
+            "vendor": "VMware, Inc.",
+            "cpu": "text-85de973d",
+            "memory": 8191,
+            "sn": "text-56d32256",
+            "hdd": 59,
+            "publicIpAddr": "text-d9be0d12",
+            "forticlientId": 282,
+            "uid": "92fcdedf85645ee88426dfcb39be6c98",
+            "fctVersion": "7.4.7.2003",
+            "diskenc": "",
+            "avProduct": "",
+            "isInstalled": true,
+            "isManaged": true,
+            "isMigrating": false,
+            "isEmsRegistered": true,
+            "canQuarantine": true,
+            "isEmsOnline": true,
+            "isExcluded": false,
+            "isQuarantined": 0,
+            "invitationName": "text-72a6f7c3",
+            "invitationCode": "text-a5186356",
+            "invitationVersion": 1,
+            "comparableFctVersion": 7004007,
+            "lastSeen": "1970-01-01T23:30:41",
+            "lastSeenFctUserId": 347,
+            "endpointPolicyName": "text-2a6d8301",
+            "endpointPolicyId": 43,
+            "origGroups": [
+              {
+                "origGroupName": "text-dbf9e6b4",
+                "origGroupId": 2
+              }
+            ],
+            "avEnabled": true,
+            "rtpEnabled": true,
+            "aeEnabled": false,
+            "csEnabled": true,
+            "rmEnabled": true,
+            "fwEnabled": false,
+            "wfEnabled": false,
+            "vfEnabled": false,
+            "vpnEnabled": true,
+            "vulnEnabled": true,
+            "ssomaEnabled": false,
+            "sbEnabled": false,
+            "sbCloudEnabled": false,
+            "fdEnabled": false,
+            "rsEnabled": true,
+            "ztnaEnabled": true,
+            "pamEnabled": false,
+            "edrInstalled": false,
+            "edrAppEnabled": false,
+            "edrFeatureEnabled": false,
+            "onboardingSupported": true,
+            "isUserVerified": false,
+            "clientVersionUpToDate": false,
+            "clientAvSigVersionUpToDate": true,
+            "clientPolicySynced": true,
+            "clientPolicyPrimarySynced": true,
+            "clientPolicyOffnetSynced": true,
+            "clientPolicyIplistSynced": true,
+            "clientPolicyOnnetRuleSynced": true,
+            "clientPolicyVerificationRuleSynced": true,
+            "sysEventsCount": 19,
+            "avEventsCount": 0,
+            "wfEventsCount": 0,
+            "vfEventsCount": 0,
+            "fwEventsCount": 0,
+            "sbEventsCount": 0,
+            "fdEventsCount": 0,
+            "aeEventsCount": 0,
+            "rmEventsCount": 0,
+            "csEventsCount": 0,
+            "unregEventsCount": 0,
+            "rsEventsCount": 0,
+            "nwifscEventsCount": 0,
+            "owmsgEventsCount": 0,
+            "regEventsCount": 0,
+            "ztnaSignEventsCount": 0,
+            "ztnaRevokeEventsCount": 0,
+            "pamEventsCount": 0,
+            "vcmEventsCount": 18,
+            "vpnEventsCount": 0,
+            "acEventsCount": 0,
+            "vulnEventsCount": 541,
+            "puaEventsCount": 0,
+            "vulnEventsMaxSeverity": 9.800000190734863,
+            "fdcEventsCount": 0,
+            "forensicsEnabled": true,
+            "groups": [
+              {
+                "groupId": 229,
+                "groupName": "text-5f78e8cb",
+                "groupPath": "text-c117870e"
+              }
+            ],
+            "profileComponents": {
+              "malware": {
+                "id": 64,
+                "name": "text-585a9d91"
+              },
+              "sandbox": {
+                "id": 64,
+                "name": "text-585a9d91"
+              },
+              "webfilter": {
+                "id": 27,
+                "name": "text-585a9d91"
+              },
+              "firewall": {
+                "id": 64,
+                "name": "text-585a9d91"
+              },
+              "vpn": {
+                "id": 34,
+                "name": "text-585a9d91"
+              },
+              "vulnerabilityScan": {
+                "id": 64,
+                "name": "text-585a9d91"
+              },
+              "system": {
+                "id": 27,
+                "name": "text-585a9d91"
+              },
+              "ztna": {
+                "id": 64,
+                "name": "text-585a9d91"
+              },
+              "videofilter": {
+                "id": 54,
+                "name": "text-585a9d91"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "offNetProfileComponents": {
+              "malware": {
+                "id": 64,
+                "name": "text-585a9d91"
+              },
+              "sandbox": {
+                "id": 64,
+                "name": "text-585a9d91"
+              },
+              "webfilter": {
+                "id": 27,
+                "name": "text-585a9d91"
+              },
+              "firewall": {
+                "id": 64,
+                "name": "text-585a9d91"
+              },
+              "vpn": {
+                "id": 48,
+                "name": "text-2d9dda51"
+              },
+              "vulnerabilityScan": {
+                "id": 64,
+                "name": "text-585a9d91"
+              },
+              "system": {
+                "id": 27,
+                "name": "text-585a9d91"
+              },
+              "ztna": {
+                "id": 64,
+                "name": "text-585a9d91"
+              },
+              "videofilter": {
+                "id": 54,
+                "name": "text-585a9d91"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "healthWarningCount": 1,
+            "healthErrorCount": 0,
+            "fctUsers": [
+              {
+                "machineUserName": "text-08ed002b",
+                "machineUserId": 268,
+                "machineDomain": "",
+                "avatar": "text-d35232bb",
+                "fctUserId": 347,
+                "clientId": 282,
+                "lastSeen": "1970-01-01T23:30:41",
+                "isAuthenticated": true,
+                "isLatest": true,
+                "displayName": "",
+                "userEmail": "",
+                "userPhone": "",
+                "rowNo": 1
+              }
+            ]
+          },
+          {
+            "deviceId": 973,
+            "host": "host-709a0475",
+            "name": "text-d2ae4fae",
+            "ipAddr": "198.51.100.118",
+            "osVersion": "Microsoft Windows 10 Professional Edition, 64-bit (build 19045)",
+            "model": "text-2194c5df",
+            "vendor": "LENOVO",
+            "cpu": "text-b248cbb5",
+            "memory": 65255,
+            "sn": "text-5f38e614",
+            "hdd": 3083,
+            "publicIpAddr": "text-b08b2c05",
+            "forticlientId": 618,
+            "uid": "a533e59f2e345b288e8343489b6a33b2",
+            "fctVersion": "7.2.14.1296",
+            "diskenc": "",
+            "avProduct": "",
+            "isInstalled": true,
+            "isManaged": false,
+            "isMigrating": false,
+            "isEmsRegistered": false,
+            "isEmsOnline": false,
+            "isExcluded": false,
+            "isQuarantined": 0,
+            "comparableFctVersion": 7002014,
+            "lastSeen": "1970-01-01T23:27:32",
+            "lastSeenFctUserId": 743,
+            "endpointPolicyName": "text-12e0a031",
+            "endpointPolicyId": 2,
+            "origGroups": [],
+            "avEnabled": true,
+            "rtpEnabled": true,
+            "aeEnabled": false,
+            "csEnabled": true,
+            "rmEnabled": true,
+            "fwEnabled": false,
+            "wfEnabled": false,
+            "vfEnabled": false,
+            "vpnEnabled": true,
+            "vulnEnabled": true,
+            "ssomaEnabled": false,
+            "sbEnabled": false,
+            "sbCloudEnabled": true,
+            "fdEnabled": false,
+            "rsEnabled": true,
+            "ztnaEnabled": true,
+            "pamEnabled": false,
+            "edrInstalled": false,
+            "edrAppEnabled": false,
+            "edrFeatureEnabled": false,
+            "onboardingSupported": true,
+            "isUserVerified": false,
+            "clientVersionUpToDate": true,
+            "clientAvSigVersionUpToDate": false,
+            "clientPolicySynced": true,
+            "clientPolicyPrimarySynced": true,
+            "clientPolicyOffnetSynced": true,
+            "clientPolicyIplistSynced": true,
+            "clientPolicyOnnetRuleSynced": true,
+            "clientPolicyVerificationRuleSynced": true,
+            "sysEventsCount": 29,
+            "avEventsCount": 0,
+            "wfEventsCount": 0,
+            "vfEventsCount": 0,
+            "fwEventsCount": 0,
+            "sbEventsCount": 0,
+            "fdEventsCount": 0,
+            "aeEventsCount": 0,
+            "rmEventsCount": 0,
+            "csEventsCount": 3,
+            "unregEventsCount": 1,
+            "rsEventsCount": 0,
+            "nwifscEventsCount": 4,
+            "owmsgEventsCount": 0,
+            "regEventsCount": 0,
+            "ztnaSignEventsCount": 0,
+            "ztnaRevokeEventsCount": 0,
+            "pamEventsCount": 0,
+            "vcmEventsCount": 23,
+            "vpnEventsCount": 0,
+            "acEventsCount": 0,
+            "vulnEventsCount": 92,
+            "puaEventsCount": 0,
+            "vulnEventsMaxSeverity": 9.899999618530273,
+            "fdcEventsCount": 0,
+            "forensicsEnabled": false,
+            "groups": [
+              {
+                "groupId": 2,
+                "groupName": "text-dbf9e6b4",
+                "groupPath": "text-b823c136"
+              }
+            ],
+            "profileComponents": {
+              "malware": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "sandbox": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "webfilter": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "firewall": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "vpn": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "vulnerabilityScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "system": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "ztna": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "videofilter": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "offNetProfileComponents": {
+              "malware": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "sandbox": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "webfilter": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "firewall": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "vpn": {
+                "id": 30,
+                "name": "text-5014820a"
+              },
+              "vulnerabilityScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "system": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "ztna": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "videofilter": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "healthWarningCount": 1,
+            "healthErrorCount": 0,
+            "fctUsers": [
+              {
+                "machineUserName": "text-37083698",
+                "machineUserId": 88,
+                "machineDomain": "",
+                "avatar": "text-3a41ae98",
+                "fctUserId": 743,
+                "clientId": 618,
+                "lastSeen": "1970-01-01T23:27:32",
+                "isAuthenticated": false,
+                "isLatest": true,
+                "displayName": "",
+                "userEmail": "",
+                "userPhone": "",
+                "rowNo": 1
+              }
+            ]
+          },
+          {
+            "deviceId": 105,
+            "host": "host-74795337",
+            "name": "text-ab6ae34e",
+            "osVersion": "",
+            "model": "",
+            "vendor": "",
+            "cpu": "",
+            "memory": 0,
+            "sn": "",
+            "domainId": 5,
+            "fdcCampaignDeploymentStatus": 0,
+            "isInstalled": false,
+            "isManaged": false,
+            "isMigrating": false,
+            "isEmsOnline": false,
+            "isExcluded": false,
+            "isQuarantined": 0,
+            "origGroups": [],
+            "isUserVerified": false,
+            "clientVersionUpToDate": true,
+            "clientAvSigVersionUpToDate": true,
+            "clientPolicySynced": true,
+            "clientPolicyPrimarySynced": true,
+            "clientPolicyOffnetSynced": true,
+            "clientPolicyIplistSynced": true,
+            "clientPolicyOnnetRuleSynced": true,
+            "clientPolicyVerificationRuleSynced": true,
+            "sysEventsCount": 0,
+            "avEventsCount": 0,
+            "wfEventsCount": 0,
+            "vfEventsCount": 0,
+            "fwEventsCount": 0,
+            "sbEventsCount": 0,
+            "fdEventsCount": 0,
+            "aeEventsCount": 0,
+            "rmEventsCount": 0,
+            "csEventsCount": 0,
+            "unregEventsCount": 0,
+            "rsEventsCount": 0,
+            "nwifscEventsCount": 0,
+            "owmsgEventsCount": 0,
+            "regEventsCount": 0,
+            "ztnaSignEventsCount": 0,
+            "ztnaRevokeEventsCount": 0,
+            "pamEventsCount": 0,
+            "vcmEventsCount": 0,
+            "vpnEventsCount": 0,
+            "acEventsCount": 0,
+            "vulnEventsCount": 0,
+            "puaEventsCount": 0,
+            "fdcEventsCount": 0,
+            "forensicsEnabled": false,
+            "groups": [
+              {
+                "groupId": 186,
+                "groupName": "text-70747bd7",
+                "groupPath": "text-7112a102"
+              }
+            ],
+            "profileComponents": {},
+            "offNetProfileComponents": {},
+            "healthWarningCount": 0,
+            "healthErrorCount": 0
+          },
+          {
+            "deviceId": 913,
+            "host": "host-9cbe0925",
+            "name": "text-21527fde",
+            "ipAddr": "198.51.100.214",
+            "osVersion": "Android Phone 15",
+            "model": "text-21527fde",
+            "vendor": "COLORROOM",
+            "cpu": "text-071f3b6e",
+            "memory": 3826,
+            "publicIpAddr": "text-738ea10d",
+            "forticlientId": 575,
+            "uid": "4255e8e9ae635b6c8b4984dffdf1bd4e",
+            "fctVersion": "8.0.0.0012",
+            "isInstalled": true,
+            "isManaged": true,
+            "isMigrating": false,
+            "isEmsRegistered": true,
+            "canQuarantine": true,
+            "isEmsOnline": false,
+            "isExcluded": false,
+            "isQuarantined": 0,
+            "invitationName": "text-4075b24f",
+            "invitationCode": "text-f8ad569d",
+            "invitationVersion": 1,
+            "comparableFctVersion": 8000000,
+            "lastSeen": "1970-01-01T13:41:00",
+            "lastSeenFctUserId": 691,
+            "endpointPolicyName": "text-0e3819e5",
+            "endpointPolicyId": 106,
+            "origGroups": [],
+            "avEnabled": true,
+            "rtpEnabled": false,
+            "aeEnabled": false,
+            "csEnabled": false,
+            "rmEnabled": false,
+            "fwEnabled": false,
+            "wfEnabled": true,
+            "vfEnabled": true,
+            "vpnEnabled": true,
+            "vulnEnabled": false,
+            "ssomaEnabled": false,
+            "sbEnabled": false,
+            "sbCloudEnabled": false,
+            "fdEnabled": false,
+            "rsEnabled": false,
+            "ztnaEnabled": true,
+            "pamEnabled": false,
+            "edrInstalled": false,
+            "edrAppEnabled": false,
+            "edrFeatureEnabled": false,
+            "onboardingSupported": false,
+            "isUserVerified": false,
+            "clientVersionUpToDate": true,
+            "clientAvSigVersionUpToDate": false,
+            "clientPolicySynced": false,
+            "clientPolicyPrimarySynced": false,
+            "clientPolicyOffnetSynced": false,
+            "clientPolicyIplistSynced": true,
+            "clientPolicyOnnetRuleSynced": true,
+            "clientPolicyVerificationRuleSynced": false,
+            "sysEventsCount": 2,
+            "avEventsCount": 0,
+            "wfEventsCount": 0,
+            "vfEventsCount": 0,
+            "fwEventsCount": 0,
+            "sbEventsCount": 0,
+            "fdEventsCount": 0,
+            "aeEventsCount": 0,
+            "rmEventsCount": 0,
+            "csEventsCount": 0,
+            "unregEventsCount": 0,
+            "rsEventsCount": 0,
+            "nwifscEventsCount": 0,
+            "owmsgEventsCount": 0,
+            "regEventsCount": 0,
+            "ztnaSignEventsCount": 0,
+            "ztnaRevokeEventsCount": 0,
+            "pamEventsCount": 0,
+            "vcmEventsCount": 0,
+            "vpnEventsCount": 0,
+            "acEventsCount": 0,
+            "vulnEventsCount": 0,
+            "puaEventsCount": 0,
+            "fdcEventsCount": 0,
+            "forensicsEnabled": false,
+            "groups": [
+              {
+                "groupId": 312,
+                "groupName": "text-c3fcb988",
+                "groupPath": "text-e51152ea"
+              }
+            ],
+            "profileComponents": {
+              "malware": {
+                "id": 492,
+                "name": "text-9c07b970"
+              },
+              "sandbox": {
+                "id": 492,
+                "name": "text-9c07b970"
+              },
+              "webfilter": {
+                "id": 862,
+                "name": "text-9c07b970"
+              },
+              "firewall": {
+                "id": 492,
+                "name": "text-9c07b970"
+              },
+              "vpn": {
+                "id": 118,
+                "name": "text-9c07b970"
+              },
+              "vulnerabilityScan": {
+                "id": 492,
+                "name": "text-9c07b970"
+              },
+              "system": {
+                "id": 862,
+                "name": "text-9c07b970"
+              },
+              "ztna": {
+                "id": 492,
+                "name": "text-9c07b970"
+              },
+              "videofilter": {
+                "id": 97,
+                "name": "text-9c07b970"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "offNetProfileComponents": {
+              "malware": {
+                "id": 492,
+                "name": "text-9c07b970"
+              },
+              "sandbox": {
+                "id": 492,
+                "name": "text-9c07b970"
+              },
+              "webfilter": {
+                "id": 862,
+                "name": "text-9c07b970"
+              },
+              "firewall": {
+                "id": 492,
+                "name": "text-9c07b970"
+              },
+              "vpn": {
+                "id": 154,
+                "name": "text-f2991794"
+              },
+              "vulnerabilityScan": {
+                "id": 492,
+                "name": "text-9c07b970"
+              },
+              "system": {
+                "id": 862,
+                "name": "text-9c07b970"
+              },
+              "ztna": {
+                "id": 492,
+                "name": "text-9c07b970"
+              },
+              "videofilter": {
+                "id": 97,
+                "name": "text-9c07b970"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "healthWarningCount": 0,
+            "healthErrorCount": 0,
+            "fctUsers": [
+              {
+                "machineUserName": "text-e997a6e3",
+                "machineUserId": 446,
+                "avatar": "text-2dda5eb9",
+                "fctUserId": 691,
+                "clientId": 575,
+                "lastSeen": "1970-01-01T13:41:00",
+                "isAuthenticated": true,
+                "isLatest": true,
+                "displayName": "person-547f6884",
+                "userEmail": "",
+                "userPhone": "",
+                "rowNo": 1
+              }
+            ]
+          },
+          {
+            "deviceId": 663,
+            "host": "host-c46c1fed",
+            "name": "text-fe1f69d8",
+            "ipAddr": "198.51.100.185",
+            "osVersion": "Microsoft Windows 10 Professional Edition, 64-bit (build 19045)",
+            "model": "text-4c60a5b5",
+            "vendor": "Hewlett-Packard",
+            "cpu": "text-6f147a41",
+            "memory": 32684,
+            "sn": "text-48411262",
+            "hdd": 5327,
+            "publicIpAddr": "text-63e0f25a",
+            "forticlientId": 586,
+            "uid": "143b1805c9b65fde83852d845cbadc8a",
+            "fctVersion": "7.2.12.1269",
+            "diskenc": "",
+            "avProduct": "",
+            "isInstalled": true,
+            "isManaged": true,
+            "isMigrating": false,
+            "isEmsRegistered": true,
+            "canQuarantine": true,
+            "isEmsOnline": false,
+            "isExcluded": false,
+            "isQuarantined": 0,
+            "comparableFctVersion": 7002012,
+            "lastSeen": "1970-01-01T11:21:41",
+            "lastSeenFctUserId": 706,
+            "endpointPolicyName": "text-12e0a031",
+            "endpointPolicyId": 2,
+            "origGroups": [],
+            "avEnabled": true,
+            "rtpEnabled": true,
+            "aeEnabled": false,
+            "csEnabled": true,
+            "rmEnabled": true,
+            "fwEnabled": false,
+            "wfEnabled": false,
+            "vfEnabled": false,
+            "vpnEnabled": true,
+            "vulnEnabled": true,
+            "ssomaEnabled": false,
+            "sbEnabled": false,
+            "sbCloudEnabled": true,
+            "fdEnabled": false,
+            "rsEnabled": true,
+            "ztnaEnabled": true,
+            "pamEnabled": false,
+            "edrInstalled": false,
+            "edrAppEnabled": false,
+            "edrFeatureEnabled": false,
+            "onboardingSupported": true,
+            "isUserVerified": false,
+            "clientVersionUpToDate": true,
+            "clientAvSigVersionUpToDate": false,
+            "clientPolicySynced": false,
+            "clientPolicyPrimarySynced": false,
+            "clientPolicyOffnetSynced": false,
+            "clientPolicyIplistSynced": true,
+            "clientPolicyOnnetRuleSynced": true,
+            "clientPolicyVerificationRuleSynced": false,
+            "sysEventsCount": 2,
+            "avEventsCount": 0,
+            "wfEventsCount": 0,
+            "vfEventsCount": 0,
+            "fwEventsCount": 0,
+            "sbEventsCount": 0,
+            "fdEventsCount": 0,
+            "aeEventsCount": 0,
+            "rmEventsCount": 0,
+            "csEventsCount": 0,
+            "unregEventsCount": 0,
+            "rsEventsCount": 0,
+            "nwifscEventsCount": 0,
+            "owmsgEventsCount": 0,
+            "regEventsCount": 0,
+            "ztnaSignEventsCount": 0,
+            "ztnaRevokeEventsCount": 0,
+            "pamEventsCount": 0,
+            "vcmEventsCount": 0,
+            "vpnEventsCount": 0,
+            "acEventsCount": 0,
+            "vulnEventsCount": 0,
+            "puaEventsCount": 0,
+            "fdcEventsCount": 0,
+            "forensicsEnabled": true,
+            "groups": [
+              {
+                "groupId": 2,
+                "groupName": "text-dbf9e6b4",
+                "groupPath": "text-b823c136"
+              }
+            ],
+            "profileComponents": {
+              "malware": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "sandbox": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "webfilter": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "firewall": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "vpn": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "vulnerabilityScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "system": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "ztna": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "videofilter": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "offNetProfileComponents": {
+              "malware": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "sandbox": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "webfilter": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "firewall": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "vpn": {
+                "id": 30,
+                "name": "text-5014820a"
+              },
+              "vulnerabilityScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "system": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "ztna": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "videofilter": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "healthWarningCount": 1,
+            "healthErrorCount": 0,
+            "fctUsers": [
+              {
+                "machineUserName": "Administrator",
+                "machineUserId": 373,
+                "machineDomain": "",
+                "avatar": "text-178fa5a9",
+                "fctUserId": 706,
+                "clientId": 586,
+                "lastSeen": "1970-01-01T11:21:41",
+                "isAuthenticated": true,
+                "isLatest": true,
+                "displayName": "Administrator",
+                "rowNo": 1
+              }
+            ]
+          },
+          {
+            "deviceId": 494,
+            "host": "host-1fa90bfc",
+            "name": "text-cfbf601d",
+            "ipAddr": "198.51.100.180",
+            "osVersion": "Microsoft Windows 11 , 64-bit (build 22621)",
+            "model": "text-b2c9d33c",
+            "vendor": "QEMU",
+            "cpu": "text-1dde1fa4",
+            "memory": 4089,
+            "hdd": 100,
+            "publicIpAddr": "text-bf49394a",
+            "forticlientId": 556,
+            "uid": "e99e0e9251065c8783d3b8c18a6c87dd",
+            "fctVersion": "7.4.8.2066",
+            "diskenc": "",
+            "avProduct": "",
+            "isInstalled": true,
+            "isManaged": true,
+            "isMigrating": false,
+            "isEmsRegistered": true,
+            "canQuarantine": true,
+            "isEmsOnline": false,
+            "isExcluded": false,
+            "isQuarantined": 0,
+            "invitationName": "text-72a6f7c3",
+            "invitationCode": "text-a5186356",
+            "invitationVersion": 1,
+            "comparableFctVersion": 7004008,
+            "lastSeen": "1970-01-01T23:38:24",
+            "lastSeenFctUserId": 671,
+            "endpointPolicyName": "text-baff4360",
+            "endpointPolicyId": 112,
+            "origGroups": [
+              {
+                "origGroupName": "text-dbf9e6b4",
+                "origGroupId": 2
+              }
+            ],
+            "avEnabled": true,
+            "rtpEnabled": true,
+            "aeEnabled": false,
+            "csEnabled": true,
+            "rmEnabled": true,
+            "fwEnabled": false,
+            "wfEnabled": false,
+            "vfEnabled": false,
+            "vpnEnabled": true,
+            "vulnEnabled": true,
+            "ssomaEnabled": false,
+            "sbEnabled": false,
+            "sbCloudEnabled": true,
+            "fdEnabled": false,
+            "rsEnabled": true,
+            "ztnaEnabled": true,
+            "pamEnabled": false,
+            "edrInstalled": false,
+            "edrAppEnabled": false,
+            "edrFeatureEnabled": false,
+            "onboardingSupported": true,
+            "isUserVerified": false,
+            "clientVersionUpToDate": false,
+            "clientAvSigVersionUpToDate": false,
+            "clientPolicySynced": false,
+            "clientPolicyPrimarySynced": false,
+            "clientPolicyOffnetSynced": false,
+            "clientPolicyIplistSynced": true,
+            "clientPolicyOnnetRuleSynced": true,
+            "clientPolicyVerificationRuleSynced": false,
+            "sysEventsCount": 3,
+            "avEventsCount": 0,
+            "wfEventsCount": 0,
+            "vfEventsCount": 0,
+            "fwEventsCount": 0,
+            "sbEventsCount": 0,
+            "fdEventsCount": 0,
+            "aeEventsCount": 0,
+            "rmEventsCount": 0,
+            "csEventsCount": 0,
+            "unregEventsCount": 0,
+            "rsEventsCount": 0,
+            "nwifscEventsCount": 0,
+            "owmsgEventsCount": 0,
+            "regEventsCount": 0,
+            "ztnaSignEventsCount": 0,
+            "ztnaRevokeEventsCount": 0,
+            "pamEventsCount": 0,
+            "vcmEventsCount": 0,
+            "vpnEventsCount": 0,
+            "acEventsCount": 0,
+            "vulnEventsCount": 0,
+            "puaEventsCount": 0,
+            "fdcEventsCount": 0,
+            "forensicsEnabled": true,
+            "groups": [
+              {
+                "groupId": 320,
+                "groupName": "text-31ad64bd",
+                "groupPath": "text-29ed11a5"
+              }
+            ],
+            "profileComponents": {
+              "malware": {
+                "id": 151,
+                "name": "text-105f76f3"
+              },
+              "sandbox": {
+                "id": 151,
+                "name": "text-105f76f3"
+              },
+              "webfilter": {
+                "id": 172,
+                "name": "text-105f76f3"
+              },
+              "firewall": {
+                "id": 151,
+                "name": "text-105f76f3"
+              },
+              "vpn": {
+                "id": 887,
+                "name": "text-105f76f3"
+              },
+              "vulnerabilityScan": {
+                "id": 151,
+                "name": "text-105f76f3"
+              },
+              "system": {
+                "id": 172,
+                "name": "text-105f76f3"
+              },
+              "ztna": {
+                "id": 151,
+                "name": "text-105f76f3"
+              },
+              "videofilter": {
+                "id": 831,
+                "name": "text-105f76f3"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "offNetProfileComponents": {
+              "malware": {
+                "id": 151,
+                "name": "text-105f76f3"
+              },
+              "sandbox": {
+                "id": 151,
+                "name": "text-105f76f3"
+              },
+              "webfilter": {
+                "id": 172,
+                "name": "text-105f76f3"
+              },
+              "firewall": {
+                "id": 151,
+                "name": "text-105f76f3"
+              },
+              "vpn": {
+                "id": 306,
+                "name": "text-c5064bcd"
+              },
+              "vulnerabilityScan": {
+                "id": 151,
+                "name": "text-105f76f3"
+              },
+              "system": {
+                "id": 172,
+                "name": "text-105f76f3"
+              },
+              "ztna": {
+                "id": 151,
+                "name": "text-105f76f3"
+              },
+              "videofilter": {
+                "id": 831,
+                "name": "text-105f76f3"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "healthWarningCount": 1,
+            "healthErrorCount": 0,
+            "fctUsers": [
+              {
+                "machineUserName": "text-4b687bea",
+                "machineUserId": 427,
+                "machineDomain": "",
+                "avatar": "text-9ee450ad",
+                "fctUserId": 671,
+                "clientId": 556,
+                "lastSeen": "1970-01-01T23:38:24",
+                "isAuthenticated": true,
+                "isLatest": true,
+                "displayName": "person-7c35686c",
+                "rowNo": 1
+              }
+            ]
+          },
+          {
+            "deviceId": 709,
+            "host": "host-039ebc0b",
+            "name": "text-f0a40523",
+            "osVersion": "",
+            "model": "",
+            "vendor": "",
+            "cpu": "",
+            "memory": 0,
+            "sn": "",
+            "domainId": 5,
+            "fdcCampaignDeploymentStatus": 0,
+            "isInstalled": false,
+            "isManaged": false,
+            "isMigrating": false,
+            "isEmsOnline": false,
+            "isExcluded": false,
+            "isQuarantined": 0,
+            "origGroups": [],
+            "isUserVerified": false,
+            "clientVersionUpToDate": true,
+            "clientAvSigVersionUpToDate": true,
+            "clientPolicySynced": true,
+            "clientPolicyPrimarySynced": true,
+            "clientPolicyOffnetSynced": true,
+            "clientPolicyIplistSynced": true,
+            "clientPolicyOnnetRuleSynced": true,
+            "clientPolicyVerificationRuleSynced": true,
+            "sysEventsCount": 0,
+            "avEventsCount": 0,
+            "wfEventsCount": 0,
+            "vfEventsCount": 0,
+            "fwEventsCount": 0,
+            "sbEventsCount": 0,
+            "fdEventsCount": 0,
+            "aeEventsCount": 0,
+            "rmEventsCount": 0,
+            "csEventsCount": 0,
+            "unregEventsCount": 0,
+            "rsEventsCount": 0,
+            "nwifscEventsCount": 0,
+            "owmsgEventsCount": 0,
+            "regEventsCount": 0,
+            "ztnaSignEventsCount": 0,
+            "ztnaRevokeEventsCount": 0,
+            "pamEventsCount": 0,
+            "vcmEventsCount": 0,
+            "vpnEventsCount": 0,
+            "acEventsCount": 0,
+            "vulnEventsCount": 0,
+            "puaEventsCount": 0,
+            "fdcEventsCount": 0,
+            "forensicsEnabled": false,
+            "groups": [
+              {
+                "groupId": 186,
+                "groupName": "text-70747bd7",
+                "groupPath": "text-7112a102"
+              }
+            ],
+            "profileComponents": {},
+            "offNetProfileComponents": {},
+            "healthWarningCount": 0,
+            "healthErrorCount": 0
+          },
+          {
+            "deviceId": 581,
+            "host": "host-039ebc0b",
+            "name": "text-f0a40523",
+            "osVersion": "Windows",
+            "model": "",
+            "vendor": "",
+            "cpu": "",
+            "memory": 0,
+            "sn": "",
+            "domainId": 4,
+            "fdcCampaignDeploymentStatus": 0,
+            "isInstalled": false,
+            "isManaged": false,
+            "isMigrating": false,
+            "isEmsOnline": false,
+            "isExcluded": false,
+            "isQuarantined": 0,
+            "origGroups": [],
+            "isUserVerified": false,
+            "clientVersionUpToDate": true,
+            "clientAvSigVersionUpToDate": true,
+            "clientPolicySynced": true,
+            "clientPolicyPrimarySynced": true,
+            "clientPolicyOffnetSynced": true,
+            "clientPolicyIplistSynced": true,
+            "clientPolicyOnnetRuleSynced": true,
+            "clientPolicyVerificationRuleSynced": true,
+            "sysEventsCount": 0,
+            "avEventsCount": 0,
+            "wfEventsCount": 0,
+            "vfEventsCount": 0,
+            "fwEventsCount": 0,
+            "sbEventsCount": 0,
+            "fdEventsCount": 0,
+            "aeEventsCount": 0,
+            "rmEventsCount": 0,
+            "csEventsCount": 0,
+            "unregEventsCount": 0,
+            "rsEventsCount": 0,
+            "nwifscEventsCount": 0,
+            "owmsgEventsCount": 0,
+            "regEventsCount": 0,
+            "ztnaSignEventsCount": 0,
+            "ztnaRevokeEventsCount": 0,
+            "pamEventsCount": 0,
+            "vcmEventsCount": 0,
+            "vpnEventsCount": 0,
+            "acEventsCount": 0,
+            "vulnEventsCount": 0,
+            "puaEventsCount": 0,
+            "fdcEventsCount": 0,
+            "forensicsEnabled": false,
+            "groups": [
+              {
+                "groupId": 91,
+                "groupName": "text-476cf756",
+                "groupPath": "text-f3bfd785"
+              }
+            ],
+            "profileComponents": {},
+            "offNetProfileComponents": {},
+            "healthWarningCount": 0,
+            "healthErrorCount": 0
+          },
+          {
+            "deviceId": 724,
+            "host": "host-8aad96cc",
+            "name": "text-da5064d5",
+            "ipAddr": "198.51.100.61",
+            "osVersion": "Microsoft Windows 10 Professional Edition, 64-bit (build 19045)",
+            "model": "text-67e648cb",
+            "vendor": "Dell Inc.",
+            "cpu": "text-8e95e514",
+            "memory": 8067,
+            "sn": "text-7a7170d6",
+            "hdd": 237,
+            "publicIpAddr": "text-6d15de40",
+            "forticlientId": 451,
+            "uid": "bfa8a0a7d6f35af48b1ce4f74338fdf4",
+            "fctVersion": "7.4.8.2066",
+            "diskenc": "",
+            "avProduct": "",
+            "isInstalled": true,
+            "isManaged": true,
+            "isMigrating": false,
+            "isEmsRegistered": true,
+            "canQuarantine": true,
+            "isEmsOnline": false,
+            "isExcluded": false,
+            "isQuarantined": 0,
+            "invitationName": "text-72a6f7c3",
+            "invitationCode": "text-a5186356",
+            "invitationVersion": 1,
+            "comparableFctVersion": 7004008,
+            "lastSeen": "1970-01-01T17:15:18",
+            "lastSeenFctUserId": 626,
+            "endpointPolicyName": "text-2a18fc2a",
+            "endpointPolicyId": 87,
+            "origGroups": [
+              {
+                "origGroupName": "text-dbf9e6b4",
+                "origGroupId": 2
+              }
+            ],
+            "avEnabled": true,
+            "rtpEnabled": true,
+            "aeEnabled": false,
+            "csEnabled": true,
+            "rmEnabled": true,
+            "fwEnabled": false,
+            "wfEnabled": false,
+            "vfEnabled": false,
+            "vpnEnabled": true,
+            "vulnEnabled": true,
+            "ssomaEnabled": false,
+            "sbEnabled": false,
+            "sbCloudEnabled": true,
+            "fdEnabled": false,
+            "rsEnabled": true,
+            "ztnaEnabled": true,
+            "pamEnabled": false,
+            "edrInstalled": false,
+            "edrAppEnabled": false,
+            "edrFeatureEnabled": false,
+            "onboardingSupported": true,
+            "isUserVerified": false,
+            "clientVersionUpToDate": false,
+            "clientAvSigVersionUpToDate": false,
+            "clientPolicySynced": false,
+            "clientPolicyPrimarySynced": true,
+            "clientPolicyOffnetSynced": true,
+            "clientPolicyIplistSynced": true,
+            "clientPolicyOnnetRuleSynced": true,
+            "clientPolicyVerificationRuleSynced": false,
+            "sysEventsCount": 10,
+            "avEventsCount": 0,
+            "wfEventsCount": 0,
+            "vfEventsCount": 0,
+            "fwEventsCount": 0,
+            "sbEventsCount": 0,
+            "fdEventsCount": 0,
+            "aeEventsCount": 0,
+            "rmEventsCount": 0,
+            "csEventsCount": 0,
+            "unregEventsCount": 0,
+            "rsEventsCount": 0,
+            "nwifscEventsCount": 7,
+            "owmsgEventsCount": 0,
+            "regEventsCount": 0,
+            "ztnaSignEventsCount": 0,
+            "ztnaRevokeEventsCount": 0,
+            "pamEventsCount": 0,
+            "vcmEventsCount": 0,
+            "vpnEventsCount": 0,
+            "acEventsCount": 0,
+            "vulnEventsCount": 0,
+            "puaEventsCount": 0,
+            "fdcEventsCount": 0,
+            "forensicsEnabled": true,
+            "groups": [
+              {
+                "groupId": 289,
+                "groupName": "text-c1bcbe99",
+                "groupPath": "text-ea106cbb"
+              }
+            ],
+            "profileComponents": {
+              "malware": {
+                "id": 91,
+                "name": "text-e4da7408"
+              },
+              "sandbox": {
+                "id": 91,
+                "name": "text-e4da7408"
+              },
+              "webfilter": {
+                "id": 844,
+                "name": "text-e4da7408"
+              },
+              "firewall": {
+                "id": 91,
+                "name": "text-e4da7408"
+              },
+              "vpn": {
+                "id": 963,
+                "name": "text-e4da7408"
+              },
+              "vulnerabilityScan": {
+                "id": 91,
+                "name": "text-e4da7408"
+              },
+              "system": {
+                "id": 844,
+                "name": "text-e4da7408"
+              },
+              "ztna": {
+                "id": 91,
+                "name": "text-e4da7408"
+              },
+              "videofilter": {
+                "id": 40,
+                "name": "text-e4da7408"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "offNetProfileComponents": {
+              "malware": {
+                "id": 91,
+                "name": "text-e4da7408"
+              },
+              "sandbox": {
+                "id": 91,
+                "name": "text-e4da7408"
+              },
+              "webfilter": {
+                "id": 844,
+                "name": "text-e4da7408"
+              },
+              "firewall": {
+                "id": 91,
+                "name": "text-e4da7408"
+              },
+              "vpn": {
+                "id": 289,
+                "name": "text-65e5bd19"
+              },
+              "vulnerabilityScan": {
+                "id": 91,
+                "name": "text-e4da7408"
+              },
+              "system": {
+                "id": 844,
+                "name": "text-e4da7408"
+              },
+              "ztna": {
+                "id": 91,
+                "name": "text-e4da7408"
+              },
+              "videofilter": {
+                "id": 40,
+                "name": "text-e4da7408"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "healthWarningCount": 1,
+            "healthErrorCount": 0,
+            "fctUsers": [
+              {
+                "machineUserName": "text-cdd1f949",
+                "machineUserId": 413,
+                "machineDomain": "text-03d63d16",
+                "avatar": "text-178fa5a9",
+                "fctUserId": 626,
+                "clientId": 451,
+                "lastSeen": "1970-01-01T17:15:18",
+                "isAuthenticated": true,
+                "isLatest": true,
+                "displayName": "person-198cc36e",
+                "userEmail": "text-9e364a99",
+                "userPhone": "",
+                "rowNo": 1
+              },
+              {
+                "machineUserName": "text-cdd1f949",
+                "machineUserId": 212,
+                "machineDomain": "text-03d63d16",
+                "avatar": "text-178fa5a9",
+                "fctUserId": 546,
+                "clientId": 451,
+                "lastSeen": "1970-01-01T16:38:55",
+                "isAuthenticated": false,
+                "isLatest": false,
+                "displayName": "",
+                "userEmail": "",
+                "userPhone": "",
+                "rowNo": 2
+              }
+            ]
+          },
+          {
+            "deviceId": 969,
+            "host": "host-90648c96",
+            "name": "text-03a4f2a6",
+            "ipAddr": "198.51.100.64",
+            "osVersion": "Microsoft Windows 10 Professional Edition, 64-bit (build 19045)",
+            "model": "text-399d68e1",
+            "vendor": "VMware, Inc.",
+            "cpu": "text-0ba89253",
+            "memory": 16383,
+            "sn": "text-9699adfd",
+            "hdd": 51,
+            "publicIpAddr": "text-738ea10d",
+            "forticlientId": 624,
+            "uid": "8f7f49b0d3aa518e815c5f6667056f9d",
+            "fctVersion": "7.4.8.2066",
+            "diskenc": "",
+            "avProduct": "",
+            "isInstalled": true,
+            "isManaged": false,
+            "isMigrating": false,
+            "isEmsRegistered": false,
+            "isEmsOnline": false,
+            "isExcluded": false,
+            "isQuarantined": 0,
+            "comparableFctVersion": 7004008,
+            "lastSeen": "1970-01-01T17:38:42",
+            "lastSeenFctUserId": 753,
+            "endpointPolicyName": "text-d6b2bb9c",
+            "endpointPolicyId": 52,
+            "origGroups": [],
+            "avEnabled": true,
+            "rtpEnabled": true,
+            "aeEnabled": false,
+            "csEnabled": true,
+            "rmEnabled": true,
+            "fwEnabled": false,
+            "wfEnabled": false,
+            "vfEnabled": false,
+            "vpnEnabled": true,
+            "vulnEnabled": true,
+            "ssomaEnabled": false,
+            "sbEnabled": false,
+            "sbCloudEnabled": false,
+            "fdEnabled": false,
+            "rsEnabled": true,
+            "ztnaEnabled": true,
+            "pamEnabled": false,
+            "edrInstalled": false,
+            "edrAppEnabled": false,
+            "edrFeatureEnabled": false,
+            "onboardingSupported": true,
+            "isUserVerified": false,
+            "clientVersionUpToDate": true,
+            "clientAvSigVersionUpToDate": false,
+            "clientPolicySynced": false,
+            "clientPolicyPrimarySynced": true,
+            "clientPolicyOffnetSynced": true,
+            "clientPolicyIplistSynced": true,
+            "clientPolicyOnnetRuleSynced": true,
+            "clientPolicyVerificationRuleSynced": false,
+            "sysEventsCount": 47,
+            "avEventsCount": 0,
+            "wfEventsCount": 0,
+            "vfEventsCount": 0,
+            "fwEventsCount": 0,
+            "sbEventsCount": 0,
+            "fdEventsCount": 0,
+            "aeEventsCount": 0,
+            "rmEventsCount": 0,
+            "csEventsCount": 0,
+            "unregEventsCount": 1,
+            "rsEventsCount": 0,
+            "nwifscEventsCount": 9,
+            "owmsgEventsCount": 0,
+            "regEventsCount": 1,
+            "ztnaSignEventsCount": 1,
+            "ztnaRevokeEventsCount": 0,
+            "pamEventsCount": 0,
+            "vcmEventsCount": 10,
+            "vpnEventsCount": 7,
+            "acEventsCount": 0,
+            "vulnEventsCount": 36,
+            "puaEventsCount": 0,
+            "vulnEventsMaxSeverity": 9.800000190734863,
+            "fdcEventsCount": 0,
+            "forensicsEnabled": false,
+            "groups": [
+              {
+                "groupId": 281,
+                "groupName": "text-eade53ef",
+                "groupPath": "text-44638700"
+              }
+            ],
+            "profileComponents": {
+              "malware": {
+                "id": 82,
+                "name": "text-8d030714"
+              },
+              "sandbox": {
+                "id": 82,
+                "name": "text-8d030714"
+              },
+              "webfilter": {
+                "id": 79,
+                "name": "text-8d030714"
+              },
+              "firewall": {
+                "id": 82,
+                "name": "text-8d030714"
+              },
+              "vpn": {
+                "id": 84,
+                "name": "text-8d030714"
+              },
+              "vulnerabilityScan": {
+                "id": 82,
+                "name": "text-8d030714"
+              },
+              "system": {
+                "id": 79,
+                "name": "text-8d030714"
+              },
+              "ztna": {
+                "id": 82,
+                "name": "text-8d030714"
+              },
+              "videofilter": {
+                "id": 53,
+                "name": "text-8d030714"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "offNetProfileComponents": {
+              "malware": {
+                "id": 82,
+                "name": "text-8d030714"
+              },
+              "sandbox": {
+                "id": 82,
+                "name": "text-8d030714"
+              },
+              "webfilter": {
+                "id": 79,
+                "name": "text-8d030714"
+              },
+              "firewall": {
+                "id": 82,
+                "name": "text-8d030714"
+              },
+              "vpn": {
+                "id": 77,
+                "name": "text-2311eb18"
+              },
+              "vulnerabilityScan": {
+                "id": 82,
+                "name": "text-8d030714"
+              },
+              "system": {
+                "id": 79,
+                "name": "text-8d030714"
+              },
+              "ztna": {
+                "id": 82,
+                "name": "text-8d030714"
+              },
+              "videofilter": {
+                "id": 53,
+                "name": "text-8d030714"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "healthWarningCount": 1,
+            "healthErrorCount": 0,
+            "fctUsers": [
+              {
+                "machineUserName": "text-7ee31667",
+                "machineUserId": 280,
+                "machineDomain": "",
+                "avatar": "text-178fa5a9",
+                "fctUserId": 753,
+                "clientId": 624,
+                "lastSeen": "1970-01-01T17:38:42",
+                "isAuthenticated": false,
+                "isLatest": true,
+                "displayName": "person-acbdb621",
+                "rowNo": 1
+              }
+            ]
+          },
+          {
+            "deviceId": 343,
+            "host": "host-9d35e986",
+            "name": "text-df03b5b9",
+            "ipAddr": "198.51.100.49",
+            "osVersion": "Microsoft Windows 10 Enterprise Edition, 64-bit (build 19041)",
+            "model": "text-399d68e1",
+            "vendor": "VMware, Inc.",
+            "cpu": "text-2fc7d015",
+            "memory": 4095,
+            "sn": "text-993aa134",
+            "hdd": 51,
+            "publicIpAddr": "text-5b55ba02",
+            "forticlientId": 583,
+            "uid": "baf03825780f590283211bdad2a6cba8",
+            "fctVersion": "7.2.12.1269",
+            "diskenc": "",
+            "avProduct": "",
+            "isInstalled": true,
+            "isManaged": true,
+            "isMigrating": false,
+            "isEmsRegistered": true,
+            "canQuarantine": true,
+            "isEmsOnline": false,
+            "isExcluded": false,
+            "isQuarantined": 0,
+            "comparableFctVersion": 7002012,
+            "lastSeen": "1970-01-01T07:30:25",
+            "lastSeenFctUserId": 701,
+            "endpointPolicyName": "text-12e0a031",
+            "endpointPolicyId": 2,
+            "origGroups": [],
+            "avEnabled": true,
+            "rtpEnabled": true,
+            "aeEnabled": false,
+            "csEnabled": true,
+            "rmEnabled": true,
+            "fwEnabled": false,
+            "wfEnabled": false,
+            "vfEnabled": false,
+            "vpnEnabled": true,
+            "vulnEnabled": true,
+            "ssomaEnabled": false,
+            "sbEnabled": false,
+            "sbCloudEnabled": true,
+            "fdEnabled": false,
+            "rsEnabled": true,
+            "ztnaEnabled": true,
+            "pamEnabled": false,
+            "edrInstalled": true,
+            "edrAppEnabled": true,
+            "edrFeatureEnabled": false,
+            "onboardingSupported": true,
+            "isUserVerified": false,
+            "clientVersionUpToDate": true,
+            "clientAvSigVersionUpToDate": false,
+            "clientPolicySynced": false,
+            "clientPolicyPrimarySynced": false,
+            "clientPolicyOffnetSynced": false,
+            "clientPolicyIplistSynced": true,
+            "clientPolicyOnnetRuleSynced": true,
+            "clientPolicyVerificationRuleSynced": false,
+            "sysEventsCount": 2,
+            "avEventsCount": 0,
+            "wfEventsCount": 0,
+            "vfEventsCount": 0,
+            "fwEventsCount": 0,
+            "sbEventsCount": 0,
+            "fdEventsCount": 0,
+            "aeEventsCount": 0,
+            "rmEventsCount": 0,
+            "csEventsCount": 0,
+            "unregEventsCount": 0,
+            "rsEventsCount": 0,
+            "nwifscEventsCount": 0,
+            "owmsgEventsCount": 0,
+            "regEventsCount": 0,
+            "ztnaSignEventsCount": 0,
+            "ztnaRevokeEventsCount": 0,
+            "pamEventsCount": 0,
+            "vcmEventsCount": 0,
+            "vpnEventsCount": 0,
+            "acEventsCount": 0,
+            "vulnEventsCount": 0,
+            "puaEventsCount": 0,
+            "fdcEventsCount": 0,
+            "forensicsEnabled": true,
+            "groups": [
+              {
+                "groupId": 2,
+                "groupName": "text-dbf9e6b4",
+                "groupPath": "text-b823c136"
+              }
+            ],
+            "profileComponents": {
+              "malware": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "sandbox": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "webfilter": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "firewall": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "vpn": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "vulnerabilityScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "system": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "ztna": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "videofilter": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "offNetProfileComponents": {
+              "malware": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "sandbox": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "webfilter": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "firewall": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "vpn": {
+                "id": 30,
+                "name": "text-5014820a"
+              },
+              "vulnerabilityScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "system": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "ztna": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "videofilter": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "healthWarningCount": 1,
+            "healthErrorCount": 0,
+            "fctUsers": [
+              {
+                "machineUserName": "text-0336824c",
+                "machineUserId": 452,
+                "machineDomain": "",
+                "avatar": "text-178fa5a9",
+                "fctUserId": 701,
+                "clientId": 583,
+                "lastSeen": "1970-01-01T07:30:25",
+                "isAuthenticated": true,
+                "isLatest": true,
+                "displayName": "person-74e7a021",
+                "rowNo": 1
+              },
+              {
+                "machineUserName": "text-4a819819",
+                "machineUserId": 369,
+                "machineDomain": "",
+                "fctUserId": 700,
+                "clientId": 583,
+                "lastSeen": "1970-01-01T18:51:20",
+                "isAuthenticated": true,
+                "isLatest": false,
+                "displayName": "person-4364032a",
+                "rowNo": 2
+              }
+            ]
+          },
+          {
+            "deviceId": 513,
+            "host": "host-1f1ebb33",
+            "name": "text-315cac80",
+            "ipAddr": "198.51.100.115",
+            "osVersion": "Microsoft Windows 11 Professional Edition, 64-bit (build 26200)",
+            "model": "text-79abaa87",
+            "vendor": "QEMU",
+            "cpu": "text-1dde1fa4",
+            "memory": 16172,
+            "hdd": 134,
+            "publicIpAddr": "text-6a2efb06",
+            "forticlientId": 466,
+            "uid": "9fcdbe5ee70557808c5a5abc9673c450",
+            "fctVersion": "7.2.14.1296",
+            "diskenc": "",
+            "avProduct": "",
+            "isInstalled": true,
+            "isManaged": true,
+            "isMigrating": false,
+            "isEmsRegistered": true,
+            "canQuarantine": true,
+            "isEmsOnline": false,
+            "isExcluded": false,
+            "isQuarantined": 0,
+            "invitationName": "text-72a6f7c3",
+            "invitationCode": "text-a5186356",
+            "invitationVersion": 1,
+            "comparableFctVersion": 7002014,
+            "lastSeen": "1970-01-01T00:00:40",
+            "lastSeenFctUserId": 562,
+            "endpointPolicyName": "text-12e0a031",
+            "endpointPolicyId": 2,
+            "origGroups": [
+              {
+                "origGroupName": "text-dbf9e6b4",
+                "origGroupId": 2
+              }
+            ],
+            "avEnabled": true,
+            "rtpEnabled": true,
+            "aeEnabled": false,
+            "csEnabled": true,
+            "rmEnabled": true,
+            "fwEnabled": false,
+            "wfEnabled": false,
+            "vfEnabled": false,
+            "vpnEnabled": true,
+            "vulnEnabled": true,
+            "ssomaEnabled": false,
+            "sbEnabled": false,
+            "sbCloudEnabled": true,
+            "fdEnabled": false,
+            "rsEnabled": true,
+            "ztnaEnabled": true,
+            "pamEnabled": false,
+            "edrInstalled": false,
+            "edrAppEnabled": false,
+            "edrFeatureEnabled": false,
+            "onboardingSupported": true,
+            "isUserVerified": false,
+            "clientVersionUpToDate": false,
+            "clientAvSigVersionUpToDate": false,
+            "clientPolicySynced": false,
+            "clientPolicyPrimarySynced": false,
+            "clientPolicyOffnetSynced": false,
+            "clientPolicyIplistSynced": true,
+            "clientPolicyOnnetRuleSynced": true,
+            "clientPolicyVerificationRuleSynced": false,
+            "sysEventsCount": 3,
+            "avEventsCount": 0,
+            "wfEventsCount": 0,
+            "vfEventsCount": 0,
+            "fwEventsCount": 0,
+            "sbEventsCount": 0,
+            "fdEventsCount": 0,
+            "aeEventsCount": 0,
+            "rmEventsCount": 0,
+            "csEventsCount": 0,
+            "unregEventsCount": 0,
+            "rsEventsCount": 0,
+            "nwifscEventsCount": 0,
+            "owmsgEventsCount": 0,
+            "regEventsCount": 0,
+            "ztnaSignEventsCount": 0,
+            "ztnaRevokeEventsCount": 0,
+            "pamEventsCount": 0,
+            "vcmEventsCount": 0,
+            "vpnEventsCount": 0,
+            "acEventsCount": 0,
+            "vulnEventsCount": 0,
+            "puaEventsCount": 0,
+            "fdcEventsCount": 0,
+            "forensicsEnabled": true,
+            "groups": [
+              {
+                "groupId": 306,
+                "groupName": "text-1d78d64e",
+                "groupPath": "text-f8e64cdb"
+              }
+            ],
+            "profileComponents": {
+              "malware": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "sandbox": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "webfilter": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "firewall": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "vpn": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "vulnerabilityScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "system": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "ztna": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "videofilter": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "offNetProfileComponents": {
+              "malware": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "sandbox": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "webfilter": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "firewall": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "vpn": {
+                "id": 30,
+                "name": "text-5014820a"
+              },
+              "vulnerabilityScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "system": {
+                "id": 7,
+                "name": "text-12e0a031"
+              },
+              "ztna": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "videofilter": {
+                "id": 4,
+                "name": "text-12e0a031"
+              },
+              "ftdataScan": {
+                "id": 4,
+                "name": "text-12e0a031"
+              }
+            },
+            "healthWarningCount": 1,
+            "healthErrorCount": 0,
+            "fctUsers": [
+              {
+                "machineUserName": "text-97f8b481",
+                "machineUserId": 390,
+                "machineDomain": "",
+                "avatar": "text-29aa516c",
+                "fctUserId": 562,
+                "clientId": 466,
+                "lastSeen": "1970-01-01T00:00:40",
+                "isAuthenticated": true,
+                "isLatest": true,
+                "displayName": "person-f5449f58",
+                "rowNo": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_endpoints",
+      "case": "ok-02",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_endpoints--ok-02",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

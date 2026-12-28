@@ -1,0 +1,70 @@
+{
+  "name": "get_service_categories ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/service-categories"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "primaryKey": "id-0cdeba6b31a7"
+        },
+        {
+          "primaryKey": "id-203a81f874b3"
+        },
+        {
+          "primaryKey": "id-76c10b92c173"
+        },
+        {
+          "primaryKey": "id-6d4d06aeff48"
+        },
+        {
+          "primaryKey": "id-266e37f3a12b"
+        },
+        {
+          "primaryKey": "id-a53e562f5eb6"
+        },
+        {
+          "primaryKey": "id-7d11cf039956"
+        },
+        {
+          "primaryKey": "id-ba908de655e0"
+        },
+        {
+          "primaryKey": "id-29ecfd116260"
+        },
+        {
+          "primaryKey": "id-e57c79794078"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_service_categories",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_service_categories--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

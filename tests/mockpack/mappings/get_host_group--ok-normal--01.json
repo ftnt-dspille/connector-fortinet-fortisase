@@ -1,0 +1,63 @@
+{
+  "name": "get_host_group ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/network/host-groups/id-97d8774bb66e"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "members": [
+            {
+              "primaryKey": "id-ce8343c8eacc",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-bdfd60953d0f",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-d3ba4659739b",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-97d8774bb66e",
+            "uuid": "1dd63e24-fa80-577f-a5ba-f6c4f1a46981"
+          },
+          "primaryKey": "id-97d8774bb66e"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_host_group",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_host_group--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

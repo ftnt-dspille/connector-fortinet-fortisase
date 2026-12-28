@@ -1,0 +1,41 @@
+{
+  "name": "create_service ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/resource-api/v2/security/services"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "primaryKey": "id-41f62cc380e8"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_service",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"primaryKey\":\"id-41f62cc380e8\",\"protocol\":\"TCP/UDP/SCTP\",\"category\":\"id-0cdeba6b31a7\",\"proxy\":false,\"tcpPortrange\":[{\"destination\":{\"low\":18443}}]}"
+      }
+    }
+  },
+  "scenarioName": "create_service--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

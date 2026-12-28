@@ -1,0 +1,1040 @@
+{
+  "name": "get_endpoint_policies ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/v1/oauth/token/"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "access_token": "REDACTED",
+      "expires_in": 3660,
+      "token_type": "Bearer",
+      "scope": "read write",
+      "refresh_token": "REDACTED",
+      "message": "successfully authenticated",
+      "status": "success"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_endpoint_policies",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"username\":\"user-45eead4f\",\"password\":\"REDACTED\",\"client_id\":\"id-9945bc3cd7d3\",\"grant_type\":\"password\"}"
+      },
+      "case_meta": {
+        "config": {
+          "server": "https://h2c9a0bf7.example.com",
+          "auth_method": "Username/Password",
+          "username": "user-45eead4f",
+          "password": "REDACTED",
+          "client_id": "id-9945bc3cd7d3",
+          "verify_ssl": true
+        },
+        "params": {},
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "code": 200,
+          "data": [
+            {
+              "primaryKey": "id-d5c138c5241a",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 561,
+                    "name": "text-a8122f28",
+                    "path": "text-9d321438"
+                  },
+                  {
+                    "id": 982,
+                    "name": "text-332a6317",
+                    "path": "text-2d05d028"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-ee28f89b91bd",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 761,
+                    "name": "text-cde32943",
+                    "path": "text-3d5d88b6"
+                  },
+                  {
+                    "id": 552,
+                    "name": "text-e8d4983e",
+                    "path": "text-52c69c55"
+                  }
+                ],
+                "onNetRule": {
+                  "id": "66",
+                  "name": "text-5e625acc"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-3747a955de61",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 552,
+                    "name": "text-e8d4983e",
+                    "path": "text-52c69c55"
+                  },
+                  {
+                    "id": 905,
+                    "name": "text-da82e6a6",
+                    "path": "text-919eaa64"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-4a48b689d0f8",
+              "enabled": false,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 761,
+                    "name": "text-cde32943",
+                    "path": "text-3d5d88b6"
+                  },
+                  {
+                    "id": 552,
+                    "name": "text-e8d4983e",
+                    "path": "text-52c69c55"
+                  }
+                ],
+                "onNetRule": {
+                  "id": "66",
+                  "name": "text-5e625acc"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-723a22a16771",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 359,
+                    "name": "text-b79af92f",
+                    "path": "text-52d00b0a"
+                  }
+                ],
+                "onNetRule": {
+                  "id": "66",
+                  "name": "text-5e625acc"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-c06f0dbb080d",
+              "enabled": false,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 359,
+                    "name": "text-b79af92f",
+                    "path": "text-52d00b0a"
+                  }
+                ],
+                "onNetRule": {
+                  "id": "66",
+                  "name": "text-5e625acc"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-5afdc88cfe8f",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 400,
+                    "name": "text-45d924b1",
+                    "path": "text-6e69e190"
+                  }
+                ],
+                "onNetRule": {
+                  "id": "66",
+                  "name": "text-5e625acc"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-ebacbb83d72b",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 890,
+                    "name": "text-bb61f18b",
+                    "path": "text-7c01eff8"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-54006e0a8a92",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 13,
+                    "name": "text-a2d828de",
+                    "path": "text-89143c25"
+                  }
+                ],
+                "onNetRule": {
+                  "id": "66",
+                  "name": "text-5e625acc"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-480cb86c0a0a",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 327,
+                    "name": "text-4f17585d",
+                    "path": "text-09dce550"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-2505ec567211",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 128,
+                    "name": "text-26c6a84b",
+                    "path": "text-7fd0889a"
+                  },
+                  {
+                    "id": 947,
+                    "name": "text-7d86a8e3",
+                    "path": "text-45874815"
+                  }
+                ],
+                "onNetRule": {
+                  "id": "16",
+                  "name": "text-9e224100"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-809fb5a196aa",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 641,
+                    "name": "text-c24698de",
+                    "path": "text-4c4b0627"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-4f1d13571a20",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 16,
+                    "name": "text-86e10ec9",
+                    "path": "text-485f5f1f"
+                  }
+                ],
+                "onNetRule": {
+                  "id": "1",
+                  "name": "text-3fcb6eaf"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-1617075da495",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 273,
+                    "name": "text-d6b48d7c",
+                    "path": "text-bb37e7da"
+                  }
+                ],
+                "onNetRule": {
+                  "id": "16",
+                  "name": "text-1d372be8"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-ac688ce13ab2",
+              "enabled": false,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 1,
+                    "name": "text-be7e58bb",
+                    "path": "text-be7e58bb"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": false
+              }
+            },
+            {
+              "primaryKey": "id-78bac546b7a0",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 7,
+                    "name": "text-c55ca2bc",
+                    "path": "text-e2b00119"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-d0420bc0acda",
+              "enabled": false,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 1,
+                    "name": "text-be7e58bb",
+                    "path": "text-be7e58bb"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": false
+              }
+            },
+            {
+              "primaryKey": "id-300d19ff4bdc",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 13,
+                    "name": "text-dade667b",
+                    "path": "text-8fe25f90"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-656aaca047c8",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 739,
+                    "name": "text-b2669e07",
+                    "path": "text-2452a9d1"
+                  },
+                  {
+                    "id": 211,
+                    "name": "text-70747bd7",
+                    "path": "text-9765f4f9"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-35633cf0c399",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 7,
+                    "name": "text-70563b4a",
+                    "path": "text-725a14d5"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-2cc47ba4ad13",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 875,
+                    "name": "text-92bce7a0",
+                    "path": "text-3e7eff5a"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-5239eb3f1430",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [],
+                "onNetRule": {
+                  "id": "27",
+                  "name": "text-fb571979"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-023803aafc66",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": false
+              }
+            },
+            {
+              "primaryKey": "id-88fe2aa40dab",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 280,
+                    "name": "text-8d9186a7",
+                    "path": "text-4a6adc8e"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-83e321b29b70",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 764,
+                    "name": "text-97f8b481",
+                    "path": "text-d72081c9"
+                  }
+                ],
+                "onNetRule": {
+                  "id": "91",
+                  "name": "text-217e4537"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-338714a3bd82",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 567,
+                    "name": "text-a20303dd",
+                    "path": "text-eb2ecd8f"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-e0fa7bee2ff1",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 611,
+                    "name": "text-699ddf82",
+                    "path": "text-ccec1a71"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": false
+              }
+            },
+            {
+              "primaryKey": "id-bc75cc5258ed",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 27,
+                    "name": "text-a4c26ad7",
+                    "path": "text-4046837d"
+                  },
+                  {
+                    "id": 163,
+                    "name": "text-73e39ad5",
+                    "path": "text-829e8c6b"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-b0e7ecaa0030",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 689,
+                    "name": "text-14081eb0",
+                    "path": "text-8aa1ed5c"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-e511aac931be",
+              "enabled": false,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 51,
+                    "name": "text-5f411e8a",
+                    "path": "text-dff1fc04"
+                  },
+                  {
+                    "id": 157,
+                    "name": "text-e7bba9b6",
+                    "path": "text-2033d9b1"
+                  }
+                ],
+                "onNetRule": {
+                  "id": "47",
+                  "name": "text-7caa53a4"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-b39b3a6a4f33",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 280,
+                    "name": "text-bbe58d1a",
+                    "path": "text-b3f4a9e0"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-073d6b913c11",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 674,
+                    "name": "text-5f78e8cb",
+                    "path": "text-c117870e"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-78d55dac34ab",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-ebecfd379312",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 904,
+                    "name": "text-4451f4ca",
+                    "path": "text-13e7f43d"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-28840b06a01d",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 930,
+                    "name": "text-a426acb7",
+                    "path": "text-b37cbe0d"
+                  },
+                  {
+                    "id": 939,
+                    "name": "text-bca8e9b2",
+                    "path": "text-b71a1122"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-cb030a3f0ef3",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 754,
+                    "name": "text-c2e9e6e8",
+                    "path": "text-a0f04bfd"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-4d02d8dab3e8",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 225,
+                    "name": "text-e9edeef9",
+                    "path": "text-9c3a6239"
+                  }
+                ],
+                "onNetRule": {
+                  "id": "15",
+                  "name": "text-bc444e10"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-096409c0a4bf",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 334,
+                    "name": "text-d9fce6e7",
+                    "path": "text-976197d2"
+                  },
+                  {
+                    "id": 535,
+                    "name": "text-eade53ef",
+                    "path": "text-44638700"
+                  },
+                  {
+                    "id": 914,
+                    "name": "text-a5a57329",
+                    "path": "text-44f5c97f"
+                  },
+                  {
+                    "id": 630,
+                    "name": "text-464dfa8e",
+                    "path": "text-fed67ff5"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-7e6a7dd78ad4",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 104,
+                    "name": "text-62a60347",
+                    "path": "text-61137f23"
+                  }
+                ],
+                "onNetRule": {
+                  "id": "13",
+                  "name": "text-7b071f98"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-484358062a38",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 614,
+                    "name": "text-4e62ec3c",
+                    "path": "text-83833a5f"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-5cef468396a5",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 538,
+                    "name": "text-97cabb98",
+                    "path": "text-ac9718d3"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-68421e4dac7f",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 458,
+                    "name": "text-9d4e0eb8",
+                    "path": "text-255849c0"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-4777f3ea9211",
+              "enabled": false,
+              "$meta": {
+                "users": [],
+                "groups": [],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-41c0b3a3f7be",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 402,
+                    "name": "text-4fc40daa",
+                    "path": "text-ab13e019"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-cfec799d1284",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 998,
+                    "name": "text-47427c45",
+                    "path": "text-d6eb6418"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-50ec78790ee3",
+              "enabled": false,
+              "$meta": {
+                "users": [],
+                "groups": [],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-68d110312687",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 280,
+                    "name": "text-bbe58d1a",
+                    "path": "text-b3f4a9e0"
+                  }
+                ],
+                "onNetRule": {
+                  "id": "51",
+                  "name": "text-15e68b58"
+                },
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-e41c678bbca3",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 225,
+                    "name": "text-f166551f",
+                    "path": "text-441c4dfe"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-81442b13e9e1",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [
+                  {
+                    "id": 100,
+                    "name": "text-fc13ecf8",
+                    "path": "text-9483fd78"
+                  }
+                ],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            },
+            {
+              "primaryKey": "id-5c7a9010773b",
+              "enabled": true,
+              "$meta": {
+                "users": [],
+                "groups": [],
+                "onNetRule": {},
+                "static": false,
+                "isDemTrial": false,
+                "hasOffNetProfiles": true
+              }
+            }
+          ]
+        },
+        "error": null,
+        "result_truncated": [
+          {
+            "path": "$.data",
+            "kept": 50,
+            "total": 85
+          }
+        ]
+      }
+    }
+  },
+  "scenarioName": "get_endpoint_policies--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

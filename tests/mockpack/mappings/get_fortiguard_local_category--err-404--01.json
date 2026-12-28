@@ -1,0 +1,42 @@
+{
+  "name": "get_fortiguard_local_category err-404 step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/fortiguard-local-categories/mockpack-no-such-category"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 404,
+      "error": {
+        "code": 51901,
+        "message": "Resource Not Found: Unable to find the specified resource."
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_fortiguard_local_category",
+      "case": "err-404",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_fortiguard_local_category--err-404",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

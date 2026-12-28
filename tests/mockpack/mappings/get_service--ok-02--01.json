@@ -1,0 +1,60 @@
+{
+  "name": "get_service ok-02 step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/services/id-41f62cc380e8"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-0cdeba6b31a7",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 18443
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-41f62cc380e8"
+          },
+          "primaryKey": "id-41f62cc380e8"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_service",
+      "case": "ok-02",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_service--ok-02",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

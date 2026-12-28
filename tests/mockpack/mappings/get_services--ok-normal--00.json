@@ -79,12 +79,12 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "File Access",
+              "category": "id-76c10b92c173",
               "proxy": false,
               "tcpPortrange": [
                 {
                   "destination": {
-                    "low": 7000,
+                    "low": 9152,
                     "high": 7009
                   }
                 }
@@ -92,7 +92,7 @@
               "udpPortrange": [
                 {
                   "destination": {
-                    "low": 7000,
+                    "low": 9152,
                     "high": 7009
                   }
                 }
@@ -107,7 +107,7 @@
             },
             {
               "protocol": "IP",
-              "category": "Tunneling",
+              "category": "id-ba908de655e0",
               "proxy": false,
               "protocolNumber": 51,
               "$meta": {
@@ -119,7 +119,7 @@
             },
             {
               "protocol": "IP",
-              "category": "General",
+              "category": "id-0cdeba6b31a7",
               "proxy": false,
               "protocolNumber": 0,
               "$meta": {
@@ -131,7 +131,7 @@
             },
             {
               "protocol": "ICMP",
-              "category": "General",
+              "category": "id-0cdeba6b31a7",
               "proxy": false,
               "icmpType": null,
               "$meta": {
@@ -143,7 +143,7 @@
             },
             {
               "protocol": "ICMP6",
-              "category": "General",
+              "category": "id-0cdeba6b31a7",
               "proxy": false,
               "icmpType": null,
               "$meta": {
@@ -155,7 +155,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "General",
+              "category": "id-0cdeba6b31a7",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -176,7 +176,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "General",
+              "category": "id-0cdeba6b31a7",
               "proxy": false,
               "tcpPortrange": [],
               "udpPortrange": [
@@ -218,7 +218,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Network Services",
+              "category": "id-266e37f3a12b",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -238,7 +238,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Web Access",
+              "category": "id-203a81f874b3",
               "proxy": false,
               "tcpPortrange": [],
               "udpPortrange": [
@@ -289,7 +289,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Remote Access",
+              "category": "id-7d11cf039956",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -315,7 +315,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Network Services",
+              "category": "id-266e37f3a12b",
               "proxy": false,
               "tcpPortrange": [],
               "udpPortrange": [
@@ -336,7 +336,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Network Services",
+              "category": "id-266e37f3a12b",
               "proxy": false,
               "tcpPortrange": [],
               "udpPortrange": [
@@ -361,7 +361,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Network Services",
+              "category": "id-266e37f3a12b",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -387,7 +387,7 @@
             },
             {
               "protocol": "IP",
-              "category": "Tunneling",
+              "category": "id-ba908de655e0",
               "proxy": false,
               "protocolNumber": 50,
               "$meta": {
@@ -419,7 +419,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "File Access",
+              "category": "id-76c10b92c173",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -439,7 +439,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "File Access",
+              "category": "id-76c10b92c173",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -459,7 +459,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "File Access",
+              "category": "id-76c10b92c173",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -499,7 +499,7 @@
             },
             {
               "protocol": "IP",
-              "category": "Tunneling",
+              "category": "id-ba908de655e0",
               "proxy": false,
               "protocolNumber": 47,
               "$meta": {
@@ -511,7 +511,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "VoIP, Messaging & Other Applications",
+              "category": "id-29ecfd116260",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -542,7 +542,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Web Access",
+              "category": "id-203a81f874b3",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -562,7 +562,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Web Access",
+              "category": "id-203a81f874b3",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -582,7 +582,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Tunneling",
+              "category": "id-ba908de655e0",
               "proxy": false,
               "tcpPortrange": [],
               "udpPortrange": [
@@ -671,7 +671,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "VoIP, Messaging & Other Applications",
+              "category": "id-29ecfd116260",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -712,7 +712,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Authentication",
+              "category": "id-a53e562f5eb6",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -748,7 +748,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Tunneling",
+              "category": "id-ba908de655e0",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -774,7 +774,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Authentication",
+              "category": "id-a53e562f5eb6",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -794,7 +794,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Authentication",
+              "category": "id-a53e562f5eb6",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -814,7 +814,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Authentication",
+              "category": "id-a53e562f5eb6",
               "proxy": false,
               "tcpPortrange": [],
               "udpPortrange": [
@@ -834,7 +834,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "VoIP, Messaging & Other Applications",
+              "category": "id-29ecfd116260",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -892,7 +892,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "VoIP, Messaging & Other Applications",
+              "category": "id-29ecfd116260",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -917,7 +917,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "VoIP, Messaging & Other Applications",
+              "category": "id-29ecfd116260",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -957,7 +957,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "File Access",
+              "category": "id-76c10b92c173",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -1033,7 +1033,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Network Services",
+              "category": "id-266e37f3a12b",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -1079,7 +1079,7 @@
             },
             {
               "protocol": "TCP/UDP/SCTP",
-              "category": "Remote Access",
+              "category": "id-7d11cf039956",
               "proxy": false,
               "tcpPortrange": [
                 {
@@ -1105,7 +1105,7 @@
             },
             {
               "protocol": "IP",
-              "category": "Network Services",
+              "category": "id-266e37f3a12b",
               "proxy": false,
               "protocolNumber": 89,
               "$meta": {

@@ -1,0 +1,231 @@
+{
+  "name": "get_local_category_options ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/fortiguard-local-categories"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "urls": [
+            "text-a8937aaa",
+            "text-1f414e62",
+            "text-11ec02ca",
+            "text-9e334e08",
+            "text-9b74e85c",
+            "text-6cee5a90",
+            "text-dcde318e",
+            "text-51ee6257",
+            "text-1ea7fe65"
+          ],
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-0b933a194600",
+            "categoryId": 145
+          },
+          "primaryKey": "id-0b933a194600"
+        },
+        {
+          "urls": [
+            "text-9ea8217e",
+            "text-8d8d817a"
+          ],
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-7dba9becd081",
+            "categoryId": 146
+          },
+          "primaryKey": "id-7dba9becd081"
+        },
+        {
+          "urls": [
+            "text-16df5cda"
+          ],
+          "threatWeight": "medium",
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-681d6b24eff1",
+            "categoryId": 143
+          },
+          "primaryKey": "id-681d6b24eff1"
+        },
+        {
+          "urls": [
+            "text-7e9e2f2a"
+          ],
+          "threatWeight": "low",
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-0fd3499f97d9",
+            "categoryId": 152
+          },
+          "primaryKey": "id-0fd3499f97d9"
+        },
+        {
+          "urls": [
+            "text-cfc4b533",
+            "text-2bf7c7ec"
+          ],
+          "threatWeight": "low",
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-5fd759e070ff",
+            "categoryId": 153
+          },
+          "primaryKey": "id-5fd759e070ff"
+        },
+        {
+          "urls": [
+            "text-c5ff9726"
+          ],
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-3966e213ebde",
+            "categoryId": 151
+          },
+          "primaryKey": "id-3966e213ebde"
+        },
+        {
+          "urls": [
+            "text-54458622",
+            "text-f6f5136b"
+          ],
+          "threatWeight": "low",
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-d847526de01a",
+            "categoryId": 144
+          },
+          "primaryKey": "id-d847526de01a"
+        },
+        {
+          "urls": [
+            "text-f7192d1d",
+            "text-669ac476"
+          ],
+          "threatWeight": "critical",
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-102523799c45",
+            "categoryId": 142
+          },
+          "primaryKey": "id-102523799c45"
+        },
+        {
+          "urls": [
+            "text-b7a552b3"
+          ],
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-9443873a113a",
+            "categoryId": 149
+          },
+          "primaryKey": "id-9443873a113a"
+        },
+        {
+          "urls": [
+            "text-7d0edaaa"
+          ],
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-15667a856312",
+            "categoryId": 147
+          },
+          "primaryKey": "id-15667a856312"
+        },
+        {
+          "urls": [
+            "text-73463dff",
+            "text-210ea4cd"
+          ],
+          "threatWeight": "critical",
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-eec75ccf0327",
+            "categoryId": 140
+          },
+          "primaryKey": "id-eec75ccf0327"
+        },
+        {
+          "urls": [
+            "text-0ef58028"
+          ],
+          "threatWeight": "low",
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-2ac7630e60c4",
+            "categoryId": 141
+          },
+          "primaryKey": "id-2ac7630e60c4"
+        },
+        {
+          "urls": [
+            "text-4aa1ff55",
+            "text-b9205417",
+            "text-677d7340",
+            "text-3a34a8cc",
+            "text-7e61cac3",
+            "text-099eedf4"
+          ],
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-cc0bbab8fe28",
+            "categoryId": 154
+          },
+          "primaryKey": "id-cc0bbab8fe28"
+        },
+        {
+          "urls": [
+            "text-8af3f83d"
+          ],
+          "threatWeight": "critical",
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-d3bea0eca652",
+            "categoryId": 148
+          },
+          "primaryKey": "id-d3bea0eca652"
+        },
+        {
+          "urls": [
+            "text-b492a3ac"
+          ],
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-997b80c5647a",
+            "categoryId": 150
+          },
+          "primaryKey": "id-997b80c5647a"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_local_category_options",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_local_category_options--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

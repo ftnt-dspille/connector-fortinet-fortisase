@@ -10,12 +10,231 @@
   },
   "cases": [
     {
+      "operation": "get_service_groups",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_dns_rules",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_fortiguard_categories",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_internal_policies",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_internal_proxy_policies",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_internal_reverse_policies",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_outbound_policies",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_outbound_proxy_policies",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_endpoint_to_endpoint_policies",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_endpoint_policies",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_ztna_tag_rules",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_endpoints",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_vulnerabilities",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_vpn_sessions",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_swg_sessions",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_spa_network_configuration",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_spa_service_connections",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_service_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_host_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_host_group_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_user_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_user_group_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_local_category_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
       "operation": "get_services",
       "case": "ok-normal",
       "kind": "success",
       "params": {},
       "capture": {
         "MP_SVC": "data.0.primaryKey"
+      }
+    },
+    {
+      "operation": "get_service_categories",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {},
+      "capture": {
+        "MP_SVCCAT": "data.0.primaryKey"
+      }
+    },
+    {
+      "operation": "get_hosts",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {},
+      "capture": {
+        "MP_HOSTOBJ": "data.0.primaryKey"
+      }
+    },
+    {
+      "operation": "get_host_groups",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {},
+      "capture": {
+        "MP_HGROUP": "data.0.primaryKey"
+      }
+    },
+    {
+      "operation": "get_fortiguard_local_categories",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {},
+      "capture": {
+        "MP_LCAT": "data.0.primaryKey"
+      }
+    },
+    {
+      "operation": "get_users",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {},
+      "capture": {
+        "MP_USER": "data.0.primaryKey"
+      }
+    },
+    {
+      "operation": "get_user_groups",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {},
+      "capture": {
+        "MP_UGROUP": "data.0.primaryKey"
+      }
+    },
+    {
+      "operation": "get_endpoints",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {},
+      "capture": {
+        "MP_DEVICE": "data.endpoints.0.deviceId"
+      }
+    },
+    {
+      "operation": "get_vulnerabilities",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {},
+      "capture": {
+        "MP_VULN": "data.0.vulnerabilityId"
+      }
+    },
+    {
+      "operation": "get_spa_service_connections",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {},
+      "capture": {
+        "MP_SPASC": "hubs.0.id"
       }
     },
     {
@@ -27,18 +246,6 @@
       }
     },
     {
-      "operation": "generic_api_call",
-      "case": "ok-normal",
-      "kind": "success",
-      "params": {
-        "method": "GET",
-        "endpoint": "/resource-api/v2/network/hosts"
-      },
-      "capture": {
-        "MP_HOSTOBJ": "data.0.primaryKey"
-      }
-    },
-    {
       "operation": "get_host",
       "case": "ok-normal",
       "kind": "success",
@@ -47,23 +254,739 @@
       }
     },
     {
+      "operation": "get_host_group",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "host_group": "$env:MP_HGROUP"
+      }
+    },
+    {
+      "operation": "get_fortiguard_local_category",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "category": "$env:MP_LCAT"
+      }
+    },
+    {
+      "operation": "get_user",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "username": "$env:MP_USER"
+      }
+    },
+    {
+      "operation": "get_user_group",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "user_group": "$env:MP_UGROUP"
+      }
+    },
+    {
+      "operation": "get_endpoint",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "device_id": "$env:MP_DEVICE"
+      }
+    },
+    {
+      "operation": "get_endpoint_software",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "device_id": "$env:MP_DEVICE"
+      }
+    },
+    {
+      "operation": "get_endpoint_uid_tags",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "device_id": "$env:MP_DEVICE"
+      }
+    },
+    {
+      "operation": "get_vulnerable_endpoints",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "vulnerability_id": "$env:MP_VULN"
+      }
+    },
+    {
+      "operation": "get_spa_service_connection",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "service_connection_id": "$env:MP_SPASC"
+      }
+    },
+    {
+      "operation": "get_traffic_history",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "traffic_type": "Outbound",
+        "period": "day"
+      }
+    },
+    {
+      "operation": "generic_api_call",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "method": "GET",
+        "endpoint": "/resource-api/v2/network/hosts"
+      }
+    },
+    {
+      "operation": "get_service",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "service_name": "mockpack-no-such-service"
+      },
+      "variant": "404"
+    },
+    {
       "operation": "get_host",
       "case": "err-404",
       "kind": "error",
-      "variant": "404",
       "params": {
         "host_name": "mockpack-no-such-host"
+      },
+      "variant": "404"
+    },
+    {
+      "operation": "get_host_group",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "host_group": "mockpack-no-such-group"
+      },
+      "variant": "404"
+    },
+    {
+      "operation": "get_fortiguard_local_category",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "category": "mockpack-no-such-category"
+      },
+      "variant": "404"
+    },
+    {
+      "operation": "get_user",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "username": "mockpack-no-such-user"
+      },
+      "variant": "404"
+    },
+    {
+      "operation": "get_user_group",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "user_group": "mockpack-no-such-user-group"
+      },
+      "variant": "404"
+    },
+    {
+      "operation": "get_endpoint",
+      "case": "err-not-found",
+      "kind": "error",
+      "params": {
+        "device_id": "00000000-0000-0000-0000-000000000000"
+      },
+      "variant": "400"
+    },
+    {
+      "operation": "get_spa_service_connection",
+      "case": "err-not-found",
+      "kind": "error",
+      "params": {
+        "service_connection_id": "00000000-0000-0000-0000-000000000000"
+      },
+      "variant": "403"
+    },
+    {
+      "operation": "get_vulnerable_endpoints",
+      "case": "err-bad",
+      "kind": "error",
+      "params": {
+        "vulnerability_id": "mockpack-no-such-vuln"
+      }
+    },
+    {
+      "operation": "create_service",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "primaryKey": "mockpack-tmp-svc",
+        "protocol": "TCP/UDP/SCTP",
+        "category": "$env:MP_SVCCAT",
+        "proxy": false,
+        "tcpPortrange": "[{\"destination\": {\"low\": 18443}}]"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/services",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "get_service",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {
+        "service_name": "mockpack-tmp-svc"
       }
     },
     {
       "operation": "get_services",
-      "case": "err-400",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "create_service",
+      "case": "err-duplicate",
       "kind": "error",
-      "variant": "400",
-      "params": {},
-      "config": {
-        "password": "REDACTED-wrong-on-purpose"
+      "params": {
+        "primaryKey": "mockpack-tmp-svc",
+        "protocol": "TCP/UDP/SCTP",
+        "category": "$env:MP_SVCCAT",
+        "proxy": false,
+        "tcpPortrange": "[{\"destination\": {\"low\": 18443}}]"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/services",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_service",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "primaryKey": "mockpack-tmp-svc"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/services",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_service",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "primaryKey": "mockpack-no-such-service"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/services",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_host",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "primaryKey": "mockpack-tmp-host",
+        "type": "IP Mask",
+        "location": "Unspecified",
+        "subnet": "192.0.2.10/32"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v1/security/hosts",
+        "/resource-api/v2/network/hosts",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_host",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {
+        "primaryKey": "mockpack-tmp-host2",
+        "type": "IP Range",
+        "location": "Internal",
+        "startIp": "192.0.2.20",
+        "endIp": "192.0.2.30"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v1/security/hosts",
+        "/resource-api/v2/network/hosts",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "get_host",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {
+        "host_name": "mockpack-tmp-host"
       }
+    },
+    {
+      "operation": "get_hosts",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "create_host",
+      "case": "err-duplicate",
+      "kind": "error",
+      "params": {
+        "primaryKey": "mockpack-tmp-host",
+        "type": "IP Mask",
+        "location": "Unspecified",
+        "subnet": "192.0.2.10/32"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v1/security/hosts",
+        "/resource-api/v2/network/hosts",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_host_group",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "host_group": "mockpack-tmp-group",
+        "hosts": [
+          "mockpack-tmp-host"
+        ]
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/host-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "get_host_group",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {
+        "host_group": "mockpack-tmp-group"
+      }
+    },
+    {
+      "operation": "get_host_groups",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "add_hosts_to_host_group",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "host_group": "mockpack-tmp-group",
+        "hosts": [
+          "mockpack-tmp-host2"
+        ]
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/host-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "add_hosts_to_host_group",
+      "case": "err-missing-member",
+      "kind": "error",
+      "params": {
+        "host_group": "mockpack-tmp-group",
+        "hosts": [
+          "mockpack-tmp-no-such-host"
+        ]
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/host-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "remove_hosts_from_host_group",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "host_group": "mockpack-tmp-group",
+        "hosts": [
+          "mockpack-tmp-host2"
+        ]
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/host-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_host_group",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "host_group": "mockpack-tmp-group"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/host-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_host",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "primaryKey": "mockpack-tmp-host2"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v1/security/hosts",
+        "/resource-api/v2/network/hosts",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_host",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {
+        "primaryKey": "mockpack-tmp-host"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v1/security/hosts",
+        "/resource-api/v2/network/hosts",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_host",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "primaryKey": "mockpack-no-such-host"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v1/security/hosts",
+        "/resource-api/v2/network/hosts",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_fortiguard_local_category",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "category": "mockpack-tmp-cat",
+        "urls": "mockpack-tmp-a.example.com",
+        "threat_weight": "low"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/fortiguard-local-categories",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "get_fortiguard_local_category",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {
+        "category": "mockpack-tmp-cat"
+      }
+    },
+    {
+      "operation": "get_fortiguard_local_categories",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "update_fortiguard_local_category",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "category": "mockpack-tmp-cat",
+        "urls": "mockpack-tmp-b.example.com",
+        "threat_weight": "medium"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/fortiguard-local-categories",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "add_urls_to_fortiguard_local_category",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "category": "mockpack-tmp-cat",
+        "urls": "mockpack-tmp-c.example.com"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/fortiguard-local-categories",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "remove_urls_from_fortiguard_local_category",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "category": "mockpack-tmp-cat",
+        "urls": "mockpack-tmp-c.example.com"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/fortiguard-local-categories",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_fortiguard_local_category",
+      "case": "err-duplicate",
+      "kind": "error",
+      "params": {
+        "category": "mockpack-tmp-cat",
+        "urls": "mockpack-tmp-a.example.com"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/fortiguard-local-categories",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_fortiguard_local_category",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "category": "mockpack-tmp-cat"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/fortiguard-local-categories",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_fortiguard_local_category",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "category": "mockpack-no-such-category"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/fortiguard-local-categories",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_user",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "username": "mockpack-tmp-user@example.com",
+        "password": "$env:MP_TMP_PW",
+        "email": "mockpack-tmp-user@example.com"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/auth/users",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "get_user",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {
+        "username": "mockpack-tmp-user@example.com"
+      }
+    },
+    {
+      "operation": "get_users",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "disable_user",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "username": "mockpack-tmp-user@example.com"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/auth/users",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "enable_user",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "username": "mockpack-tmp-user@example.com"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/auth/users",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_user",
+      "case": "err-duplicate",
+      "kind": "error",
+      "params": {
+        "username": "mockpack-tmp-user@example.com",
+        "password": "$env:MP_TMP_PW",
+        "email": "mockpack-tmp-user@example.com"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/auth/users",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_user",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "username": "mockpack-tmp-user@example.com"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/auth/users",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "disable_user",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "username": "mockpack-no-such-user"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/auth/users",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "generic_api_call",
+      "case": "ok-02",
+      "kind": "success",
+      "params": {
+        "method": "POST",
+        "endpoint": "/resource-api/v2/network/hosts",
+        "data": "{\"primaryKey\": \"mockpack-tmp-generic\", \"type\": \"ipmask\", \"location\": \"unspecified\", \"subnet\": \"192.0.2.40/32\"}"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/hosts",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "generic_api_call",
+      "case": "ok-03",
+      "kind": "success",
+      "params": {
+        "method": "PUT",
+        "endpoint": "/resource-api/v2/network/hosts/mockpack-tmp-generic",
+        "data": "{\"primaryKey\": \"mockpack-tmp-generic\", \"type\": \"ipmask\", \"location\": \"unspecified\", \"subnet\": \"192.0.2.41/32\"}"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/hosts",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "generic_api_call",
+      "case": "ok-04",
+      "kind": "success",
+      "params": {
+        "method": "DELETE",
+        "endpoint": "/resource-api/v2/network/hosts/mockpack-tmp-generic"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/hosts",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "quarantine_endpoints",
+      "case": "err-bad-id",
+      "kind": "error",
+      "params": {
+        "device_ids": "00000000-0000-0000-0000-000000000000"
+      }
+    },
+    {
+      "operation": "unquarantine_endpoints",
+      "case": "err-bad-id",
+      "kind": "error",
+      "params": {
+        "device_ids": "00000000-0000-0000-0000-000000000000"
+      }
+    },
+    {
+      "operation": "deauth_vpn_sessions",
+      "case": "ok-no-session",
+      "kind": "success",
+      "params": {
+        "usernames": "mockpack-no-such-user"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/monitor-api/v1/user/vpn/sessions/deauth"
+      ]
+    },
+    {
+      "operation": "deauth_swg_sessions",
+      "case": "ok-no-session",
+      "kind": "success",
+      "params": {
+        "usernames": "mockpack-no-such-user"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/monitor-api/v1/user/swg/sessions/deauth"
+      ]
     }
   ],
   "fields": {
@@ -128,6 +1051,14 @@
     "secondarykey": "id",
     "host_name": "id",
     "service_name": "id",
-    "server": "url"
+    "server": "url",
+    "title": "keep",
+    "cvelist": "keep",
+    "referencepage": "keep",
+    "vendor": "keep",
+    "osversion": "keep",
+    "fctversion": "keep",
+    "deviceid": "id",
+    "ipaddr": "keep"
   }
 }

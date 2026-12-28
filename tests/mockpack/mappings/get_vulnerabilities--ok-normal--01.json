@@ -1,0 +1,809 @@
+{
+  "name": "get_vulnerabilities ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/monitor-api/v1/endpoints/vulnerabilities"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "title": "Apache log4net CVE-2018-1285 XML External Entity Vulnerability",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 2705,
+          "patchStatus": 0,
+          "dontPatch": true,
+          "cveList": "CVE-2018-1285",
+          "referencePage": "https://issues.apache.org/jira/browse/LOG4NET-575",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-571b8960"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerabilities fixed in PHP 8.2.36, 8.3.37, 8.4.28, 8.5.13",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 6446,
+          "patchStatus": 0,
+          "dontPatch": true,
+          "cveList": "CVE-2026-126714,CVE-2026-115560,CVE-2026-129289,CVE-2026-129481,CVE-2026-129496,CVE-2026-129291",
+          "referencePage": "https://bugs.php.net/",
+          "cvss": 9.199999809265137,
+          "detectedPaths": [
+            "text-af5b3992"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Python CVE-2026-115557 Certificate Validation Vulnerability",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 6466,
+          "patchStatus": 0,
+          "dontPatch": true,
+          "cveList": "CVE-2026-115557",
+          "referencePage": "https://bugs.python.org/",
+          "cvss": 9.399999618530273,
+          "detectedPaths": [
+            "text-f579caf0"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Python CVE-2026-115557 Certificate Validation Vulnerability",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 6466,
+          "patchStatus": 0,
+          "dontPatch": true,
+          "cveList": "CVE-2026-115557",
+          "referencePage": "https://bugs.python.org/",
+          "cvss": 9.399999618530273,
+          "detectedPaths": [
+            "text-498223fb",
+            "text-4efaf889",
+            "text-71fc98c1"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Python CVE-2026-115557 Certificate Validation Vulnerability",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 6466,
+          "patchStatus": 0,
+          "dontPatch": true,
+          "cveList": "CVE-2026-115557",
+          "referencePage": "https://bugs.python.org/",
+          "cvss": 9.399999618530273,
+          "detectedPaths": [
+            "text-b5260390"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Python CVE-2026-115557 Certificate Validation Vulnerability",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 6466,
+          "patchStatus": 0,
+          "dontPatch": true,
+          "cveList": "CVE-2026-115557",
+          "referencePage": "https://bugs.python.org/",
+          "cvss": 9.399999618530273,
+          "detectedPaths": [
+            "text-f2ef9c6a"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Python CVE-2026-115557 Certificate Validation Vulnerability",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 6466,
+          "patchStatus": 0,
+          "dontPatch": true,
+          "cveList": "CVE-2026-115557",
+          "referencePage": "https://bugs.python.org/",
+          "cvss": 9.399999618530273,
+          "detectedPaths": [
+            "text-e3331439"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Python CVE-2026-115557 Certificate Validation Vulnerability",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 6466,
+          "patchStatus": 0,
+          "dontPatch": true,
+          "cveList": "CVE-2026-115557",
+          "referencePage": "https://bugs.python.org/",
+          "cvss": 9.399999618530273,
+          "detectedPaths": [
+            "text-f655f98a",
+            "text-8d5cc0d9",
+            "text-a6941b38",
+            "text-b5be1e57"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Python CVE-2026-115557 Certificate Validation Vulnerability",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 6466,
+          "patchStatus": 0,
+          "dontPatch": true,
+          "cveList": "CVE-2026-115557",
+          "referencePage": "https://bugs.python.org/",
+          "cvss": 9.399999618530273,
+          "detectedPaths": [
+            "text-b5be1e57",
+            "text-d208d77b"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerabilities fixed in Thunderbird 115.3",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 76647,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2023-5171,CVE-2023-5174,CVE-2023-5169,CVE-2023-5168,CVE-2023-5176",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2023-43",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerabilities fixed in Thunderbird 115.4.1",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 77192,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2023-5721,CVE-2023-5728,CVE-2023-5725,CVE-2023-5726,CVE-2023-5730,CVE-2023-5724,CVE-2023-5732,CVE-2023-5727",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2023-47",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerabilities fixed in Thunderbird 115.10",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 79243,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2024-3861,CVE-2024-3863,CVE-2024-3854,CVE-2024-3864,CVE-2024-3302,CVE-2024-3857,CVE-2024-3859,CVE-2024-2609,CVE-2024-3852",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2024-20",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerabilities fixed in Thunderbird 115.13",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 80487,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2024-6603,CVE-2024-6601,CVE-2024-6600,CVE-2024-6604,CVE-2024-6602",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2024-31",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerabilities fixed in Thunderbird 128",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 80488,
+          "patchStatus": 0,
+          "dontPatch": true,
+          "cveList": "CVE-2024-6615,CVE-2024-6606,CVE-2024-6608,CVE-2024-6612,CVE-2024-6613,CVE-2024-6607,CVE-2024-6609,CVE-2024-6610,CVE-2024-6614,CVE-2024-6611",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2024-32",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerabilities fixed in Thunderbird 115.14",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 80707,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2024-7525,CVE-2024-7522,CVE-2024-7529,CVE-2024-7521,CVE-2024-7519,CVE-2024-7526,CVE-2024-7527",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2024-38",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerabilities fixed in Thunderbird 115.15",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 81045,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2024-8382,CVE-2024-8384,CVE-2024-8381",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2024-44",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "PHP CVE-2024-11235 Use After Free Vulnerability",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 85135,
+          "patchStatus": 0,
+          "dontPatch": true,
+          "cveList": "CVE-2024-11235",
+          "referencePage": "https://bugs.php.net/",
+          "cvss": 9.199999809265137,
+          "detectedPaths": [
+            "text-af5b3992"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 128.10.2",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 85438,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2025-4919,CVE-2025-4918",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2025-40",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452",
+            "text-cc096a18"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 128.12",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 85828,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2025-6430,CVE-2025-6425,CVE-2025-6429,CVE-2025-6426,CVE-2025-6424",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2025-55",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452",
+            "text-cc096a18"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 128.13",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 86419,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2025-8030,CVE-2025-8032,CVE-2025-8031,CVE-2025-8028,CVE-2025-8033,CVE-2025-8029,CVE-2025-8027,CVE-2025-8034,CVE-2025-8035",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2025-62",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452",
+            "text-cc096a18"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 128.14",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 86819,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2025-9181,CVE-2025-9179,CVE-2025-9180,CVE-2025-9185",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2025-71",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452",
+            "text-cc096a18"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerabilities fixed in id-d4b32c1698cc Sonoma 14.7.8",
+          "category": "Operating System",
+          "severity": "Critical",
+          "vulnerabilityId": 86839,
+          "patchStatus": 0,
+          "dontPatch": true,
+          "cveList": "CVE-2025-43300",
+          "referencePage": "https://support.apple.com/en-us/124928",
+          "cvss": 10.0,
+          "detectedPaths": [
+            "N/A"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Firefox 144.0.2",
+          "category": "Web Client",
+          "severity": "Critical",
+          "vulnerabilityId": 87646,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2025-12380",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2025-86",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-0bd919c8"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Firefox 145",
+          "category": "Web Client",
+          "severity": "Critical",
+          "vulnerabilityId": 87955,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2025-13021,CVE-2025-13018,CVE-2025-13013,CVE-2025-13019,CVE-2025-13027,CVE-2025-13022,CVE-2025-13026,CVE-2025-13020,CVE-2025-13017,CVE-2025-13024,CVE-2025-13014,CVE-2025-13015,CVE-2025-13012,CVE-2025-13016,CVE-2025-13025,CVE-2025-13023",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2025-87",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-0bd919c8"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Firefox 146",
+          "category": "Web Client",
+          "severity": "Critical",
+          "vulnerabilityId": 88534,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2025-14332,CVE-2025-14326,CVE-2025-14323,CVE-2025-14328,CVE-2025-14330,CVE-2025-14331,CVE-2025-14327,CVE-2025-14333,CVE-2025-14322,CVE-2025-14324,CVE-2025-14325,CVE-2025-14329,CVE-2025-14321",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2025-92",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-0bd919c8"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.6",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 88613,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2025-14328,CVE-2025-14324,CVE-2025-14329,CVE-2025-14323,CVE-2025-14322,CVE-2025-14333,CVE-2025-14330,CVE-2025-14331,CVE-2025-14321,CVE-2025-14325",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2025-96",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.6",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 88613,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2025-14328,CVE-2025-14324,CVE-2025-14329,CVE-2025-14323,CVE-2025-14322,CVE-2025-14333,CVE-2025-14330,CVE-2025-14331,CVE-2025-14321,CVE-2025-14325",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2025-96",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452",
+            "text-cc096a18"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Firefox 146.0.1",
+          "category": "Web Client",
+          "severity": "Critical",
+          "vulnerabilityId": 88734,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2025-14861,CVE-2025-14860",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2025-98",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-0bd919c8"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Firefox 147",
+          "category": "Web Client",
+          "severity": "Critical",
+          "vulnerabilityId": 89172,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-0886,CVE-2026-0892,CVE-2026-0880,CVE-2026-0888,CVE-2026-0877,CVE-2026-0889,CVE-2026-0883,CVE-2026-0885,CVE-2026-0881,CVE-2026-0884,CVE-2026-0891,CVE-2026-0890,CVE-2026-0882,CVE-2026-0887,CVE-2026-0878,CVE-2026-0879",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-01",
+          "cvss": 10.0,
+          "detectedPaths": [
+            "text-0bd919c8"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.7",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 89188,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-0890,CVE-2026-0882,CVE-2026-0884,CVE-2026-0879,CVE-2026-0885,CVE-2026-0878,CVE-2025-14327,CVE-2026-0877,CVE-2026-0883,CVE-2026-0880,CVE-2026-0891,CVE-2026-0887,CVE-2026-0886",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-05",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452",
+            "text-cc096a18"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.7",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 89188,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-0890,CVE-2026-0882,CVE-2026-0884,CVE-2026-0879,CVE-2026-0885,CVE-2026-0878,CVE-2025-14327,CVE-2026-0877,CVE-2026-0883,CVE-2026-0880,CVE-2026-0891,CVE-2026-0887,CVE-2026-0886",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-05",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.8",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 90121,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-2785,CVE-2026-2760,CVE-2026-2777,CVE-2026-2792,CVE-2026-2759,CVE-2026-2770,CVE-2026-2791,CVE-2026-2768,CVE-2026-2764,CVE-2026-2787,CVE-2026-2769,CVE-2026-2789,CVE-2026-2783,CVE-2026-2782,CVE-2026-2790,CVE-2026-2781,CVE-2026-2757,CVE-2026-2779,CVE-2026-2761,CVE-2026-2771,CVE-2026-2762,CVE-2026-2772,CVE-2026-2788,CVE-2026-2784,CVE-2026-2763,CVE-2026-2778,CVE-2026-2786,CVE-2026-2766,CVE-2026-2793,CVE-2026-2773,CVE-2026-2758,CVE-2026-2765,CVE-2026-2775,CVE-2026-2780,CVE-2026-2776,CVE-2026-2767,CVE-2026-2774",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-17",
+          "cvss": 10.0,
+          "detectedPaths": [
+            "text-70a5d452",
+            "text-cc096a18"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.8",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 90121,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-2785,CVE-2026-2760,CVE-2026-2777,CVE-2026-2792,CVE-2026-2759,CVE-2026-2770,CVE-2026-2791,CVE-2026-2768,CVE-2026-2764,CVE-2026-2787,CVE-2026-2769,CVE-2026-2789,CVE-2026-2783,CVE-2026-2782,CVE-2026-2790,CVE-2026-2781,CVE-2026-2757,CVE-2026-2779,CVE-2026-2761,CVE-2026-2771,CVE-2026-2762,CVE-2026-2772,CVE-2026-2788,CVE-2026-2784,CVE-2026-2763,CVE-2026-2778,CVE-2026-2786,CVE-2026-2766,CVE-2026-2793,CVE-2026-2773,CVE-2026-2758,CVE-2026-2765,CVE-2026-2775,CVE-2026-2780,CVE-2026-2776,CVE-2026-2767,CVE-2026-2774",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-17",
+          "cvss": 10.0,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Firefox 148",
+          "category": "Web Client",
+          "severity": "Critical",
+          "vulnerabilityId": 90124,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-2757,CVE-2026-2758,CVE-2026-2759,CVE-2026-2760,CVE-2026-2761,CVE-2026-2762,CVE-2026-2763,CVE-2026-2764,CVE-2026-2765,CVE-2026-2766,CVE-2026-2767,CVE-2026-2768,CVE-2026-2769,CVE-2026-2770,CVE-2026-2771,CVE-2026-2772,CVE-2026-2773,CVE-2026-2774,CVE-2026-2775,CVE-2026-2776,CVE-2026-2777,CVE-2026-2778,CVE-2026-2779,CVE-2026-2780,CVE-2026-2781,CVE-2026-2782,CVE-2026-2783,CVE-2026-2784,CVE-2026-2785,CVE-2026-2786,CVE-2026-2787,CVE-2026-2788,CVE-2026-2789,CVE-2026-2790,CVE-2026-2791,CVE-2026-2792,CVE-2026-2793,CVE-2026-2794,CVE-2026-2795,CVE-2026-2796,CVE-2026-2797,CVE-2026-2798,CVE-2026-2799,CVE-2026-2800,CVE-2026-2801,CVE-2026-2802,CVE-2026-2803,CVE-2026-2804,CVE-2026-2805,CVE-2026-2806,CVE-2026-2807",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-13",
+          "cvss": 10.0,
+          "detectedPaths": [
+            "text-0bd919c8"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Firefox 149",
+          "category": "Web Client",
+          "severity": "Critical",
+          "vulnerabilityId": 91722,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-4726,CVE-2026-4704,CVE-2026-4692,CVE-2026-4693,CVE-2026-4701,CVE-2026-4696,CVE-2026-4712,CVE-2026-4710,CVE-2026-4699,CVE-2026-4684,CVE-2026-4723,CVE-2026-4725,CVE-2026-4689,CVE-2026-4695,CVE-2026-4687,CVE-2026-4717,CVE-2026-4721,CVE-2026-4727,CVE-2026-4697,CVE-2026-4709,CVE-2026-4685,CVE-2026-4718,CVE-2026-4702,CVE-2026-4708,CVE-2026-4715,CVE-2026-4686,CVE-2026-4714,CVE-2026-4700,CVE-2026-4691,CVE-2026-4716,CVE-2026-4724,CVE-2025-59375,CVE-2026-4690,CVE-2026-4698,CVE-2026-4711,CVE-2026-4720,CVE-2026-4706,CVE-2026-4705,CVE-2026-4722,CVE-2026-4728,CVE-2026-4719,CVE-2026-4688,CVE-2026-4694,CVE-2026-4707,CVE-2026-4729,CVE-2026-4713",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-20",
+          "cvss": 10.0,
+          "detectedPaths": [
+            "text-0bd919c8"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerabilities fixed in id-d4b32c1698cc Sonoma 14.8.5",
+          "category": "Operating System",
+          "severity": "Critical",
+          "vulnerabilityId": 91758,
+          "patchStatus": 0,
+          "dontPatch": true,
+          "cveList": "CVE-2026-20633,CVE-2026-28832,CVE-2026-28866,CVE-2026-20639,CVE-2025-65082,CVE-2026-28862,CVE-2025-64505,CVE-2025-66200,CVE-2025-58098,CVE-2026-20657,CVE-2026-28838,CVE-2026-20693,CVE-2026-28825,CVE-2026-28835,CVE-2026-20699,CVE-2026-28828,CVE-2026-28829,CVE-2026-28886,CVE-2026-28879,CVE-2026-28894,CVE-2026-28824,CVE-2026-28817,CVE-2026-20692,CVE-2026-28880,CVE-2026-20637,CVE-2026-28827,CVE-2026-28878,CVE-2026-28892,CVE-2026-20607,CVE-2026-20688,CVE-2026-20697,CVE-2026-20690,CVE-2026-28822,CVE-2025-14524,CVE-2026-28818,CVE-2026-28876,CVE-2026-28816,CVE-2026-20701,CVE-2026-28834,CVE-2025-55753,CVE-2026-28831,CVE-2026-28891,CVE-2025-59775,CVE-2026-28864,CVE-2026-20668,CVE-2026-28888,CVE-2026-28868,CVE-2026-20694,CVE-2026-28821,CVE-2026-28865,CVE-2026-20695,CVE-2026-28839",
+          "referencePage": "https://support.apple.com/en-ca/126796",
+          "cvss": 9.300000190734863,
+          "detectedPaths": [
+            "N/A"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.9",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 91759,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-4694,CVE-2026-4707,CVE-2026-4698,CVE-2026-4716,CVE-2026-4715,CVE-2026-4690,CVE-2026-4710,CVE-2026-4712,CVE-2026-4692,CVE-2026-4702,CVE-2026-4705,CVE-2026-4693,CVE-2026-4684,CVE-2026-4701,CVE-2025-59375,CVE-2026-4697,CVE-2026-4685,CVE-2026-4699,CVE-2026-4691,CVE-2026-4704,CVE-2026-4706,CVE-2026-4721,CVE-2026-4696,CVE-2026-4687,CVE-2026-4371,CVE-2026-4714,CVE-2026-4686,CVE-2026-4713,CVE-2026-4718,CVE-2026-4689,CVE-2026-4719,CVE-2026-4717,CVE-2026-4700,CVE-2026-4711,CVE-2026-4695,CVE-2026-4688,CVE-2026-3889,CVE-2026-4709,CVE-2026-4708,CVE-2026-4720",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-24",
+          "cvss": 10.0,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.9",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 91759,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-4694,CVE-2026-4707,CVE-2026-4698,CVE-2026-4716,CVE-2026-4715,CVE-2026-4690,CVE-2026-4710,CVE-2026-4712,CVE-2026-4692,CVE-2026-4702,CVE-2026-4705,CVE-2026-4693,CVE-2026-4684,CVE-2026-4701,CVE-2025-59375,CVE-2026-4697,CVE-2026-4685,CVE-2026-4699,CVE-2026-4691,CVE-2026-4704,CVE-2026-4706,CVE-2026-4721,CVE-2026-4696,CVE-2026-4687,CVE-2026-4371,CVE-2026-4714,CVE-2026-4686,CVE-2026-4713,CVE-2026-4718,CVE-2026-4689,CVE-2026-4719,CVE-2026-4717,CVE-2026-4700,CVE-2026-4711,CVE-2026-4695,CVE-2026-4688,CVE-2026-3889,CVE-2026-4709,CVE-2026-4708,CVE-2026-4720",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-24",
+          "cvss": 10.0,
+          "detectedPaths": [
+            "text-70a5d452",
+            "text-cc096a18"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.9.1",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 92070,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-5731,CVE-2026-5732,CVE-2026-5734",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-29",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452",
+            "text-cc096a18"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.9.1",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 92070,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-5731,CVE-2026-5732,CVE-2026-5734",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-29",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Firefox 149.0.2",
+          "category": "Web Client",
+          "severity": "Critical",
+          "vulnerabilityId": 92073,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-5732,CVE-2026-5734,CVE-2026-5731,CVE-2026-5733,CVE-2026-5735",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-25",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-0bd919c8"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.10",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 92745,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-6769,CVE-2026-6748,CVE-2026-6786,CVE-2026-6765,CVE-2026-6776,CVE-2026-6747,CVE-2026-6764,CVE-2026-6757,CVE-2026-6762,CVE-2026-6766,CVE-2026-6751,CVE-2026-6771,CVE-2026-6763,CVE-2026-6746,CVE-2026-6754,CVE-2026-6752,CVE-2026-6770,CVE-2026-6767,CVE-2026-6759,CVE-2026-6750,CVE-2026-6753,CVE-2026-6785,CVE-2026-6761,CVE-2026-6772,CVE-2026-6749",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-34",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.10",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 92745,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-6769,CVE-2026-6748,CVE-2026-6786,CVE-2026-6765,CVE-2026-6776,CVE-2026-6747,CVE-2026-6764,CVE-2026-6757,CVE-2026-6762,CVE-2026-6766,CVE-2026-6751,CVE-2026-6771,CVE-2026-6763,CVE-2026-6746,CVE-2026-6754,CVE-2026-6752,CVE-2026-6770,CVE-2026-6767,CVE-2026-6759,CVE-2026-6750,CVE-2026-6753,CVE-2026-6785,CVE-2026-6761,CVE-2026-6772,CVE-2026-6749",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-34",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452",
+            "text-cc096a18"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Firefox 150",
+          "category": "Web Client",
+          "severity": "Critical",
+          "vulnerabilityId": 92748,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-6746,CVE-2026-6747,CVE-2026-6748,CVE-2026-6749,CVE-2026-6750,CVE-2026-6751,CVE-2026-6752,CVE-2026-6753,CVE-2026-6754,CVE-2026-6755,CVE-2026-6756,CVE-2026-6757,CVE-2026-6758,CVE-2026-6759,CVE-2026-6760,CVE-2026-6761,CVE-2026-6762,CVE-2026-6763,CVE-2026-6764,CVE-2026-6765,CVE-2026-6766,CVE-2026-6767,CVE-2026-6768,CVE-2026-6769,CVE-2026-6770,CVE-2026-6771,CVE-2026-6772,CVE-2026-6773,CVE-2026-6774,CVE-2026-6775,CVE-2026-6776,CVE-2026-6777,CVE-2026-6778,CVE-2026-6779,CVE-2026-6780,CVE-2026-6781,CVE-2026-6782,CVE-2026-6783,CVE-2026-6784,CVE-2026-6785,CVE-2026-6786,CVE-2026-7321,CVE-2026-8091",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-30",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-0bd919c8"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.10.1",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 93213,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-7320,CVE-2026-7321,CVE-2026-7322,CVE-2026-7323,CVE-2026-8091",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-39",
+          "cvss": 9.600000381469727,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.10.1",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 93213,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-7320,CVE-2026-7321,CVE-2026-7322,CVE-2026-7323,CVE-2026-8091",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-39",
+          "cvss": 9.600000381469727,
+          "detectedPaths": [
+            "text-70a5d452",
+            "text-cc096a18"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.10.2",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 93384,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-8090,CVE-2026-8094,CVE-2026-8092",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-44",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452",
+            "text-cc096a18"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.10.2",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 93384,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-8090,CVE-2026-8094,CVE-2026-8092",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-44",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Firefox 150.0.3",
+          "category": "Web Client",
+          "severity": "Critical",
+          "vulnerabilityId": 93568,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-8391,CVE-2026-8389,CVE-2026-8390,CVE-2026-8388,CVE-2026-8401",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-45",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-0bd919c8"
+          ],
+          "registryPaths": []
+        },
+        {
+          "title": "Security Vulnerability fixed in Thunderbird 140.11",
+          "category": "Applications",
+          "severity": "Critical",
+          "vulnerabilityId": 93699,
+          "patchStatus": 0,
+          "dontPatch": false,
+          "cveList": "CVE-2026-8401,CVE-2026-8968,CVE-2026-8954,CVE-2026-8953,CVE-2026-8962,CVE-2026-8974,CVE-2026-8946,CVE-2026-8391,CVE-2026-8950,CVE-2026-8955,CVE-2026-8959,CVE-2026-8961,CVE-2026-8970,CVE-2026-8949,CVE-2026-8958,CVE-2026-8975,CVE-2026-8388,CVE-2026-8947,CVE-2026-8956,CVE-2026-8957",
+          "referencePage": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-51",
+          "cvss": 9.800000190734863,
+          "detectedPaths": [
+            "text-70a5d452",
+            "text-cc096a18"
+          ],
+          "registryPaths": []
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_vulnerabilities",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_vulnerabilities--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

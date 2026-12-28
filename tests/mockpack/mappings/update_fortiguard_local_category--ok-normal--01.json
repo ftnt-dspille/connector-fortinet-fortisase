@@ -1,0 +1,52 @@
+{
+  "name": "update_fortiguard_local_category ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/fortiguard-local-categories/id-ae04ca906240"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "urls": [
+            "text-33878844"
+          ],
+          "threatWeight": "low",
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-ae04ca906240",
+            "categoryId": 155
+          },
+          "primaryKey": "id-ae04ca906240"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "update_fortiguard_local_category",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "update_fortiguard_local_category--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

@@ -1,0 +1,57 @@
+{
+  "name": "get_spa_network_configuration ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v1/private-access/network-configuration"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "config_state": "failed",
+        "bgp_design": "text-c5291a0e",
+        "bgp_router_ids_subnet": "text-f93aa9b8",
+        "as_number": "65206",
+        "recursive_next_hop": true,
+        "sdwan_rule_enable": true,
+        "sdwan_health_check_vm": "text-f2611dbf",
+        "multi_as": false,
+        "end_to_end_traffic_enable": true,
+        "branch_to_branch_traffic_enable": false,
+        "branch_to_client_traffic_enable": true,
+        "advertise_hub_priority": false,
+        "always_compare_med": false,
+        "deterministic_med": false,
+        "hub_solution": "text-e779bbd7",
+        "remote_asn": null,
+        "spac_bgp_router_ids_subnet": null
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_spa_network_configuration",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_spa_network_configuration--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

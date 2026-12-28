@@ -1,0 +1,42 @@
+{
+  "name": "create_service err-duplicate step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/resource-api/v2/security/services"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 400,
+      "error": {
+        "code": 51902,
+        "message": "A duplicate entry with primary key 'id-41f62cc380e8' already exists."
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_service",
+      "case": "err-duplicate",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"primaryKey\":\"id-41f62cc380e8\",\"protocol\":\"TCP/UDP/SCTP\",\"category\":\"id-0cdeba6b31a7\",\"proxy\":false,\"tcpPortrange\":[{\"destination\":{\"low\":18443}}]}"
+      }
+    }
+  },
+  "scenarioName": "create_service--err-duplicate",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

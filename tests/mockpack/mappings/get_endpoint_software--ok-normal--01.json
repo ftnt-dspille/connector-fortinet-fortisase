@@ -1,0 +1,364 @@
+{
+  "name": "get_endpoint_software ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/monitor-api/v1/endpoints/software-on-endpoint/316"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "software": [
+          {
+            "id": 5879,
+            "name": "text-d93a5f47",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 18506,
+            "name": "text-4b6174b8",
+            "vendor": "Adobe",
+            "version": "26.003.22210",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 14948,
+            "name": "text-70e533e4",
+            "vendor": "Adobe Systems Incorporated",
+            "version": "1.824.460.1203",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 8211,
+            "name": "text-425652c4",
+            "vendor": "Microsoft Corporation",
+            "version": "9389.17763.1.0",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 2361,
+            "name": "text-aecbbd36",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 2532,
+            "name": "text-d94f7e4a",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 9777,
+            "name": "text-bc413966",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 9068,
+            "name": "text-a2cb4bea",
+            "vendor": "Microsoft Corporation",
+            "version": "1.11.6.17763",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 3581,
+            "name": "text-d2c38863",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 6027,
+            "name": "text-0c03404e",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 7315,
+            "name": "text-c63ab32f",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.6054",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 91616,
+            "name": "text-00861da8",
+            "vendor": "Fortinet Technologies Inc",
+            "version": "7.4.7.2003",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 82702,
+            "name": "text-94794059",
+            "vendor": "Fortinet",
+            "version": "25.4.4",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 10825,
+            "name": "text-ffebc542",
+            "vendor": "id-e7657cde1af5 LLC",
+            "version": "159.0.8154.113",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 7189,
+            "name": "text-90a11d99",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 2393,
+            "name": "text-1337cfa2",
+            "vendor": "Microsoft Corporation",
+            "version": "9389.17763.348.0",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 32571,
+            "name": "text-dcdec214",
+            "vendor": "Microsoft Corporation",
+            "version": "159.0.4402.78",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 53850,
+            "name": "text-7b6c33b7",
+            "vendor": "Microsoft Corporation",
+            "version": "16.0.19127.20302",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 16987,
+            "name": "text-b155ab2d",
+            "vendor": "Microsoft Corporation",
+            "version": "14.50.35710",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 15564,
+            "name": "text-6011f472",
+            "vendor": "Microsoft Corporation",
+            "version": "14.50.35710",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 34811,
+            "name": "text-2a302936",
+            "vendor": "Microsoft Corporation",
+            "version": "14.50.35710",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 11844,
+            "name": "text-3f420059",
+            "vendor": "Microsoft Corporation",
+            "version": "14.50.35710",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 11408,
+            "name": "text-f2fe5563",
+            "vendor": "Microsoft Corporation",
+            "version": "14.50.35710.0",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 94377,
+            "name": "text-7b66f3f3",
+            "vendor": "Microsoft Corporation",
+            "version": "14.50.35710.0",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 8824,
+            "name": "text-4a457e11",
+            "vendor": "Microsoft Corporation",
+            "version": "9389.17763.1.0",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 4054,
+            "name": "text-4f2933f9",
+            "vendor": "Microsoft",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 1626,
+            "name": "text-179b87f0",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 19457,
+            "name": "text-5729c987",
+            "vendor": "Microsoft Corporation",
+            "version": "16.0.19127.20154",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 35716,
+            "name": "text-4f1c1a44",
+            "vendor": "Microsoft Corporation",
+            "version": "16.0.19029.20208",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 77737,
+            "name": "text-c3b1f013",
+            "vendor": "Microsoft Corporation",
+            "version": "16.0.11929.20376",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 887,
+            "name": "text-411302a7",
+            "vendor": "The Open-Shell Team",
+            "version": "4.4.169",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 4093,
+            "name": "text-13b65ae8",
+            "vendor": "Microsoft Corporation",
+            "version": "9389.17763.1.0",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 8614,
+            "name": "text-1b4b7185",
+            "vendor": "Microsoft Corporation",
+            "version": "198.51.100.171",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 6160,
+            "name": "text-ddb7ce24",
+            "vendor": "Microsoft Corporation",
+            "version": "9389.17763.6054.0",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 21015,
+            "name": "text-cf9a21be",
+            "vendor": "VMware, Inc.",
+            "version": "12.4.5.23787635",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 5331,
+            "name": "text-503c51f2",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 1494,
+            "name": "text-38187bf8",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 5723,
+            "name": "text-a5cba93f",
+            "vendor": "Microsoft Corporation",
+            "version": "9389.17763.1.0",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 1656,
+            "name": "text-4ac36f92",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 3042,
+            "name": "text-3199ce24",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.3232",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 3248,
+            "name": "text-c65f3269",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 6693,
+            "name": "text-e81347d4",
+            "vendor": "Assigned by your organization",
+            "version": "9389.17763.1.0",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 9513,
+            "name": "text-b64206a3",
+            "vendor": "Microsoft Corporation",
+            "version": "9389.17763.1.0",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 7921,
+            "name": "text-cc21f207",
+            "vendor": "Outlook.com, Hotmail, Live.com, MSN",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 3061,
+            "name": "text-4591697c",
+            "vendor": "Microsoft Corporation",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          },
+          {
+            "id": 6570,
+            "name": "text-8546e78e",
+            "vendor": "ms-resource:PublisherDisplayName",
+            "version": "10.0.17763.1",
+            "installDate": "1970-01-01"
+          }
+        ]
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_endpoint_software",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_endpoint_software--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

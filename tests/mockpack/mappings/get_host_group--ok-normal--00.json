@@ -1,0 +1,89 @@
+{
+  "name": "get_host_group ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/v1/oauth/token/"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "access_token": "REDACTED",
+      "expires_in": 3660,
+      "token_type": "Bearer",
+      "scope": "read write",
+      "refresh_token": "REDACTED",
+      "message": "successfully authenticated",
+      "status": "success"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_host_group",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"username\":\"user-45eead4f\",\"password\":\"REDACTED\",\"client_id\":\"id-9945bc3cd7d3\",\"grant_type\":\"password\"}"
+      },
+      "case_meta": {
+        "config": {
+          "server": "https://h2c9a0bf7.example.com",
+          "auth_method": "Username/Password",
+          "username": "user-45eead4f",
+          "password": "REDACTED",
+          "client_id": "id-9945bc3cd7d3",
+          "verify_ssl": true
+        },
+        "params": {
+          "host_group": "text-f4fb870f"
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "code": 200,
+          "data": [
+            {
+              "members": [
+                {
+                  "primaryKey": "id-ce8343c8eacc",
+                  "datasource": "text-a5f8cb2b"
+                },
+                {
+                  "primaryKey": "id-bdfd60953d0f",
+                  "datasource": "text-a5f8cb2b"
+                },
+                {
+                  "primaryKey": "id-d3ba4659739b",
+                  "datasource": "text-a5f8cb2b"
+                }
+              ],
+              "$meta": {
+                "inUse": true,
+                "static": false,
+                "secondaryKey": "id-97d8774bb66e",
+                "uuid": "1dd63e24-fa80-577f-a5ba-f6c4f1a46981"
+              },
+              "primaryKey": "id-97d8774bb66e"
+            }
+          ]
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "get_host_group--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

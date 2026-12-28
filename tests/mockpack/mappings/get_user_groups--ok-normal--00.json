@@ -1,0 +1,1128 @@
+{
+  "name": "get_user_groups ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/v1/oauth/token/"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "access_token": "REDACTED",
+      "expires_in": 3660,
+      "token_type": "Bearer",
+      "scope": "read write",
+      "refresh_token": "REDACTED",
+      "message": "successfully authenticated",
+      "status": "success"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_user_groups",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"username\":\"user-45eead4f\",\"password\":\"REDACTED\",\"client_id\":\"id-9945bc3cd7d3\",\"grant_type\":\"password\"}"
+      },
+      "case_meta": {
+        "config": {
+          "server": "https://h2c9a0bf7.example.com",
+          "auth_method": "Username/Password",
+          "username": "user-45eead4f",
+          "password": "REDACTED",
+          "client_id": "id-9945bc3cd7d3",
+          "verify_ssl": true
+        },
+        "params": {},
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "code": 200,
+          "data": [
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-1d6692bdcf34",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-99541532677c"
+              },
+              "primaryKey": "id-99541532677c"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-8826685ea12f",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-6621677d5b13"
+              },
+              "primaryKey": "id-6621677d5b13"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-798949751a61"
+              },
+              "primaryKey": "id-798949751a61"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-41a7cb1272e8",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-e41c5727dd2c"
+              },
+              "primaryKey": "id-e41c5727dd2c"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-bd26dcffc481",
+                    "datasource": "text-a2c1030d"
+                  },
+                  "matches": [
+                    "text-37990afd"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-5620a4a6864a"
+              },
+              "primaryKey": "id-5620a4a6864a"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-bd26dcffc481",
+                    "datasource": "text-a2c1030d"
+                  },
+                  "matches": [
+                    "text-0f5071d1"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-283bb1a1d624"
+              },
+              "primaryKey": "id-283bb1a1d624"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-b2363698b54c",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-95f5ce6d2318",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-56e0989254c8"
+              },
+              "primaryKey": "id-56e0989254c8"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-770cf639b014",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-a774dbadaf27",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-2011bd5a4e2c",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-0a1641104c37",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-5aab052925fc",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-e33b0462882c"
+              },
+              "primaryKey": "id-e33b0462882c"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-b414f6a75539",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-39820d6df70e"
+              },
+              "primaryKey": "id-39820d6df70e"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-c35e0db80dd8",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-58d581d8c730"
+              },
+              "primaryKey": "id-58d581d8c730"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-43338c0379e5",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-477f877ba9c1",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-1f54a39e48c3",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-a02e91454eee",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-0197316c14f6",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-9a0ee6eb6b56",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-bb493eb72786",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-0b20f81bebb5",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-6150f73ad3f3",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-177c988b8002",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-48591af01c09",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-c89116daf8aa",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-a8fb9668de2a",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-48b6601f49d6",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-1ce672a2f8b3",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-43ec6efc8030",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-22f77153979c"
+              },
+              "primaryKey": "id-22f77153979c"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-61f95352d5e3",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-4d02d8dab3e8"
+              },
+              "primaryKey": "id-4d02d8dab3e8"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-f21b967c0bbc",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-cecbcb753581"
+              },
+              "primaryKey": "id-cecbcb753581"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-efaccf9b6311",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-cfd45b01a9d1",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-78b9e4402a49"
+              },
+              "primaryKey": "id-78b9e4402a49"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-ade4f8a5"
+                  },
+                  "matches": [
+                    "text-3a7943c8"
+                  ]
+                },
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-42cb7087"
+                  },
+                  "matches": [
+                    "text-3a7943c8"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-a30bbd4ef496"
+              },
+              "primaryKey": "id-a30bbd4ef496"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-ade4f8a5"
+                  },
+                  "matches": [
+                    "text-10e84df3"
+                  ]
+                },
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-42cb7087"
+                  },
+                  "matches": [
+                    "text-10e84df3"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-80d788c9a1f1"
+              },
+              "primaryKey": "id-80d788c9a1f1"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-874bf61da1b8",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-103406d4aad7",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-fd69ecf79c3d"
+              },
+              "primaryKey": "id-fd69ecf79c3d"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-98e9beabc310",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-e89970b294a2",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-8755b134158d"
+              },
+              "primaryKey": "id-8755b134158d"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-cc1cd4e221ca",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-2dbccb50"
+                  },
+                  "matches": [
+                    "text-4a56a38c"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-cc48706aead1"
+              },
+              "primaryKey": "id-cc48706aead1"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-1b55d9ae740b"
+              },
+              "primaryKey": "id-1b55d9ae740b"
+            },
+            {
+              "groupType": "text-ca5ea954",
+              "localUsers": [
+                {
+                  "primaryKey": "id-045b001b198c",
+                  "datasource": "text-b2dee126"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-fe6afa31ea8c"
+              },
+              "primaryKey": "id-fe6afa31ea8c"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-eb1ec338d5ed",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-cc1cd4e221ca",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-85f616285c36"
+              },
+              "primaryKey": "id-85f616285c36"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-9adca7786661",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-8585a932126e"
+              },
+              "primaryKey": "id-8585a932126e"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-4fe7be4a8e18",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-7d0da46b6830",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-6c733077a913"
+              },
+              "primaryKey": "id-6c733077a913"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-cc1cd4e221ca",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-945835f53aef"
+              },
+              "primaryKey": "id-945835f53aef"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-4457ceb8db43",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-84691a671ea1"
+              },
+              "primaryKey": "id-84691a671ea1"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-fa0b23ff23fc",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-7c6e884dfa79",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-ec5eaec12531"
+              },
+              "primaryKey": "id-ec5eaec12531"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-8248c94e8d8e",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-c393f6018cf6",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-38509eb9f319"
+              },
+              "primaryKey": "id-38509eb9f319"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-2b0d0cd63ea7"
+              },
+              "primaryKey": "id-2b0d0cd63ea7"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-3d2a8d460695",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-f518d88a0f01"
+              },
+              "primaryKey": "id-f518d88a0f01"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-5034853b90e0"
+              },
+              "primaryKey": "id-5034853b90e0"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-36c33cae4c7d",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-80ba40cc8c5f"
+              },
+              "primaryKey": "id-80ba40cc8c5f"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-8f7a4b1ed527",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-857157a79d62"
+              },
+              "primaryKey": "id-857157a79d62"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-882de35d3f2a",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-7be61a50af96",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-149a6100405c",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-532814c7e813"
+              },
+              "primaryKey": "id-532814c7e813"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-b57675c07a57",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-80b9a60dad70"
+              },
+              "primaryKey": "id-80b9a60dad70"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-2dbccb50"
+                  },
+                  "matches": [
+                    "text-f31373d8"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-a4a4e5c9543f"
+              },
+              "primaryKey": "id-a4a4e5c9543f"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-42cb7087"
+                  },
+                  "matches": [
+                    "text-630c8c96"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-a46a733e6a63"
+              },
+              "primaryKey": "id-a46a733e6a63"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-dc07cd75fb09",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-fe0cba21fe93"
+              },
+              "primaryKey": "id-fe0cba21fe93"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-3fa045a5f92f",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-8b2f5ecce832"
+              },
+              "primaryKey": "id-8b2f5ecce832"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-7d0da46b6830",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-7d416ca434b1",
+                  "datasource": "text-f1580e6f"
+                },
+                {
+                  "primaryKey": "id-d353ef3715b7",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-756c1fe48381"
+              },
+              "primaryKey": "id-756c1fe48381"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-ade4f8a5"
+                  },
+                  "matches": [
+                    "text-b345787b"
+                  ]
+                },
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-42cb7087"
+                  },
+                  "matches": [
+                    "text-b345787b"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-c437d76274ed"
+              },
+              "primaryKey": "id-c437d76274ed"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-ade4f8a5"
+                  },
+                  "matches": [
+                    "text-1de5bd17"
+                  ]
+                },
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-42cb7087"
+                  },
+                  "matches": [
+                    "text-1de5bd17"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-fdf2f5120097"
+              },
+              "primaryKey": "id-fdf2f5120097"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-ade4f8a5"
+                  },
+                  "matches": [
+                    "text-661243c6"
+                  ]
+                },
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-42cb7087"
+                  },
+                  "matches": [
+                    "text-661243c6"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-045c9940fd80"
+              },
+              "primaryKey": "id-045c9940fd80"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-ade4f8a5"
+                  },
+                  "matches": [
+                    "text-4a56a38c"
+                  ]
+                },
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-42cb7087"
+                  },
+                  "matches": [
+                    "text-4a56a38c"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-bf2f5f370646"
+              },
+              "primaryKey": "id-bf2f5f370646"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-ade4f8a5"
+                  },
+                  "matches": [
+                    "text-9a5b5d65"
+                  ]
+                },
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-42cb7087"
+                  },
+                  "matches": [
+                    "text-9a5b5d65"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-6969a7abdcdc"
+              },
+              "primaryKey": "id-6969a7abdcdc"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-ade4f8a5"
+                  },
+                  "matches": [
+                    "text-1891a65c"
+                  ]
+                },
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-42cb7087"
+                  },
+                  "matches": [
+                    "text-1891a65c"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-5b735b9a5a73"
+              },
+              "primaryKey": "id-5b735b9a5a73"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-ade4f8a5"
+                  },
+                  "matches": [
+                    "text-ebe6cb51"
+                  ]
+                },
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-42cb7087"
+                  },
+                  "matches": [
+                    "text-ebe6cb51"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-35dd0ba5d7ff"
+              },
+              "primaryKey": "id-35dd0ba5d7ff"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [
+                {
+                  "primaryKey": "id-b1c6c3b70460",
+                  "datasource": "text-f1580e6f"
+                }
+              ],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-ade4f8a5"
+                  },
+                  "matches": [
+                    "text-3ac32a2c"
+                  ]
+                },
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-42cb7087"
+                  },
+                  "matches": [
+                    "text-3ac32a2c"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-fe2cb41bf8d9"
+              },
+              "primaryKey": "id-fe2cb41bf8d9"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-ade4f8a5"
+                  },
+                  "matches": [
+                    "text-a48d55c6"
+                  ]
+                },
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-42cb7087"
+                  },
+                  "matches": [
+                    "text-a48d55c6"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-caafda882fd9"
+              },
+              "primaryKey": "id-caafda882fd9"
+            },
+            {
+              "groupType": "text-83400e4f",
+              "localUsers": [],
+              "remoteUserGroups": [
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-ade4f8a5"
+                  },
+                  "matches": [
+                    "text-1206c3f3"
+                  ]
+                },
+                {
+                  "server": {
+                    "primaryKey": "id-e4e344a4d36a",
+                    "datasource": "text-42cb7087"
+                  },
+                  "matches": [
+                    "text-1206c3f3"
+                  ]
+                }
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-ddc4e8789ee4"
+              },
+              "primaryKey": "id-ddc4e8789ee4"
+            }
+          ]
+        },
+        "error": null,
+        "result_truncated": [
+          {
+            "path": "$.data",
+            "kept": 50,
+            "total": 105
+          }
+        ]
+      }
+    }
+  },
+  "scenarioName": "get_user_groups--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

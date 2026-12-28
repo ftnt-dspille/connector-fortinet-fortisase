@@ -1,0 +1,140 @@
+{
+  "name": "get_spa_service_connection ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v1/private-access/service-connections/6faa7e5a-50da-57f5-b224-ac83bb323206"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "id": "6faa7e5a-50da-57f5-b224-ac83bb323206",
+        "type": "overlay",
+        "config_state": "success",
+        "seq_num": 1,
+        "failed_message": null,
+        "config": {
+          "alias": "text-47c8a2bc",
+          "auth": "text-c2664b0e",
+          "bgp_peer_ip": "text-16a67d93",
+          "ipsec_cert_name": null,
+          "ipsec_ike_version": "2",
+          "ipsec_peer_name": null,
+          "ipsec_remote_gw": "text-ce80a944",
+          "loopback_interface_ip": null,
+          "overlay_network_id": "1",
+          "region_cost": {
+            "mia-f1": 5,
+            "sjc-f1": 5,
+            "iad-f1": 5,
+            "dfw-f1": 5
+          },
+          "route_map_tag": null
+        },
+        "common_config": {
+          "config_state": "failed",
+          "bgp_design": "text-c5291a0e",
+          "bgp_router_ids_subnet": "text-f93aa9b8",
+          "as_number": "65206",
+          "recursive_next_hop": true,
+          "sdwan_rule_enable": true,
+          "sdwan_health_check_vm": "text-f2611dbf",
+          "multi_as": false,
+          "end_to_end_traffic_enable": true,
+          "branch_to_branch_traffic_enable": false,
+          "branch_to_client_traffic_enable": true,
+          "advertise_hub_priority": false,
+          "always_compare_med": false,
+          "deterministic_med": false,
+          "hub_solution": "text-e779bbd7",
+          "remote_asn": null,
+          "spac_bgp_router_ids_subnet": null,
+          "interface": "text-946c9a95"
+        },
+        "ip_assigned": [
+          {
+            "id": "e98908c7-7396-56a6-9b6c-2837e925b548",
+            "sdwan_hub_id": null,
+            "sdwan_common_id": "text-f45a5b33",
+            "bgp_router_id": "text-349f51f9",
+            "site_id": "text-2602f67f",
+            "region": "text-4cb46623",
+            "custom_sla": null
+          },
+          {
+            "id": "597cdb11-9fe9-5ddb-9acd-cc5c42ab5ef0",
+            "sdwan_hub_id": null,
+            "sdwan_common_id": "text-f45a5b33",
+            "bgp_router_id": "text-c84253d4",
+            "site_id": "text-2ddd3a7a",
+            "region": "text-4cb46623",
+            "custom_sla": null
+          },
+          {
+            "id": "a7aaf10b-80d2-5855-bc0a-2b0beec276a8",
+            "sdwan_hub_id": null,
+            "sdwan_common_id": "text-f45a5b33",
+            "bgp_router_id": "text-2c7e4b90",
+            "site_id": "text-a19efb70",
+            "region": "text-0c6026cc",
+            "custom_sla": null
+          },
+          {
+            "id": "e6414b0a-e958-5f7e-9349-bc896f173751",
+            "sdwan_hub_id": null,
+            "sdwan_common_id": "text-f45a5b33",
+            "bgp_router_id": "text-8202471a",
+            "site_id": "text-d05fe766",
+            "region": "text-e27cc265",
+            "custom_sla": null
+          },
+          {
+            "id": "7acc5676-f7fb-5b33-a3c6-f1cf57da1b98",
+            "sdwan_hub_id": null,
+            "sdwan_common_id": "text-f45a5b33",
+            "bgp_router_id": "text-afe1834a",
+            "site_id": "text-f848158f",
+            "region": "text-4f7b7b72",
+            "custom_sla": null
+          },
+          {
+            "id": "408b1495-571a-5a82-9087-09eb9d7d923b",
+            "sdwan_hub_id": null,
+            "sdwan_common_id": "text-f45a5b33",
+            "bgp_router_id": "text-b6dc1029",
+            "site_id": "text-61d50e1b",
+            "region": "text-2b9576e1",
+            "custom_sla": null
+          }
+        ],
+        "as_number": null
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_spa_service_connection",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_spa_service_connection--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

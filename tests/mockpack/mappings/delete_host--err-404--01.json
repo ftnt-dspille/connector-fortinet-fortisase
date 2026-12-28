@@ -1,0 +1,42 @@
+{
+  "name": "delete_host err-404 step 1",
+  "priority": 5,
+  "request": {
+    "method": "DELETE",
+    "urlPath": "/resource-api/v2/network/hosts/id-e0af65ebe6d3"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 404,
+      "error": {
+        "code": 51901,
+        "message": "Resource Not Found: Unable to find the specified resource."
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "delete_host",
+      "case": "err-404",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "delete_host--err-404",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

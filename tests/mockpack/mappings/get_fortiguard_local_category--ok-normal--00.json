@@ -1,0 +1,85 @@
+{
+  "name": "get_fortiguard_local_category ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/v1/oauth/token/"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "access_token": "REDACTED",
+      "expires_in": 3660,
+      "token_type": "Bearer",
+      "scope": "read write",
+      "refresh_token": "REDACTED",
+      "message": "successfully authenticated",
+      "status": "success"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_fortiguard_local_category",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"username\":\"user-45eead4f\",\"password\":\"REDACTED\",\"client_id\":\"id-9945bc3cd7d3\",\"grant_type\":\"password\"}"
+      },
+      "case_meta": {
+        "config": {
+          "server": "https://h2c9a0bf7.example.com",
+          "auth_method": "Username/Password",
+          "username": "user-45eead4f",
+          "password": "REDACTED",
+          "client_id": "id-9945bc3cd7d3",
+          "verify_ssl": true
+        },
+        "params": {
+          "category": "id-0b933a194600"
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "code": 200,
+          "data": [
+            {
+              "urls": [
+                "text-a8937aaa",
+                "text-1f414e62",
+                "text-11ec02ca",
+                "text-9e334e08",
+                "text-9b74e85c",
+                "text-6cee5a90",
+                "text-dcde318e",
+                "text-51ee6257",
+                "text-1ea7fe65"
+              ],
+              "$meta": {
+                "static": false,
+                "secondaryKey": "id-0b933a194600",
+                "categoryId": 145
+              },
+              "primaryKey": "id-0b933a194600"
+            }
+          ]
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "get_fortiguard_local_category--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}
