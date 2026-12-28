@@ -1,0 +1,52 @@
+{
+  "name": "get_host ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/network/hosts/host-90f546af"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-90f546af",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-aea76f0ca2a7",
+            "uuid": "id-89421e7b3fd5"
+          },
+          "primaryKey": "id-aea76f0ca2a7"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_host",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_host--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

@@ -1,0 +1,133 @@
+{
+  "data_class": "tenant",
+  "connector_config": {
+    "server": "$env:FORTISASE_PORTAL_URL",
+    "auth_method": "Username/Password",
+    "username": "$env:FORTISASE_API_ID",
+    "password": "$env:FORTISASE_PASSWORD",
+    "client_id": "FortiSASE",
+    "verify_ssl": true
+  },
+  "cases": [
+    {
+      "operation": "get_services",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {},
+      "capture": {
+        "MP_SVC": "data.0.primaryKey"
+      }
+    },
+    {
+      "operation": "get_service",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "service_name": "$env:MP_SVC"
+      }
+    },
+    {
+      "operation": "generic_api_call",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "method": "GET",
+        "endpoint": "/resource-api/v2/network/hosts"
+      },
+      "capture": {
+        "MP_HOSTOBJ": "data.0.primaryKey"
+      }
+    },
+    {
+      "operation": "get_host",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "host_name": "$env:MP_HOSTOBJ"
+      }
+    },
+    {
+      "operation": "get_host",
+      "case": "err-404",
+      "kind": "error",
+      "variant": "404",
+      "params": {
+        "host_name": "mockpack-no-such-host"
+      }
+    },
+    {
+      "operation": "get_services",
+      "case": "err-400",
+      "kind": "error",
+      "variant": "400",
+      "params": {},
+      "config": {
+        "password": "REDACTED-wrong-on-purpose"
+      }
+    }
+  ],
+  "fields": {
+    "method": "keep",
+    "type": "keep",
+    "status": "keep",
+    "state": "keep",
+    "severity": "keep",
+    "classification": "keep",
+    "category": "keep",
+    "action": "keep",
+    "version": "keep",
+    "os": "keep",
+    "platform": "keep",
+    "time": "keep",
+    "timezone": "keep",
+    "level": "keep",
+    "protocol": "keep",
+    "verify_ssl": "keep",
+    "sha256": "keep",
+    "sha1": "keep",
+    "md5": "keep",
+    "limit": "keep",
+    "offset": "keep",
+    "scope": "keep",
+    "token_type": "keep",
+    "kind": "keep",
+    "ip": "keep",
+    "ipaddress": "keep",
+    "ip_address": "keep",
+    "hostname": "host",
+    "host": "host",
+    "fqdn": "host",
+    "computername": "host",
+    "username": "user",
+    "user_name": "user",
+    "firstname": "person",
+    "lastname": "person",
+    "first_name": "person",
+    "last_name": "person",
+    "displayname": "person",
+    "macaddress": "mac",
+    "mac_address": "mac",
+    "macaddresses": "mac",
+    "id": "id",
+    "uuid": "id",
+    "uid": "id",
+    "error": "keep",
+    "message": "keep",
+    "code": "keep",
+    "auth_method": "keep",
+    "error_description": "keep",
+    "grant_type": "keep",
+    "location": "keep",
+    "startip": "keep",
+    "endip": "keep",
+    "subnet": "keep",
+    "countryid": "keep",
+    "endpoint": "keep",
+    "client_id": "id",
+    "primarykey": "id",
+    "secondarykey": "id",
+    "host_name": "id",
+    "service_name": "id",
+    "server": "url"
+  }
+}

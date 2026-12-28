@@ -1,0 +1,65 @@
+{
+  "name": "get_service ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/services/id-dc01b51bfa08"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 1180
+              }
+            },
+            {
+              "destination": {
+                "low": 11443
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-dc01b51bfa08"
+          },
+          "primaryKey": "id-dc01b51bfa08"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_service",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_service--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

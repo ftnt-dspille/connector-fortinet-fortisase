@@ -1,0 +1,33 @@
+{
+  "schema_version": "1",
+  "name": "fortinet-fortisase",
+  "version": "0.1.0",
+  "vendor": "Fortinet",
+  "product": "FortiSASE",
+  "connector": "fortinet-fortisase",
+  "operations": [
+    "get_service",
+    "get_services",
+    "create_service",
+    "delete_service",
+    "get_host",
+    "create_host",
+    "delete_host",
+    "create_to_hub_policy",
+    "create_from_hub_policy",
+    "generic_api_call"
+  ],
+  "data_class": "tenant",
+  "recorded_at": null,
+  "api_version": "",
+  "sources": [
+    {
+      "vendor": "Fortinet",
+      "api_version": "",
+      "docs": "https://docs.fortinet.com/product/fortisase"
+    }
+  ],
+  "match": {
+    "query": "relaxed"
+  }
+}
