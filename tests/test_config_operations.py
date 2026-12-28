@@ -21,6 +21,7 @@ _auth = importlib.import_module('fortinet-fortisase.fortisase_api_auth')
 CONFIG = fake_fortisase.CONFIG
 V2 = CONFIG['server'] + '/resource-api/v2/'
 POLICY = 'security/outbound-policies'
+V1 = CONFIG['server'] + '/resource-api/v1/security/outbound/policies'
 
 
 @pytest.fixture
@@ -30,6 +31,10 @@ def fake(monkeypatch):
     monkeypatch.setattr(_auth, 'requests', fake)
     fake.add('POST', V2 + POLICY, {'code': 200, 'data': {'primaryKey': 'new'}})
     fake.add('GET', V2 + 'security/profile-groups', {'code': 200, 'data': [{'primaryKey': 'default'}]})
+    fake.add('GET', V1, {'code': 200, 'data': [
+        {'primaryKey': '1', 'name': 'first'}, {'primaryKey': '2', 'name': 'Allow-All', 'isStaticObject': True},
+        {'primaryKey': '3', 'name': 'new'}]})
+    fake.add('PUT', V1 + '/3', {'code': 200})
     return fake
 
 
@@ -89,3 +94,24 @@ def test_a_system_policy_is_left_alone(fake):
 def test_where_used_finds_the_group_that_holds_a_host(fake):
     result = run('find_object_usage', object_name='hq-servers')
     assert {'kind': 'host-groups', 'name': 'branch-blocklist', 'field': 'members', 'enabled': None} in result['data']
+
+
+def test_a_policy_asked_for_switched_off_is_off(fake):
+    run('create_policy', policy_type='Internet Access', policy_name='new', action='Deny', enabled='false')
+    assert sent(fake, 'POST')[-1]['enabled'] is False
+
+
+def moves(fake):
+    return [c['query'] for c in fake.capture if c['method'] == 'PUT' and c['url'].startswith(V1)]
+
+
+@pytest.mark.parametrize('position, query', [
+    (None, {'action': 'move', 'after': '1'}), ('Top', {'action': 'move', 'before': '1'})])
+def test_a_new_policy_is_moved_above_the_catch_all(fake, position, query):
+    run('create_policy', policy_type='Internet Access', policy_name='new', action='Deny', position=position)
+    assert moves(fake) == [query]
+
+
+def test_before_a_system_policy_means_after_your_own(fake):
+    run('move_policy', policy_type='Internet Access', policy_name='new', position='Before', reference_policy='Allow-All')
+    assert moves(fake) == [{'action': 'move', 'after': '1'}]

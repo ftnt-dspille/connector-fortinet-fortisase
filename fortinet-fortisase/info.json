@@ -1844,7 +1844,7 @@
     {
       "operation": "create_policy",
       "title": "Create Policy",
-      "description": "Creates a policy from plain names. New policies go to the bottom of the list; use Move Policy to place a block above the allows.",
+      "description": "Creates a policy from plain names. FortiSASE adds a policy below the catch-all, where it never matches, so an Internet Access, Private Access or From Hub policy is then moved to the position you choose.",
       "category": "containment",
       "annotation": "create_policy",
       "parameters": [
@@ -2004,6 +2004,22 @@
           "visible": true,
           "editable": true,
           "value": true
+        },
+        {
+          "title": "Position",
+          "description": "Where the new policy goes. Put a block at the Top.",
+          "tooltip": "Where the new policy goes. Put a block at the Top.",
+          "type": "select",
+          "name": "position",
+          "required": false,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Above Catch-All",
+            "Top",
+            "Leave At Bottom"
+          ],
+          "value": "Above Catch-All"
         }
       ],
       "enabled": true,
@@ -2469,18 +2485,20 @@
           "visible": true,
           "editable": true,
           "options": [
+            "Top",
+            "Above Catch-All",
             "Before",
             "After"
           ],
-          "value": "Before"
+          "value": "Top"
         },
         {
           "title": "Other Policy",
-          "description": "The policy to stand before or after.",
-          "tooltip": "The policy to stand before or after.",
+          "description": "The policy to stand before or after. Only for Before and After.",
+          "tooltip": "The policy to stand before or after. Only for Before and After.",
           "type": "text",
           "name": "reference_policy",
-          "required": true,
+          "required": false,
           "visible": true,
           "editable": true
         }

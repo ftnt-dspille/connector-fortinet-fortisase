@@ -20,6 +20,10 @@
 #   reports into alerts, deduplicated by sourceId; run it by hand or on a
 #   FortiSOAR schedule.
 #
+# From 1.1.0 there are also playbooks over the configuration operations: the blocklist policy and threat feeds,
+# web categories, user restriction, the policy review, safe deletion, contractor access, quarantine by host name
+# and edge devices.
+#
 # connectors: fortinet-fortisase
 
 collection: SOC Use-Cases - Fortinet FortiSASE
@@ -578,6 +582,833 @@ playbooks:
     filters:
     - {field: sourceId, operator: like, value: "FS-VULN-%"}
     limit: 200
+    next: Done
+
+  - name: Done
+    type: end
+
+- name: "FortiSASE - Set Up Blocklist Policy"
+  description: "Run once. Makes an address group and a Deny policy that uses it as a destination, placed at the top, so that Block Host only has to fill the group. Safe to run again."
+  is_active: true
+  parameters:
+    group_name: string
+    policy_name: string
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: false
+    button_label: FortiSASE - Set Up Blocklist Policy
+    inputVariables:
+      - {name: group_name, label: Blocklist Group, type: string, dataType: text, formType: text, required: false, tooltip: "Default SOAR-Blocklist"}
+      - {name: policy_name, label: Policy Name, type: string, dataType: text, formType: text, required: false, tooltip: "Default SOAR Block"}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      group_name: "{{ vars.input.params.group_name | default('SOAR-Blocklist', true) }}"
+      policy_name: "{{ vars.input.params.policy_name | default('SOAR Block', true) }}"
+    next: Get Group
+
+  - name: Get Group
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_host_group
+    ignore_errors: true
+    params:
+      host_group: "{{ vars.group_name }}"
+    next: Group Exists
+
+  - name: Group Exists
+    type: decision
+    conditions:
+    - display: Yes
+      when: "{{ vars.steps.Get_Group.data.data is defined and vars.steps.Get_Group.data.data | length > 0 }}"
+      next: Get Policy
+    default: Create Group
+
+  - name: Create Group
+    type: connector
+    connector: fortinet-fortisase
+    operation: create_host_group
+    params:
+      host_group: "{{ vars.group_name }}"
+    next: Get Policy
+
+  - name: Get Policy
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_policy
+    ignore_errors: true
+    params:
+      policy_type: "Internet Access"
+      policy_name: "{{ vars.policy_name }}"
+    next: Policy Exists
+
+  - name: Policy Exists
+    type: decision
+    conditions:
+    - display: Yes
+      when: "{{ vars.steps.Get_Policy.data.data is defined and vars.steps.Get_Policy.data.data | length > 0 }}"
+      next: Place Policy
+    default: Create Policy
+
+  - name: Create Policy
+    type: connector
+    connector: fortinet-fortisase
+    operation: create_policy
+    params:
+      policy_type: "Internet Access"
+      policy_name: "{{ vars.policy_name }}"
+      action: "Deny"
+      destinations: "{{ vars.group_name }}"
+      comments: "Filled by SOAR"
+    next: Place Policy
+
+  - name: Place Policy
+    type: connector
+    connector: fortinet-fortisase
+    operation: move_policy
+    comment: "The order decides: the block has to be read before the allow."
+    params:
+      policy_type: "Internet Access"
+      policy_name: "{{ vars.policy_name }}"
+      position: "Top"
+    next: Done
+
+  - name: Done
+    type: end
+
+- name: "FortiSASE - Block Threat Feed"
+  description: "Subscribes FortiSASE to an external list of addresses and denies traffic to it. Safe to run again."
+  is_active: true
+  parameters:
+    feed_name: string
+    feed_url: string
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: true
+    button_label: FortiSASE - Block Threat Feed
+    inputVariables:
+      - {name: feed_name, label: Feed Name, type: string, dataType: text, formType: text, required: true, tooltip: "A short name for the feed"}
+      - {name: feed_url, label: Feed URL, type: string, dataType: text, formType: text, required: true, tooltip: "Where FortiSASE reads the list"}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      feed_name: "{{ vars.input.params.feed_name }}"
+      feed_url: "{{ vars.input.params.feed_url }}"
+      policy_name: "{{ ('Block ' ~ vars.input.params.feed_name) | truncate(35, true, '') }}"
+    next: Read Feeds
+
+  - name: Read Feeds
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_threat_feeds
+    params:
+      feed_type: "IP Address"
+    next: Feed Exists
+
+  - name: Feed Exists
+    type: decision
+    conditions:
+    - display: Yes
+      when: "{{ vars.feed_name in (vars.steps.Read_Feeds.data.data | map(attribute='primaryKey') | list) }}"
+      next: Get Policy
+    default: Create Feed
+
+  - name: Create Feed
+    type: connector
+    connector: fortinet-fortisase
+    operation: create_threat_feed
+    params:
+      feed_type: "IP Address"
+      feed_name: "{{ vars.feed_name }}"
+      uri: "{{ vars.feed_url }}"
+    next: Get Policy
+
+  - name: Get Policy
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_policy
+    ignore_errors: true
+    params:
+      policy_type: "Internet Access"
+      policy_name: "{{ vars.policy_name }}"
+    next: Policy Exists
+
+  - name: Policy Exists
+    type: decision
+    conditions:
+    - display: Yes
+      when: "{{ vars.steps.Get_Policy.data.data is defined and vars.steps.Get_Policy.data.data | length > 0 }}"
+      next: Place Policy
+    default: Create Policy
+
+  - name: Create Policy
+    type: connector
+    connector: fortinet-fortisase
+    operation: create_policy
+    params:
+      policy_type: "Internet Access"
+      policy_name: "{{ vars.policy_name }}"
+      action: "Deny"
+      destinations: "{{ vars.feed_name }}"
+    next: Place Policy
+
+  - name: Place Policy
+    type: connector
+    connector: fortinet-fortisase
+    operation: move_policy
+    params:
+      policy_type: "Internet Access"
+      policy_name: "{{ vars.policy_name }}"
+      position: "Top"
+    next: Report
+
+  - name: Report
+    type: set_variable
+    vars:
+      result: "{{ vars.policy_name }}"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: "FortiSASE: the policy {{ vars.policy_name }} denies the threat feed {{ vars.feed_name }}."
+    next: Done
+
+  - name: Done
+    type: end
+
+- name: "FortiSASE - Set Web Category Action"
+  description: "Blocks, warns on or reopens a web category for the users of one profile group, and records the action it replaced so that it can be put back."
+  is_active: true
+  parameters:
+    profile_name: string
+    category: string
+    action: string
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: true
+    button_label: FortiSASE - Set Web Category Action
+    inputVariables:
+      - {name: profile_name, label: Profile Group, type: string, dataType: text, formType: text, required: true, tooltip: "The profile group whose web filter changes"}
+      - {name: category, label: Category, type: string, dataType: text, formType: text, required: true, tooltip: "A FortiGuard category name or number, or a local category"}
+      - {name: action, label: Action, type: string, dataType: text, formType: text, required: false, tooltip: "Block, Warning, Monitor or Disable. Default Block"}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      profile_name: "{{ vars.input.params.profile_name }}"
+      category: "{{ vars.input.params.category }}"
+      action: "{{ vars.input.params.action | default('Block', true) }}"
+    next: Set Category
+
+  - name: Set Category
+    type: connector
+    connector: fortinet-fortisase
+    operation: set_web_filter_category_action
+    params:
+      profile_name: "{{ vars.profile_name }}"
+      category: "{{ vars.category }}"
+      action: "{{ vars.action }}"
+    next: Report
+
+  - name: Report
+    type: set_variable
+    vars:
+      previous: "{{ vars.steps.Set_Category.data.previous_action | default('not set', true) }}"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: "FortiSASE: {{ vars.category }} is now {{ vars.action }} in {{ vars.profile_name }}. It was {{ vars.steps.Set_Category.data.previous_action | default('not set', true) }}."
+    next: Done
+
+  - name: Done
+    type: end
+
+- name: "FortiSASE - Restrict User"
+  description: "Puts a user in a restricted group that a policy names, then drops their sessions so that it applies at once."
+  is_active: true
+  parameters:
+    username: string
+    group_name: string
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: true
+    button_label: FortiSASE - Restrict User
+    inputVariables:
+      - {name: username, label: FortiSASE User, type: string, dataType: text, formType: text, required: true, tooltip: "The user name"}
+      - {name: group_name, label: Restricted Group, type: string, dataType: text, formType: text, required: false, tooltip: "The user group your restricting policy names. Default SOAR-Restricted"}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      username: "{{ vars.input.params.username }}"
+      group_name: "{{ vars.input.params.group_name | default('SOAR-Restricted', true) }}"
+    next: Get Group
+
+  - name: Get Group
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_user_group
+    ignore_errors: true
+    params:
+      user_group: "{{ vars.group_name }}"
+    next: Group Exists
+
+  - name: Group Exists
+    type: decision
+    conditions:
+    - display: Yes
+      when: "{{ vars.steps.Get_Group.data.data is defined and vars.steps.Get_Group.data.data | length > 0 }}"
+      next: Change Group
+    default: Create Group
+
+  - name: Create Group
+    type: connector
+    connector: fortinet-fortisase
+    operation: create_user_group
+    params:
+      user_group: "{{ vars.group_name }}"
+    next: Change Group
+
+  - name: Change Group
+    type: connector
+    connector: fortinet-fortisase
+    operation: add_users_to_user_group
+    params:
+      user_group: "{{ vars.group_name }}"
+      usernames: "{{ vars.username }}"
+    next: Deauth VPN
+
+  - name: Deauth VPN
+    type: connector
+    connector: fortinet-fortisase
+    operation: deauth_vpn_sessions
+    ignore_errors: true
+    params:
+      usernames: "{{ vars.username }}"
+    next: Deauth SWG
+
+  - name: Deauth SWG
+    type: connector
+    connector: fortinet-fortisase
+    operation: deauth_swg_sessions
+    ignore_errors: true
+    params:
+      usernames: "{{ vars.username }}"
+    next: Report
+
+  - name: Report
+    type: set_variable
+    vars:
+      result: "restricted"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: "FortiSASE: {{ vars.username }} is restricted (group {{ vars.group_name }}) and their sessions were dropped."
+    next: Done
+
+  - name: Done
+    type: end
+
+- name: "FortiSASE - Lift User Restriction"
+  description: "Takes a user out of the restricted group and drops their sessions so that it applies at once. The undo of Restrict User."
+  is_active: true
+  parameters:
+    username: string
+    group_name: string
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: true
+    button_label: FortiSASE - Lift User Restriction
+    inputVariables:
+      - {name: username, label: FortiSASE User, type: string, dataType: text, formType: text, required: true, tooltip: "The user name"}
+      - {name: group_name, label: Restricted Group, type: string, dataType: text, formType: text, required: false, tooltip: "The user group your restricting policy names. Default SOAR-Restricted"}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      username: "{{ vars.input.params.username }}"
+      group_name: "{{ vars.input.params.group_name | default('SOAR-Restricted', true) }}"
+    next: Get Group
+
+  - name: Get Group
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_user_group
+    ignore_errors: true
+    params:
+      user_group: "{{ vars.group_name }}"
+    next: Group Exists
+
+  - name: Group Exists
+    type: decision
+    conditions:
+    - display: Yes
+      when: "{{ vars.steps.Get_Group.data.data is defined and vars.steps.Get_Group.data.data | length > 0 }}"
+      next: Change Group
+    default: Create Group
+
+  - name: Create Group
+    type: connector
+    connector: fortinet-fortisase
+    operation: create_user_group
+    params:
+      user_group: "{{ vars.group_name }}"
+    next: Change Group
+
+  - name: Change Group
+    type: connector
+    connector: fortinet-fortisase
+    operation: remove_users_from_user_group
+    params:
+      user_group: "{{ vars.group_name }}"
+      usernames: "{{ vars.username }}"
+    next: Deauth VPN
+
+  - name: Deauth VPN
+    type: connector
+    connector: fortinet-fortisase
+    operation: deauth_vpn_sessions
+    ignore_errors: true
+    params:
+      usernames: "{{ vars.username }}"
+    next: Deauth SWG
+
+  - name: Deauth SWG
+    type: connector
+    connector: fortinet-fortisase
+    operation: deauth_swg_sessions
+    ignore_errors: true
+    params:
+      usernames: "{{ vars.username }}"
+    next: Report
+
+  - name: Report
+    type: set_variable
+    vars:
+      result: "released"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: "FortiSASE: {{ vars.username }} is released (group {{ vars.group_name }}) and their sessions were dropped."
+    next: Done
+
+  - name: Done
+    type: end
+
+- name: "FortiSASE - Audit Internet Policies"
+  description: "Reads the Internet Access policies and lists those that are switched off, that allow everyone to everywhere, or that do not log. Changes nothing."
+  is_active: true
+  parameters:
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: true
+    button_label: FortiSASE - Audit Internet Policies
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      reviewed: "yes"
+    next: Read Policies
+
+  - name: Read Policies
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_outbound_policies
+    next: Sort Findings
+
+  - name: Sort Findings
+    type: set_variable
+    vars:
+      disabled: "{% set out = [] %}{% for p in vars.steps.Read_Policies.data.data if not p.enabled %}{% set _ = out.append(p.primaryKey) %}{% endfor %}{{ out | join(', ') }}"
+      open_allows: "{% set out = [] %}{% for p in vars.steps.Read_Policies.data.data if p.enabled and p.action == 'accept' and p.scope == 'all' and not p.users and (not p.destinations or 'all' in (p.destinations | map(attribute='primaryKey') | list)) %}{% set _ = out.append(p.primaryKey) %}{% endfor %}{{ out | join(', ') }}"
+      no_log: "{% set out = [] %}{% for p in vars.steps.Read_Policies.data.data if p.enabled and p.logTraffic == 'disable' %}{% set _ = out.append(p.primaryKey) %}{% endfor %}{{ out | join(', ') }}"
+    next: Report
+
+  - name: Report
+    type: set_variable
+    vars:
+      result: "done"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: "FortiSASE Internet Access policy review. Switched off: {{ vars.disabled or 'none' }}. Allow everyone to everywhere: {{ vars.open_allows or 'none' }}. Not logging: {{ vars.no_log or 'none' }}."
+    next: Done
+
+  - name: Done
+    type: end
+
+- name: "FortiSASE - Delete Unused Address Object"
+  description: "Deletes an address object only when no policy or group uses it, and otherwise says where it is used."
+  is_active: true
+  parameters:
+    object_name: string
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: true
+    button_label: FortiSASE - Delete Unused Address Object
+    inputVariables:
+      - {name: object_name, label: Address Object, type: string, dataType: text, formType: text, required: true, tooltip: "The address object to delete"}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      object_name: "{{ vars.input.params.object_name }}"
+    next: Find Usage
+
+  - name: Find Usage
+    type: connector
+    connector: fortinet-fortisase
+    operation: find_object_usage
+    params:
+      object_name: "{{ vars.object_name }}"
+    next: In Use
+
+  - name: In Use
+    type: decision
+    conditions:
+    - display: Yes
+      when: "{{ vars.steps.Find_Usage.data.in_use or vars.steps.Find_Usage.data.not_checked | length > 0 }}"
+      next: Report Kept
+    default: Delete Object
+
+  - name: Delete Object
+    type: connector
+    connector: fortinet-fortisase
+    operation: delete_host
+    params:
+      primaryKey: "{{ vars.object_name }}"
+    next: Report Deleted
+
+  - name: Report Deleted
+    type: set_variable
+    vars:
+      result: "deleted"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: "FortiSASE: the address object {{ vars.object_name }} was not used and is deleted."
+    next: Done
+
+  - name: Report Kept
+    type: set_variable
+    vars:
+      result: "kept"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: "FortiSASE: {{ vars.object_name }} was kept. Used by: {% for u in vars.steps.Find_Usage.data.data %}{{ u.kind }} {{ u.name }}; {% endfor %}Not checked: {{ vars.steps.Find_Usage.data.not_checked | join(', ') or 'none' }}."
+    next: Done
+
+  - name: Done
+    type: end
+
+- name: "FortiSASE - Prepare Contractor Access"
+  description: "Creates a profile group, a user group and a switched off Internet Access policy for a new group of outside users, ready for review. Safe to run again."
+  is_active: true
+  parameters:
+    name: string
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: true
+    button_label: FortiSASE - Prepare Contractor Access
+    inputVariables:
+      - {name: name, label: Name, type: string, dataType: text, formType: text, required: true, tooltip: "Short name, used for the groups and the policy"}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      name: "{{ vars.input.params.name | truncate(35, true, '') }}"
+    next: Get Profile Groups
+
+  - name: Get Profile Groups
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_profile_groups
+    next: Profile Group Exists
+
+  - name: Profile Group Exists
+    type: decision
+    conditions:
+    - display: Yes
+      when: "{{ vars.name in (vars.steps.Get_Profile_Groups.data.data | map(attribute='primaryKey') | list) }}"
+      next: Get User Group
+    default: Create Profile Group
+
+  - name: Create Profile Group
+    type: connector
+    connector: fortinet-fortisase
+    operation: create_profile_group
+    params:
+      profile_group: "{{ vars.name }}"
+    next: Get User Group
+
+  - name: Get User Group
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_user_group
+    ignore_errors: true
+    params:
+      user_group: "{{ vars.name }}"
+    next: User Group Exists
+
+  - name: User Group Exists
+    type: decision
+    conditions:
+    - display: Yes
+      when: "{{ vars.steps.Get_User_Group.data.data is defined and vars.steps.Get_User_Group.data.data | length > 0 }}"
+      next: Get Policy
+    default: Create User Group
+
+  - name: Create User Group
+    type: connector
+    connector: fortinet-fortisase
+    operation: create_user_group
+    params:
+      user_group: "{{ vars.name }}"
+    next: Get Policy
+
+  - name: Get Policy
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_policy
+    ignore_errors: true
+    params:
+      policy_type: "Internet Access"
+      policy_name: "{{ vars.name }}"
+    next: Policy Exists
+
+  - name: Policy Exists
+    type: decision
+    conditions:
+    - display: Yes
+      when: "{{ vars.steps.Get_Policy.data.data is defined and vars.steps.Get_Policy.data.data | length > 0 }}"
+      next: Report
+    default: Create Policy
+
+  - name: Create Policy
+    type: connector
+    connector: fortinet-fortisase
+    operation: create_policy
+    params:
+      policy_type: "Internet Access"
+      policy_name: "{{ vars.name }}"
+      action: "Accept"
+      users: "{{ vars.name }}"
+      profile_group: "{{ vars.name }}"
+      enabled: "false"
+    next: Report
+
+  - name: Report
+    type: set_variable
+    vars:
+      result: "ready"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: "FortiSASE: {{ vars.name }} is prepared. Add its users and web filter rules, then switch the policy on."
+    next: Done
+
+  - name: Done
+    type: end
+
+- name: "FortiSASE - Quarantine Host"
+  description: "Finds the managed endpoint of a host name and quarantines it."
+  is_active: true
+  parameters:
+    hostname: string
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: true
+    button_label: FortiSASE - Quarantine Host
+    inputVariables:
+      - {name: hostname, label: Host Name, type: string, dataType: text, formType: text, required: true, tooltip: "The host as FortiSASE Endpoints shows it"}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      hostname: "{{ vars.input.params.hostname | trim }}"
+    next: Read Endpoints
+
+  - name: Read Endpoints
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_endpoints
+    next: Match Host
+
+  - name: Match Host
+    type: set_variable
+    vars:
+      ids: "{% set out = [] %}{% for e in vars.steps.Read_Endpoints.data.data.endpoints if e.name | default(e.host, true) | lower == vars.hostname | lower %}{% set _ = out.append(e.deviceId | string) %}{% endfor %}{{ out | join(',') }}"
+    next: Found
+
+  - name: Found
+    type: decision
+    conditions:
+    - display: Yes
+      when: "{{ vars.ids | string | length > 0 }}"
+      next: Act
+    default: Report Not Found
+
+  - name: Act
+    type: connector
+    connector: fortinet-fortisase
+    operation: quarantine_endpoints
+    params:
+      device_ids: "{{ vars.ids }}"
+    next: Report
+
+  - name: Report
+    type: set_variable
+    vars:
+      result: "quarantined"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: "FortiSASE: {{ vars.hostname }} (device {{ vars.ids }}) was sent the request to be quarantined. Check the endpoint to confirm: an offline one does not change."
+    next: Done
+
+  - name: Report Not Found
+    type: set_variable
+    vars:
+      result: "not found"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: "FortiSASE: no managed endpoint is named {{ vars.hostname }}. Nothing was changed."
+    next: Done
+
+  - name: Done
+    type: end
+
+- name: "FortiSASE - Release Host"
+  description: "Finds the managed endpoint of a host name and releases it from quarantine. The undo of Quarantine Host."
+  is_active: true
+  parameters:
+    hostname: string
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: true
+    button_label: FortiSASE - Release Host
+    inputVariables:
+      - {name: hostname, label: Host Name, type: string, dataType: text, formType: text, required: true, tooltip: "The host as FortiSASE Endpoints shows it"}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      hostname: "{{ vars.input.params.hostname | trim }}"
+    next: Read Endpoints
+
+  - name: Read Endpoints
+    type: connector
+    connector: fortinet-fortisase
+    operation: get_endpoints
+    next: Match Host
+
+  - name: Match Host
+    type: set_variable
+    vars:
+      ids: "{% set out = [] %}{% for e in vars.steps.Read_Endpoints.data.data.endpoints if e.name | default(e.host, true) | lower == vars.hostname | lower %}{% set _ = out.append(e.deviceId | string) %}{% endfor %}{{ out | join(',') }}"
+    next: Found
+
+  - name: Found
+    type: decision
+    conditions:
+    - display: Yes
+      when: "{{ vars.ids | string | length > 0 }}"
+      next: Act
+    default: Report Not Found
+
+  - name: Act
+    type: connector
+    connector: fortinet-fortisase
+    operation: unquarantine_endpoints
+    params:
+      device_ids: "{{ vars.ids }}"
+    next: Report
+
+  - name: Report
+    type: set_variable
+    vars:
+      result: "released"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: "FortiSASE: {{ vars.hostname }} (device {{ vars.ids }}) was sent the request to be released. Check the endpoint to confirm: an offline one does not change."
+    next: Done
+
+  - name: Report Not Found
+    type: set_variable
+    vars:
+      result: "not found"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: "FortiSASE: no managed endpoint is named {{ vars.hostname }}. Nothing was changed."
+    next: Done
+
+  - name: Done
+    type: end
+
+- name: "FortiSASE - Authorize Edge Device"
+  description: "Authorizes a FortiGate or FortiExtender that is waiting to join."
+  is_active: true
+  parameters:
+    device_type: string
+    device_id: string
+  steps:
+  - name: Start
+    type: start
+    module: alerts
+    requires_record: true
+    button_label: FortiSASE - Authorize Edge Device
+    inputVariables:
+      - {name: device_type, label: Device Type, type: string, dataType: text, formType: text, required: false, tooltip: "FortiGate or FortiExtender. Default FortiGate"}
+      - {name: device_id, label: Device, type: string, dataType: text, formType: text, required: true, tooltip: "The device as FortiSASE lists it"}
+    next: Set Inputs
+
+  - name: Set Inputs
+    type: set_variable
+    vars:
+      device_type: "{{ vars.input.params.device_type | default('FortiGate', true) }}"
+      device_id: "{{ vars.input.params.device_id }}"
+    next: Authorize
+
+  - name: Authorize
+    type: connector
+    connector: fortinet-fortisase
+    operation: set_edge_device_status
+    params:
+      device_type: "{{ vars.device_type }}"
+      device_id: "{{ vars.device_id }}"
+      status: "Authorize"
+    next: Report
+
+  - name: Report
+    type: set_variable
+    vars:
+      result: "authorized"
+    message:
+      record: "{{ vars.input.records[0]['@id'] }}"
+      content: "FortiSASE: {{ vars.device_type }} {{ vars.device_id }} is authorized."
     next: Done
 
   - name: Done

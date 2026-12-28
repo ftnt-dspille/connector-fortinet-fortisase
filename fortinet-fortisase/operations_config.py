@@ -26,6 +26,13 @@ def _unavailable(err):
     return str(err).startswith(('403', '404'))
 
 
+def _flag(value, default):
+    """A checkbox arrives as a boolean, or as text from a playbook variable."""
+    if value in (None, ''):
+        return default
+    return str(value).strip().lower() not in ('false', 'no', '0', 'disable', 'disabled')
+
+
 # - kinds ---------------------------------------------------------------------------
 
 POLICY_TYPES = {
@@ -176,8 +183,7 @@ def create_policy(config, params):
     name = require(params, 'policy_name', 'create_policy')
     require(params, 'action', 'create_policy')
     co = FortiSASE(config)
-    enabled = params.get('enabled')
-    record = {'primaryKey': name, 'enabled': True if enabled in (None, '') else bool(enabled),
+    record = {'primaryKey': name, 'enabled': _flag(params.get('enabled'), True),
               'logTraffic': 'all',
               'schedule': {'primaryKey': 'always', 'datasource': 'security/recurring-schedules'}}
     record.update(_policy_body(co, params, path, 'create_policy'))
@@ -197,7 +203,13 @@ def create_policy(config, params):
         if path != 'security/internal-reverse-policies':
             record.setdefault('users', [])
             record.setdefault('destinations', [])
-    return _send(co, 'POST', path, _settle(record, path))
+    response = _send(co, 'POST', path, _settle(record, path))
+    # FortiSASE adds a policy below the catch-all, where it never matches
+    position = str(params.get('position') or 'Above Catch-All').lower()
+    policy_type = params.get('policy_type')
+    if policy_type in MOVABLE and position != 'leave at bottom':
+        response['order'] = _place(co, policy_type, name, position)
+    return response
 
 
 def update_policy(config, params):
@@ -262,24 +274,48 @@ def remove_from_policy(config, params):
     return _change_policy_members(config, params, 'remove_from_policy', False)
 
 
+def _order(co, policy_type):
+    """The policies of one list from the top, as the v1 route has them: it alone knows the order."""
+    base = f'/resource-api/v1/security/{MOVABLE[policy_type]}/policies'
+    return base, data_rows(co.make_rest_call(base, 'GET'))
+
+
+def _place(co, policy_type, name, position, other=None):
+    """Moves a policy and returns the names in their new order. FortiSASE refuses a move above a system
+    policy (the catch-all is one), so "above the catch-all" is written as "after the last of your own"."""
+    base, rows = _order(co, policy_type)
+    ids = {str(r.get('name')): str(r.get('primaryKey')) for r in rows}
+    own = [str(r.get('name')) for r in rows if not (r.get('isStaticObject') or r.get('implicit'))
+           and str(r.get('name')) != name]
+    if name not in ids:
+        raise ConnectorError(f"Policy '{name}' was not found among the {policy_type} policies")
+    if position in ('top', 'above catch-all'):
+        if not own:
+            return [str(r.get('name')) for r in rows]
+        where, other = ('before', own[0]) if position == 'top' else ('after', own[-1])
+    else:
+        if other not in ids:
+            raise ConnectorError(f"Policy '{other}' was not found among the {policy_type} policies")
+        where = position
+        if where == 'before' and any(str(r.get('name')) == other and r.get('isStaticObject') for r in rows):
+            if not own:
+                return [str(r.get('name')) for r in rows]
+            where, other = 'after', own[-1]
+    co.make_rest_call(f'{base}/{quote(ids[name])}', 'PUT', params={'action': 'move', where: ids[other]})
+    return [str(r.get('name')) for r in _order(co, policy_type)[1]]
+
+
 def move_policy(config, params):
     """Changes where a policy stands: policies are read from the top and the first match decides."""
     policy_type = require(params, 'policy_type', 'move_policy')
     if policy_type not in MOVABLE:
         raise ConnectorError(f"Only these policies can be moved: {', '.join(MOVABLE)}")
     name = require(params, 'policy_name', 'move_policy')
-    other = require(params, 'reference_policy', 'move_policy')
-    where = require(params, 'position', 'move_policy').lower()
-    if where not in ('before', 'after'):
-        raise ConnectorError("Position must be Before or After")
-    co = FortiSASE(config)
-    base = f'/resource-api/v1/security/{MOVABLE[policy_type]}/policies'
-    ids = {str(r.get('name')): str(r.get('primaryKey')) for r in data_rows(co.make_rest_call(base, 'GET'))}
-    for wanted in (name, other):
-        if wanted not in ids:
-            raise ConnectorError(f"Policy '{wanted}' was not found among the {policy_type} policies")
-    co.make_rest_call(f'{base}/{quote(ids[name])}', 'PUT', params={'action': 'move', where: ids[other]})
-    order = [str(r.get('name')) for r in data_rows(co.make_rest_call(base, 'GET'))]
+    position = require(params, 'position', 'move_policy').lower()
+    if position not in ('top', 'before', 'after', 'above catch-all'):
+        raise ConnectorError("Position must be Top, Above Catch-All, Before or After")
+    other = require(params, 'reference_policy', 'move_policy') if position in ('before', 'after') else None
+    order = _place(FortiSASE(config), policy_type, name, position, other)
     return {'code': 200, 'data': {'primaryKey': name}, 'order': order}
 
 
@@ -509,7 +545,7 @@ def create_dns_rule(config, params):
     body = {'primaryKey': str(max(numbers, default=0) + 1),
             'primaryDns': require(params, 'primary_dns', 'create_dns_rule'),
             'domains': as_list(require(params, 'domains', 'create_dns_rule')),
-            'popDnsOverride': {}, 'forPrivate': bool(params.get('for_private'))}
+            'popDnsOverride': {}, 'forPrivate': _flag(params.get('for_private'), False)}
     if params.get('secondary_dns'):
         body['secondaryDns'] = params['secondary_dns']
     return _send(FortiSASE(config), 'POST', 'network/dns-rules', body)
