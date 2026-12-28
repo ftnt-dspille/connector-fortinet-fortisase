@@ -2,7 +2,7 @@
   "data": [
     {
       "@type": "WorkflowCollection",
-      "name": "Sample - Fortinet FortiSASE - 1.0.5",
+      "name": "Sample - Fortinet FortiSASE - 1.1.0",
       "description": "FortiSASE is a cloud-delivered security service edge (SSE) solution that provides always-on secure access to private applications. This connector facilitates automated operations to manage services, address objects and groups, local web-filter categories, users, endpoints, sessions and policies.",
       "visible": true,
       "image": null,
@@ -88,7 +88,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "get_service",
                 "operationTitle": "Get Service",
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -195,7 +195,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "get_services",
                 "operationTitle": "Get Services List",
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -314,7 +314,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "create_service",
                 "operationTitle": "Create Service",
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -423,7 +423,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "delete_service",
                 "operationTitle": "Delete Service",
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -532,7 +532,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "get_host",
                 "operationTitle": "Get Host",
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -644,7 +644,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "create_host",
                 "operationTitle": "Create Host",
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -753,7 +753,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "delete_host",
                 "operationTitle": "Delete Host",
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -863,7 +863,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "generic_api_call",
                 "operationTitle": "Generic API Call",
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "step_variables": [],
                 "pickFromTenant": false
@@ -1046,7 +1046,7 @@
                 "params": {
                   "host_name": "{{ vars.address_name }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Host",
                 "step_variables": [],
@@ -1100,7 +1100,7 @@
                   "type": "IP Mask",
                   "subnet": "{{ vars.subnet }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host",
                 "step_variables": [],
@@ -1125,7 +1125,7 @@
                 "params": {
                   "host_group": "{{ vars.group_name }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Host Group",
                 "step_variables": [],
@@ -1179,7 +1179,7 @@
                     "{{ vars.address_name }}"
                   ]
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host Group",
                 "step_variables": [],
@@ -1206,7 +1206,7 @@
                     "{{ vars.address_name }}"
                   ]
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Add Hosts To Host Group",
                 "step_variables": [],
@@ -1231,7 +1231,7 @@
                   "method": "GET",
                   "endpoint": "/resource-api/v2/security/outbound-policies/{{ vars.policy_name }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Generic API Call",
                 "step_variables": [],
@@ -1284,7 +1284,7 @@
                   "endpoint": "/resource-api/v2/security/outbound-policies/{{ vars.policy_name }}",
                   "data": "{{ vars.steps.Get_Policy.data.data[0] | combine({'destinations': (vars.steps.Get_Policy.data.data[0].destinations | default([])) + [{'primaryKey': vars.group_name, 'datasource': 'network/host-groups'}]}) }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Generic API Call",
                 "step_variables": [],
@@ -1689,7 +1689,7 @@
                 "params": {
                   "host_group": "{{ vars.group_name }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Host Group",
                 "step_variables": [],
@@ -1743,7 +1743,7 @@
                     "{{ vars.address_name }}"
                   ]
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Remove Hosts From Host Group",
                 "step_variables": [],
@@ -1795,7 +1795,7 @@
                 "params": {
                   "primaryKey": "{{ vars.address_name }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Delete Host",
                 "step_variables": [],
@@ -2127,7 +2127,7 @@
                 "params": {
                   "host_group": "{{ vars.group_name }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Host Group",
                 "step_variables": [],
@@ -2197,7 +2197,7 @@
                   "type": "IP Mask",
                   "subnet": "{{ vars.item.body.subnet }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host",
                 "step_variables": [],
@@ -2230,7 +2230,7 @@
                   "type": "FQDN",
                   "fqdn": "{{ vars.item.body.fqdn }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host",
                 "step_variables": [],
@@ -2287,7 +2287,7 @@
                   "host_group": "{{ vars.group_name }}",
                   "hosts": "{{ (vars.plan_json | from_json).add | map(attribute='name') | list }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Add Hosts To Host Group",
                 "step_variables": [],
@@ -2312,7 +2312,7 @@
                   "host_group": "{{ vars.group_name }}",
                   "hosts": "{{ (vars.plan_json | from_json).add | map(attribute='name') | list }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host Group",
                 "step_variables": [],
@@ -2718,7 +2718,7 @@
                 "params": {
                   "host_group": "{{ vars.group_name }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Host Group",
                 "step_variables": [],
@@ -2784,7 +2784,7 @@
                   "host_group": "{{ vars.group_name }}",
                   "hosts": "{{ (vars.plan_json | from_json).expired }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Remove Hosts From Host Group",
                 "step_variables": [],
@@ -2809,7 +2809,7 @@
                 "params": {
                   "primaryKey": "{{ vars.item }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Delete Host",
                 "step_variables": [],
@@ -3061,7 +3061,7 @@
               "arguments": {
                 "connector": "fortinet-fortisase",
                 "operation": "get_outbound_policies",
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Outbound Policies",
                 "step_variables": [],
@@ -3082,7 +3082,7 @@
               "arguments": {
                 "connector": "fortinet-fortisase",
                 "operation": "get_hosts",
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Hosts List",
                 "step_variables": [],
@@ -3357,7 +3357,7 @@
                 "params": {
                   "host_name": "{{ vars.block_name }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Host",
                 "step_variables": [],
@@ -3438,7 +3438,7 @@
                   "type": "IP Mask",
                   "subnet": "{{ vars.value ~ '/32' }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host",
                 "step_variables": [],
@@ -3465,7 +3465,7 @@
                   "type": "FQDN",
                   "fqdn": "{{ vars.value }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host",
                 "step_variables": [],
@@ -3490,7 +3490,7 @@
                 "params": {
                   "host_group": "{{ vars.group_name }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Host Group",
                 "step_variables": [],
@@ -3544,7 +3544,7 @@
                     "{{ vars.block_name }}"
                   ]
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Add Hosts To Host Group",
                 "step_variables": [],
@@ -3571,7 +3571,7 @@
                     "{{ vars.block_name }}"
                   ]
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Create Host Group",
                 "step_variables": [],
@@ -3907,7 +3907,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "get_vpn_sessions",
                 "ignore_errors": true,
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get VPN Sessions",
                 "step_variables": [],
@@ -3929,7 +3929,7 @@
                 "connector": "fortinet-fortisase",
                 "operation": "get_swg_sessions",
                 "ignore_errors": true,
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get SWG Sessions",
                 "step_variables": [],
@@ -3953,7 +3953,7 @@
                 "params": {
                   "usernames": "{{ vars.usernames }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Deauthorize VPN Sessions",
                 "step_variables": [],
@@ -3977,7 +3977,7 @@
                 "params": {
                   "usernames": "{{ vars.usernames }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Deauthorize SWG Sessions",
                 "step_variables": [],
@@ -4296,7 +4296,7 @@
                 "params": {
                   "username": "{{ vars.username }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get User",
                 "step_variables": [],
@@ -4374,7 +4374,7 @@
                 "params": {
                   "username": "{{ vars.username }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Disable User",
                 "step_variables": [],
@@ -4398,7 +4398,7 @@
                 "params": {
                   "username": "{{ vars.username }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Enable User",
                 "step_variables": [],
@@ -4739,7 +4739,7 @@
               "arguments": {
                 "connector": "fortinet-fortisase",
                 "operation": "get_endpoints",
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Endpoints",
                 "step_variables": [],
@@ -4804,7 +4804,7 @@
                 "params": {
                   "device_id": "{{ vars.device_id if vars.device_id != '' else vars.match_id }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Endpoint",
                 "step_variables": [],
@@ -4829,7 +4829,7 @@
                 "params": {
                   "device_id": "{{ vars.device_id if vars.device_id != '' else vars.match_id }}"
                 },
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Endpoint UID Tags",
                 "step_variables": [],
@@ -5198,7 +5198,7 @@
               "arguments": {
                 "connector": "fortinet-fortisase",
                 "operation": "get_vulnerabilities",
-                "version": "1.0.5",
+                "version": "1.1.0",
                 "name": "Fortinet FortiSASE",
                 "operationTitle": "Get Vulnerabilities",
                 "step_variables": [],
@@ -5477,6 +5477,3914 @@
           "playbookOrigin": null,
           "isEditable": true,
           "uuid": "09d2a9f7-aa95-5f2b-a36a-a1c0e9ffbf31",
+          "owners": [],
+          "isPrivate": false
+        },
+        {
+          "@type": "Workflow",
+          "name": "FortiSASE - Set Up Blocklist Policy",
+          "aliasName": null,
+          "tag": "",
+          "recordTags": [],
+          "description": "Run once. Makes an address group and a Deny policy that uses it as a destination, placed at the top, so that Block Host only has to fill the group. Safe to run again.",
+          "isActive": true,
+          "debug": false,
+          "singleRecordExecution": false,
+          "remoteExecutableFlag": 0,
+          "parameters": [
+            "group_name",
+            "policy_name"
+          ],
+          "synchronous": false,
+          "lastModifyDate": 1798477940,
+          "collection": "/api/3/workflow_collections/42ca7968-3c33-55d8-a5b6-4d46d9a02d51",
+          "versions": [],
+          "triggerStep": "/api/3/workflow_steps/e114ad54-d26d-5ef3-8db8-ca4d2dbdd198",
+          "steps": [
+            {
+              "@type": "WorkflowStep",
+              "name": "Start",
+              "description": null,
+              "arguments": {
+                "inputVariables": [
+                  {
+                    "name": "group_name",
+                    "label": "Blocklist Group",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": false,
+                    "tooltip": "Default SOAR-Blocklist"
+                  },
+                  {
+                    "name": "policy_name",
+                    "label": "Policy Name",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": false,
+                    "tooltip": "Default SOAR Block"
+                  }
+                ],
+                "title": "FortiSASE - Set Up Blocklist Policy",
+                "resources": [
+                  "alerts"
+                ],
+                "route": "ff3e273d-96a8-5349-af6e-49c96e279076",
+                "step_variables": {
+                  "input": {
+                    "params": {
+                      "group_name": "{{vars.request.data[\"group_name\"]}}",
+                      "policy_name": "{{vars.request.data[\"policy_name\"]}}"
+                    },
+                    "records": "{{vars.input.records}}"
+                  }
+                },
+                "triggerOnSource": true,
+                "triggerOnReplicate": false,
+                "noRecordExecution": true,
+                "singleRecordExecution": false,
+                "__triggerLimit": true,
+                "executeButtonText": "Execute",
+                "showToasterMessage": {
+                  "visible": false,
+                  "messageVisible": true
+                },
+                "displayConditions": {
+                  "alerts": {
+                    "sort": [],
+                    "limit": 30,
+                    "logic": "AND",
+                    "filters": []
+                  }
+                }
+              },
+              "status": null,
+              "top": "120",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/f414d039-bb0d-4e59-9c39-a8f1e880b18a",
+              "group": null,
+              "uuid": "e114ad54-d26d-5ef3-8db8-ca4d2dbdd198"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Set Inputs",
+              "description": null,
+              "arguments": {
+                "group_name": "{{ vars.input.params.group_name | default('SOAR-Blocklist', true) }}",
+                "policy_name": "{{ vars.input.params.policy_name | default('SOAR Block', true) }}"
+              },
+              "status": null,
+              "top": "250",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "0128ad3e-3b59-53e8-ba84-e6476ef4e439"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Get Group",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "get_host_group",
+                "ignore_errors": true,
+                "params": {
+                  "host_group": "{{ vars.group_name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Get Host Group",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "380",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "1dc7ad73-7738-5a29-be38-a469d65305db"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Group Exists",
+              "description": null,
+              "arguments": {
+                "conditions": [
+                  {
+                    "option": "Yes",
+                    "condition": "{{ vars.steps.Get_Group.data.data is defined and vars.steps.Get_Group.data.data | length > 0 }}",
+                    "step_iri": "/api/3/workflow_steps/d7e1a2f6-9cb0-5d70-8e84-8096eeeb4e9b",
+                    "step_name": "Get Policy"
+                  },
+                  {
+                    "option": "Else",
+                    "default": true,
+                    "step_iri": "/api/3/workflow_steps/b7483d03-881e-57de-8759-4a3d5f5e4101",
+                    "step_name": "Create Group"
+                  }
+                ]
+              },
+              "status": null,
+              "top": "510",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
+              "group": null,
+              "uuid": "2977b986-24f7-52b6-a599-8e789d32f7eb"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Create Group",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "create_host_group",
+                "params": {
+                  "host_group": "{{ vars.group_name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Create Host Group",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "640",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "b7483d03-881e-57de-8759-4a3d5f5e4101"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Get Policy",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "get_policy",
+                "ignore_errors": true,
+                "params": {
+                  "policy_type": "Internet Access",
+                  "policy_name": "{{ vars.policy_name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Get Policy",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "770",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "d7e1a2f6-9cb0-5d70-8e84-8096eeeb4e9b"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Policy Exists",
+              "description": null,
+              "arguments": {
+                "conditions": [
+                  {
+                    "option": "Yes",
+                    "condition": "{{ vars.steps.Get_Policy.data.data is defined and vars.steps.Get_Policy.data.data | length > 0 }}",
+                    "step_iri": "/api/3/workflow_steps/13fc0d42-1284-5ef2-963b-6eb401a8195d",
+                    "step_name": "Place Policy"
+                  },
+                  {
+                    "option": "Else",
+                    "default": true,
+                    "step_iri": "/api/3/workflow_steps/4afa3483-1535-55c1-b249-aefa7b6641fa",
+                    "step_name": "Create Policy"
+                  }
+                ]
+              },
+              "status": null,
+              "top": "900",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
+              "group": null,
+              "uuid": "a3af8f16-6a23-53b6-b94d-b8c349413647"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Create Policy",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "create_policy",
+                "params": {
+                  "policy_type": "Internet Access",
+                  "policy_name": "{{ vars.policy_name }}",
+                  "action": "Deny",
+                  "destinations": "{{ vars.group_name }}",
+                  "comments": "Filled by SOAR"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Create Policy",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "1030",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "4afa3483-1535-55c1-b249-aefa7b6641fa"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Place Policy",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "move_policy",
+                "params": {
+                  "policy_type": "Internet Access",
+                  "policy_name": "{{ vars.policy_name }}",
+                  "position": "Top"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Move Policy",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "1160",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "13fc0d42-1284-5ef2-963b-6eb401a8195d"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Done",
+              "description": null,
+              "arguments": {
+                "connector": "cyops_utilities",
+                "operation": "no_op",
+                "config": "",
+                "params": {},
+                "version": "3.7.3",
+                "name": "Utilities",
+                "operationTitle": "Utils: No Operation",
+                "step_variables": [],
+                "pickFromTenant": false
+              },
+              "status": null,
+              "top": "1290",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "2f4b86d6-3d81-58ec-b880-a2a9abbe12d2"
+            }
+          ],
+          "routes": [
+            {
+              "@type": "WorkflowRoute",
+              "name": "Start -> Set Inputs",
+              "targetStep": "/api/3/workflow_steps/0128ad3e-3b59-53e8-ba84-e6476ef4e439",
+              "sourceStep": "/api/3/workflow_steps/e114ad54-d26d-5ef3-8db8-ca4d2dbdd198",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "06e32c1a-e934-5a17-8edd-1cdea99f8e13"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Set Inputs -> Get Group",
+              "targetStep": "/api/3/workflow_steps/1dc7ad73-7738-5a29-be38-a469d65305db",
+              "sourceStep": "/api/3/workflow_steps/0128ad3e-3b59-53e8-ba84-e6476ef4e439",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "c96b39d7-ad38-5dee-8adf-45b674997236"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Get Group -> Group Exists",
+              "targetStep": "/api/3/workflow_steps/2977b986-24f7-52b6-a599-8e789d32f7eb",
+              "sourceStep": "/api/3/workflow_steps/1dc7ad73-7738-5a29-be38-a469d65305db",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "874748fa-9bcc-5c0a-a81d-4a9e08e63caf"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Group Exists -> Get Policy",
+              "targetStep": "/api/3/workflow_steps/d7e1a2f6-9cb0-5d70-8e84-8096eeeb4e9b",
+              "sourceStep": "/api/3/workflow_steps/2977b986-24f7-52b6-a599-8e789d32f7eb",
+              "label": "Yes",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "c9259d27-a318-59c8-998b-778ddf7dda5f"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Group Exists -> Create Group",
+              "targetStep": "/api/3/workflow_steps/b7483d03-881e-57de-8759-4a3d5f5e4101",
+              "sourceStep": "/api/3/workflow_steps/2977b986-24f7-52b6-a599-8e789d32f7eb",
+              "label": "Else",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "037f98c9-f34e-52fd-b6d8-7596527b6a9e"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Create Group -> Get Policy",
+              "targetStep": "/api/3/workflow_steps/d7e1a2f6-9cb0-5d70-8e84-8096eeeb4e9b",
+              "sourceStep": "/api/3/workflow_steps/b7483d03-881e-57de-8759-4a3d5f5e4101",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "5796db54-2abe-5501-a599-9970b7af808c"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Get Policy -> Policy Exists",
+              "targetStep": "/api/3/workflow_steps/a3af8f16-6a23-53b6-b94d-b8c349413647",
+              "sourceStep": "/api/3/workflow_steps/d7e1a2f6-9cb0-5d70-8e84-8096eeeb4e9b",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "022d6a53-24cd-5475-b9e0-1316b5eab149"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Policy Exists -> Place Policy",
+              "targetStep": "/api/3/workflow_steps/13fc0d42-1284-5ef2-963b-6eb401a8195d",
+              "sourceStep": "/api/3/workflow_steps/a3af8f16-6a23-53b6-b94d-b8c349413647",
+              "label": "Yes",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "0cbb773d-244c-5ae1-874c-41daa2e5e14b"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Policy Exists -> Create Policy",
+              "targetStep": "/api/3/workflow_steps/4afa3483-1535-55c1-b249-aefa7b6641fa",
+              "sourceStep": "/api/3/workflow_steps/a3af8f16-6a23-53b6-b94d-b8c349413647",
+              "label": "Else",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "365a0b37-abe3-52d5-bf00-46210ad91dc2"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Create Policy -> Place Policy",
+              "targetStep": "/api/3/workflow_steps/13fc0d42-1284-5ef2-963b-6eb401a8195d",
+              "sourceStep": "/api/3/workflow_steps/4afa3483-1535-55c1-b249-aefa7b6641fa",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "7dcd408b-5b95-596a-959e-5095aa78406e"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Place Policy -> Done",
+              "targetStep": "/api/3/workflow_steps/2f4b86d6-3d81-58ec-b880-a2a9abbe12d2",
+              "sourceStep": "/api/3/workflow_steps/13fc0d42-1284-5ef2-963b-6eb401a8195d",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "e4f2d8f3-391e-50f8-92d5-083f41c0f8fc"
+            }
+          ],
+          "groups": [
+            {
+              "@type": "WorkflowGroup",
+              "name": "Note: Place Policy",
+              "description": "The order decides: the block has to be read before the allow.",
+              "type": "note",
+              "isCollapsed": false,
+              "hasTriggerStep": false,
+              "hideInLogs": true,
+              "metadata": [],
+              "reusable": false,
+              "top": "1160",
+              "left": "540",
+              "height": "94",
+              "width": "440",
+              "uuid": "965d7510-ea89-559b-9559-84f3d177e932",
+              "recordTags": []
+            }
+          ],
+          "priority": "/api/3/picklists/9e8d41e4-8ada-4a2c-bd02-07f62c6d0a00",
+          "playbookOrigin": null,
+          "isEditable": true,
+          "uuid": "f1c9f708-9eef-5a45-b62b-b740a9dbbf46",
+          "owners": [],
+          "isPrivate": false
+        },
+        {
+          "@type": "Workflow",
+          "name": "FortiSASE - Block Threat Feed",
+          "aliasName": null,
+          "tag": "",
+          "recordTags": [],
+          "description": "Subscribes FortiSASE to an external list of addresses and denies traffic to it. Safe to run again.",
+          "isActive": true,
+          "debug": false,
+          "singleRecordExecution": false,
+          "remoteExecutableFlag": 0,
+          "parameters": [
+            "feed_name",
+            "feed_url"
+          ],
+          "synchronous": false,
+          "lastModifyDate": 1798477940,
+          "collection": "/api/3/workflow_collections/42ca7968-3c33-55d8-a5b6-4d46d9a02d51",
+          "versions": [],
+          "triggerStep": "/api/3/workflow_steps/1014c090-b32c-59ca-be5e-ee009125dd6d",
+          "steps": [
+            {
+              "@type": "WorkflowStep",
+              "name": "Start",
+              "description": null,
+              "arguments": {
+                "inputVariables": [
+                  {
+                    "name": "feed_name",
+                    "label": "Feed Name",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": true,
+                    "tooltip": "A short name for the feed"
+                  },
+                  {
+                    "name": "feed_url",
+                    "label": "Feed URL",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": true,
+                    "tooltip": "Where FortiSASE reads the list"
+                  }
+                ],
+                "title": "FortiSASE - Block Threat Feed",
+                "resources": [
+                  "alerts"
+                ],
+                "route": "a3f9b924-f16d-5d84-aa8d-4ee8285455a2",
+                "step_variables": {
+                  "input": {
+                    "params": {
+                      "feed_name": "{{vars.request.data[\"feed_name\"]}}",
+                      "feed_url": "{{vars.request.data[\"feed_url\"]}}"
+                    },
+                    "records": "{{vars.input.records}}"
+                  }
+                },
+                "triggerOnSource": true,
+                "triggerOnReplicate": false,
+                "noRecordExecution": false,
+                "singleRecordExecution": true,
+                "__triggerLimit": true,
+                "executeButtonText": "Execute",
+                "showToasterMessage": {
+                  "visible": false,
+                  "messageVisible": true
+                },
+                "displayConditions": {
+                  "alerts": {
+                    "sort": [],
+                    "limit": 30,
+                    "logic": "AND",
+                    "filters": []
+                  }
+                }
+              },
+              "status": null,
+              "top": "120",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/f414d039-bb0d-4e59-9c39-a8f1e880b18a",
+              "group": null,
+              "uuid": "1014c090-b32c-59ca-be5e-ee009125dd6d"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Set Inputs",
+              "description": null,
+              "arguments": {
+                "feed_name": "{{ vars.input.params.feed_name }}",
+                "feed_url": "{{ vars.input.params.feed_url }}",
+                "policy_name": "{{ ('Block ' ~ vars.input.params.feed_name) | truncate(35, true, '') }}"
+              },
+              "status": null,
+              "top": "250",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "c31777e0-8f01-57cf-97f0-221c68899e42"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Read Feeds",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "get_threat_feeds",
+                "params": {
+                  "feed_type": "IP Address"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Get Threat Feeds",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "380",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "514ce510-092a-5108-8e60-c53c1f4be8c6"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Feed Exists",
+              "description": null,
+              "arguments": {
+                "conditions": [
+                  {
+                    "option": "Yes",
+                    "condition": "{{ vars.feed_name in (vars.steps.Read_Feeds.data.data | map(attribute='primaryKey') | list) }}",
+                    "step_iri": "/api/3/workflow_steps/3eb05c39-3c93-52f7-a651-f60e0cbd159f",
+                    "step_name": "Get Policy"
+                  },
+                  {
+                    "option": "Else",
+                    "default": true,
+                    "step_iri": "/api/3/workflow_steps/d0d59b90-4ae3-5317-98bf-ed14e8c0379b",
+                    "step_name": "Create Feed"
+                  }
+                ]
+              },
+              "status": null,
+              "top": "510",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
+              "group": null,
+              "uuid": "a49329a8-1c3f-5462-8219-9d5f2c6b32d5"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Create Feed",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "create_threat_feed",
+                "params": {
+                  "feed_type": "IP Address",
+                  "feed_name": "{{ vars.feed_name }}",
+                  "uri": "{{ vars.feed_url }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Create Threat Feed",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "640",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "d0d59b90-4ae3-5317-98bf-ed14e8c0379b"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Get Policy",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "get_policy",
+                "ignore_errors": true,
+                "params": {
+                  "policy_type": "Internet Access",
+                  "policy_name": "{{ vars.policy_name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Get Policy",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "770",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "3eb05c39-3c93-52f7-a651-f60e0cbd159f"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Policy Exists",
+              "description": null,
+              "arguments": {
+                "conditions": [
+                  {
+                    "option": "Yes",
+                    "condition": "{{ vars.steps.Get_Policy.data.data is defined and vars.steps.Get_Policy.data.data | length > 0 }}",
+                    "step_iri": "/api/3/workflow_steps/88ced7df-02b4-521a-adc8-26121d846d71",
+                    "step_name": "Place Policy"
+                  },
+                  {
+                    "option": "Else",
+                    "default": true,
+                    "step_iri": "/api/3/workflow_steps/cb74a1ec-73dd-577f-a5ef-f63d4001c76f",
+                    "step_name": "Create Policy"
+                  }
+                ]
+              },
+              "status": null,
+              "top": "900",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
+              "group": null,
+              "uuid": "5b7927d8-880d-5bc7-a731-743ce93dd059"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Create Policy",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "create_policy",
+                "params": {
+                  "policy_type": "Internet Access",
+                  "policy_name": "{{ vars.policy_name }}",
+                  "action": "Deny",
+                  "destinations": "{{ vars.feed_name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Create Policy",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "1030",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "cb74a1ec-73dd-577f-a5ef-f63d4001c76f"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Place Policy",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "move_policy",
+                "params": {
+                  "policy_type": "Internet Access",
+                  "policy_name": "{{ vars.policy_name }}",
+                  "position": "Top"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Move Policy",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "1160",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "88ced7df-02b4-521a-adc8-26121d846d71"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Report",
+              "description": null,
+              "arguments": {
+                "outcome": "{{ vars.policy_name }}",
+                "message": {
+                  "tags": [],
+                  "type": "/api/3/picklists/ff599189-3eeb-4c86-acb0-a7915e85ac3b",
+                  "thread": false,
+                  "content": "<p>FortiSASE: the policy {{ vars.policy_name }} denies the threat feed {{ vars.feed_name }}.</p>",
+                  "records": "{{ vars.input.records[0]['@id'] }}"
+                }
+              },
+              "status": null,
+              "top": "1290",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "ca75cec2-a16b-5612-a194-bd9725bc2612"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Done",
+              "description": null,
+              "arguments": {
+                "connector": "cyops_utilities",
+                "operation": "no_op",
+                "config": "",
+                "params": {},
+                "version": "3.7.3",
+                "name": "Utilities",
+                "operationTitle": "Utils: No Operation",
+                "step_variables": [],
+                "pickFromTenant": false
+              },
+              "status": null,
+              "top": "1420",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "12563acb-62b5-5690-984c-dbc5e45d47ec"
+            }
+          ],
+          "routes": [
+            {
+              "@type": "WorkflowRoute",
+              "name": "Start -> Set Inputs",
+              "targetStep": "/api/3/workflow_steps/c31777e0-8f01-57cf-97f0-221c68899e42",
+              "sourceStep": "/api/3/workflow_steps/1014c090-b32c-59ca-be5e-ee009125dd6d",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "2f78848a-02bf-50ff-8447-4e554393875d"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Set Inputs -> Read Feeds",
+              "targetStep": "/api/3/workflow_steps/514ce510-092a-5108-8e60-c53c1f4be8c6",
+              "sourceStep": "/api/3/workflow_steps/c31777e0-8f01-57cf-97f0-221c68899e42",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "ff4b87c6-ab66-57d7-b0d2-74a9e79f6972"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Read Feeds -> Feed Exists",
+              "targetStep": "/api/3/workflow_steps/a49329a8-1c3f-5462-8219-9d5f2c6b32d5",
+              "sourceStep": "/api/3/workflow_steps/514ce510-092a-5108-8e60-c53c1f4be8c6",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "9238ddef-be72-5df9-abb1-15c518be5de0"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Feed Exists -> Get Policy",
+              "targetStep": "/api/3/workflow_steps/3eb05c39-3c93-52f7-a651-f60e0cbd159f",
+              "sourceStep": "/api/3/workflow_steps/a49329a8-1c3f-5462-8219-9d5f2c6b32d5",
+              "label": "Yes",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "83534294-2a45-5325-9cf0-9b1fc1cce7a6"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Feed Exists -> Create Feed",
+              "targetStep": "/api/3/workflow_steps/d0d59b90-4ae3-5317-98bf-ed14e8c0379b",
+              "sourceStep": "/api/3/workflow_steps/a49329a8-1c3f-5462-8219-9d5f2c6b32d5",
+              "label": "Else",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "cf0cf7ef-5edf-59da-a4dd-21625ccdd42a"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Create Feed -> Get Policy",
+              "targetStep": "/api/3/workflow_steps/3eb05c39-3c93-52f7-a651-f60e0cbd159f",
+              "sourceStep": "/api/3/workflow_steps/d0d59b90-4ae3-5317-98bf-ed14e8c0379b",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "d4b818f0-0e3c-5139-b57b-2ba1184c0600"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Get Policy -> Policy Exists",
+              "targetStep": "/api/3/workflow_steps/5b7927d8-880d-5bc7-a731-743ce93dd059",
+              "sourceStep": "/api/3/workflow_steps/3eb05c39-3c93-52f7-a651-f60e0cbd159f",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "9936a47d-f5a6-514e-adaf-bc04beb9f79d"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Policy Exists -> Place Policy",
+              "targetStep": "/api/3/workflow_steps/88ced7df-02b4-521a-adc8-26121d846d71",
+              "sourceStep": "/api/3/workflow_steps/5b7927d8-880d-5bc7-a731-743ce93dd059",
+              "label": "Yes",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "39998766-9a87-533d-b2a0-202321814061"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Policy Exists -> Create Policy",
+              "targetStep": "/api/3/workflow_steps/cb74a1ec-73dd-577f-a5ef-f63d4001c76f",
+              "sourceStep": "/api/3/workflow_steps/5b7927d8-880d-5bc7-a731-743ce93dd059",
+              "label": "Else",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "60902148-e21f-5ce4-aa52-9fe8211bc2cb"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Create Policy -> Place Policy",
+              "targetStep": "/api/3/workflow_steps/88ced7df-02b4-521a-adc8-26121d846d71",
+              "sourceStep": "/api/3/workflow_steps/cb74a1ec-73dd-577f-a5ef-f63d4001c76f",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "ba499e2c-2dee-5abc-b6a1-7b41ac226fe6"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Place Policy -> Report",
+              "targetStep": "/api/3/workflow_steps/ca75cec2-a16b-5612-a194-bd9725bc2612",
+              "sourceStep": "/api/3/workflow_steps/88ced7df-02b4-521a-adc8-26121d846d71",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "f1ba6e1a-8373-5f13-a20f-2e2ad478e4c5"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Report -> Done",
+              "targetStep": "/api/3/workflow_steps/12563acb-62b5-5690-984c-dbc5e45d47ec",
+              "sourceStep": "/api/3/workflow_steps/ca75cec2-a16b-5612-a194-bd9725bc2612",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "71b6b647-c88a-58d2-9216-c99f81b2a330"
+            }
+          ],
+          "groups": [],
+          "priority": "/api/3/picklists/9e8d41e4-8ada-4a2c-bd02-07f62c6d0a00",
+          "playbookOrigin": null,
+          "isEditable": true,
+          "uuid": "310bf67d-9f7a-5131-a203-41d4eeb964a6",
+          "owners": [],
+          "isPrivate": false
+        },
+        {
+          "@type": "Workflow",
+          "name": "FortiSASE - Set Web Category Action",
+          "aliasName": null,
+          "tag": "",
+          "recordTags": [],
+          "description": "Blocks, warns on or reopens a web category for the users of one profile group, and records the action it replaced so that it can be put back.",
+          "isActive": true,
+          "debug": false,
+          "singleRecordExecution": false,
+          "remoteExecutableFlag": 0,
+          "parameters": [
+            "profile_name",
+            "category",
+            "action"
+          ],
+          "synchronous": false,
+          "lastModifyDate": 1798477940,
+          "collection": "/api/3/workflow_collections/42ca7968-3c33-55d8-a5b6-4d46d9a02d51",
+          "versions": [],
+          "triggerStep": "/api/3/workflow_steps/6df4bae1-0add-501e-8b00-5121e833899d",
+          "steps": [
+            {
+              "@type": "WorkflowStep",
+              "name": "Start",
+              "description": null,
+              "arguments": {
+                "inputVariables": [
+                  {
+                    "name": "profile_name",
+                    "label": "Profile Group",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": true,
+                    "tooltip": "The profile group whose web filter changes"
+                  },
+                  {
+                    "name": "category",
+                    "label": "Category",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": true,
+                    "tooltip": "A FortiGuard category name or number, or a local category"
+                  },
+                  {
+                    "name": "action",
+                    "label": "Action",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": false,
+                    "tooltip": "Block, Warning, Monitor or Disable. Default Block"
+                  }
+                ],
+                "title": "FortiSASE - Set Web Category Action",
+                "resources": [
+                  "alerts"
+                ],
+                "route": "333b1439-4def-5ac2-9ef8-b5fd61e077b0",
+                "step_variables": {
+                  "input": {
+                    "params": {
+                      "profile_name": "{{vars.request.data[\"profile_name\"]}}",
+                      "category": "{{vars.request.data[\"category\"]}}",
+                      "action": "{{vars.request.data[\"action\"]}}"
+                    },
+                    "records": "{{vars.input.records}}"
+                  }
+                },
+                "triggerOnSource": true,
+                "triggerOnReplicate": false,
+                "noRecordExecution": false,
+                "singleRecordExecution": true,
+                "__triggerLimit": true,
+                "executeButtonText": "Execute",
+                "showToasterMessage": {
+                  "visible": false,
+                  "messageVisible": true
+                },
+                "displayConditions": {
+                  "alerts": {
+                    "sort": [],
+                    "limit": 30,
+                    "logic": "AND",
+                    "filters": []
+                  }
+                }
+              },
+              "status": null,
+              "top": "120",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/f414d039-bb0d-4e59-9c39-a8f1e880b18a",
+              "group": null,
+              "uuid": "6df4bae1-0add-501e-8b00-5121e833899d"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Set Inputs",
+              "description": null,
+              "arguments": {
+                "profile_name": "{{ vars.input.params.profile_name }}",
+                "category": "{{ vars.input.params.category }}",
+                "action": "{{ vars.input.params.action | default('Block', true) }}"
+              },
+              "status": null,
+              "top": "250",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "08fb08a3-b3f3-5e3c-9794-c87eae6121f4"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Set Category",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "set_web_filter_category_action",
+                "params": {
+                  "profile_name": "{{ vars.profile_name }}",
+                  "category": "{{ vars.category }}",
+                  "action": "{{ vars.action }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Set Web Filter Category Action",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "380",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "e630040b-9872-5740-be38-a1b61436041e"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Report",
+              "description": null,
+              "arguments": {
+                "previous": "{{ vars.steps.Set_Category.data.previous_action | default('not set', true) }}",
+                "message": {
+                  "tags": [],
+                  "type": "/api/3/picklists/ff599189-3eeb-4c86-acb0-a7915e85ac3b",
+                  "thread": false,
+                  "content": "<p>FortiSASE: {{ vars.category }} is now {{ vars.action }} in {{ vars.profile_name }}. It was {{ vars.steps.Set_Category.data.previous_action | default('not set', true) }}.</p>",
+                  "records": "{{ vars.input.records[0]['@id'] }}"
+                }
+              },
+              "status": null,
+              "top": "510",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "193b5c2b-57f9-555e-93a5-83f1fa85e9de"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Done",
+              "description": null,
+              "arguments": {
+                "connector": "cyops_utilities",
+                "operation": "no_op",
+                "config": "",
+                "params": {},
+                "version": "3.7.3",
+                "name": "Utilities",
+                "operationTitle": "Utils: No Operation",
+                "step_variables": [],
+                "pickFromTenant": false
+              },
+              "status": null,
+              "top": "640",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "7d642719-9462-5d17-bb5e-cec4804ee10d"
+            }
+          ],
+          "routes": [
+            {
+              "@type": "WorkflowRoute",
+              "name": "Start -> Set Inputs",
+              "targetStep": "/api/3/workflow_steps/08fb08a3-b3f3-5e3c-9794-c87eae6121f4",
+              "sourceStep": "/api/3/workflow_steps/6df4bae1-0add-501e-8b00-5121e833899d",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "a5eb0365-3e1e-512d-a6be-ddf27cad76de"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Set Inputs -> Set Category",
+              "targetStep": "/api/3/workflow_steps/e630040b-9872-5740-be38-a1b61436041e",
+              "sourceStep": "/api/3/workflow_steps/08fb08a3-b3f3-5e3c-9794-c87eae6121f4",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "cdde0d9c-0777-5312-8604-64be16e4b712"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Set Category -> Report",
+              "targetStep": "/api/3/workflow_steps/193b5c2b-57f9-555e-93a5-83f1fa85e9de",
+              "sourceStep": "/api/3/workflow_steps/e630040b-9872-5740-be38-a1b61436041e",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "7cd2ffe4-9e47-5965-83bb-3594c3ddc1ae"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Report -> Done",
+              "targetStep": "/api/3/workflow_steps/7d642719-9462-5d17-bb5e-cec4804ee10d",
+              "sourceStep": "/api/3/workflow_steps/193b5c2b-57f9-555e-93a5-83f1fa85e9de",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "592e5b7f-0a42-57b8-ab59-39d9e0721dfb"
+            }
+          ],
+          "groups": [],
+          "priority": "/api/3/picklists/9e8d41e4-8ada-4a2c-bd02-07f62c6d0a00",
+          "playbookOrigin": null,
+          "isEditable": true,
+          "uuid": "f33b0168-f807-51ba-a81a-d53454d69615",
+          "owners": [],
+          "isPrivate": false
+        },
+        {
+          "@type": "Workflow",
+          "name": "FortiSASE - Restrict User",
+          "aliasName": null,
+          "tag": "",
+          "recordTags": [],
+          "description": "Puts a user in a restricted group that a policy names, then drops their sessions so that it applies at once.",
+          "isActive": true,
+          "debug": false,
+          "singleRecordExecution": false,
+          "remoteExecutableFlag": 0,
+          "parameters": [
+            "username",
+            "group_name"
+          ],
+          "synchronous": false,
+          "lastModifyDate": 1798477940,
+          "collection": "/api/3/workflow_collections/42ca7968-3c33-55d8-a5b6-4d46d9a02d51",
+          "versions": [],
+          "triggerStep": "/api/3/workflow_steps/63ca2b68-10ff-528f-9579-523c0be42393",
+          "steps": [
+            {
+              "@type": "WorkflowStep",
+              "name": "Start",
+              "description": null,
+              "arguments": {
+                "inputVariables": [
+                  {
+                    "name": "username",
+                    "label": "FortiSASE User",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": true,
+                    "tooltip": "The user name"
+                  },
+                  {
+                    "name": "group_name",
+                    "label": "Restricted Group",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": false,
+                    "tooltip": "The user group your restricting policy names. Default SOAR-Restricted"
+                  }
+                ],
+                "title": "FortiSASE - Restrict User",
+                "resources": [
+                  "alerts"
+                ],
+                "route": "08e9f619-15fa-51d3-a8db-db1608d46d01",
+                "step_variables": {
+                  "input": {
+                    "params": {
+                      "username": "{{vars.request.data[\"username\"]}}",
+                      "group_name": "{{vars.request.data[\"group_name\"]}}"
+                    },
+                    "records": "{{vars.input.records}}"
+                  }
+                },
+                "triggerOnSource": true,
+                "triggerOnReplicate": false,
+                "noRecordExecution": false,
+                "singleRecordExecution": true,
+                "__triggerLimit": true,
+                "executeButtonText": "Execute",
+                "showToasterMessage": {
+                  "visible": false,
+                  "messageVisible": true
+                },
+                "displayConditions": {
+                  "alerts": {
+                    "sort": [],
+                    "limit": 30,
+                    "logic": "AND",
+                    "filters": []
+                  }
+                }
+              },
+              "status": null,
+              "top": "120",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/f414d039-bb0d-4e59-9c39-a8f1e880b18a",
+              "group": null,
+              "uuid": "63ca2b68-10ff-528f-9579-523c0be42393"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Set Inputs",
+              "description": null,
+              "arguments": {
+                "username": "{{ vars.input.params.username }}",
+                "group_name": "{{ vars.input.params.group_name | default('SOAR-Restricted', true) }}"
+              },
+              "status": null,
+              "top": "250",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "e960b124-ee94-50ad-a2d1-6aa7c7f181da"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Get Group",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "get_user_group",
+                "ignore_errors": true,
+                "params": {
+                  "user_group": "{{ vars.group_name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Get User Group",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "380",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "97db6731-729c-5059-b911-e86b56cbdb3f"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Group Exists",
+              "description": null,
+              "arguments": {
+                "conditions": [
+                  {
+                    "option": "Yes",
+                    "condition": "{{ vars.steps.Get_Group.data.data is defined and vars.steps.Get_Group.data.data | length > 0 }}",
+                    "step_iri": "/api/3/workflow_steps/e655184a-c613-55a9-aa97-17945b853abb",
+                    "step_name": "Change Group"
+                  },
+                  {
+                    "option": "Else",
+                    "default": true,
+                    "step_iri": "/api/3/workflow_steps/73010a67-97be-5199-bf52-af7545150ea8",
+                    "step_name": "Create Group"
+                  }
+                ]
+              },
+              "status": null,
+              "top": "510",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
+              "group": null,
+              "uuid": "bc0eb8d2-f19d-5b2e-9d43-b6aa9e1f4072"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Create Group",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "create_user_group",
+                "params": {
+                  "user_group": "{{ vars.group_name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Create User Group",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "640",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "73010a67-97be-5199-bf52-af7545150ea8"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Change Group",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "add_users_to_user_group",
+                "params": {
+                  "user_group": "{{ vars.group_name }}",
+                  "usernames": "{{ vars.username }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Add Users to User Group",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "770",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "e655184a-c613-55a9-aa97-17945b853abb"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Deauth VPN",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "deauth_vpn_sessions",
+                "ignore_errors": true,
+                "params": {
+                  "usernames": "{{ vars.username }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Deauthorize VPN Sessions",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "900",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "dc2e05d4-2dfa-5a19-827d-d207a06b581a"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Deauth SWG",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "deauth_swg_sessions",
+                "ignore_errors": true,
+                "params": {
+                  "usernames": "{{ vars.username }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Deauthorize SWG Sessions",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "1030",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "aea0757c-f008-5805-aa1b-14afabae71ad"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Report",
+              "description": null,
+              "arguments": {
+                "outcome": "restricted",
+                "message": {
+                  "tags": [],
+                  "type": "/api/3/picklists/ff599189-3eeb-4c86-acb0-a7915e85ac3b",
+                  "thread": false,
+                  "content": "<p>FortiSASE: {{ vars.username }} is restricted (group {{ vars.group_name }}) and their sessions were dropped.</p>",
+                  "records": "{{ vars.input.records[0]['@id'] }}"
+                }
+              },
+              "status": null,
+              "top": "1160",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "657a90a5-644c-5808-90b0-e635f2c353d4"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Done",
+              "description": null,
+              "arguments": {
+                "connector": "cyops_utilities",
+                "operation": "no_op",
+                "config": "",
+                "params": {},
+                "version": "3.7.3",
+                "name": "Utilities",
+                "operationTitle": "Utils: No Operation",
+                "step_variables": [],
+                "pickFromTenant": false
+              },
+              "status": null,
+              "top": "1290",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "f69b5bde-8a3a-5fcf-85f4-f8bd6377acbc"
+            }
+          ],
+          "routes": [
+            {
+              "@type": "WorkflowRoute",
+              "name": "Start -> Set Inputs",
+              "targetStep": "/api/3/workflow_steps/e960b124-ee94-50ad-a2d1-6aa7c7f181da",
+              "sourceStep": "/api/3/workflow_steps/63ca2b68-10ff-528f-9579-523c0be42393",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "6c2760e1-0d9a-5e1f-949e-a08c7488d93d"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Set Inputs -> Get Group",
+              "targetStep": "/api/3/workflow_steps/97db6731-729c-5059-b911-e86b56cbdb3f",
+              "sourceStep": "/api/3/workflow_steps/e960b124-ee94-50ad-a2d1-6aa7c7f181da",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "703c3c05-9783-542c-84bc-a896006e2d84"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Get Group -> Group Exists",
+              "targetStep": "/api/3/workflow_steps/bc0eb8d2-f19d-5b2e-9d43-b6aa9e1f4072",
+              "sourceStep": "/api/3/workflow_steps/97db6731-729c-5059-b911-e86b56cbdb3f",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "94da4d56-ee08-5cc5-b06d-7a80ada0236f"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Group Exists -> Change Group",
+              "targetStep": "/api/3/workflow_steps/e655184a-c613-55a9-aa97-17945b853abb",
+              "sourceStep": "/api/3/workflow_steps/bc0eb8d2-f19d-5b2e-9d43-b6aa9e1f4072",
+              "label": "Yes",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "0eb5e3fc-41c9-5224-986a-f3a013a154af"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Group Exists -> Create Group",
+              "targetStep": "/api/3/workflow_steps/73010a67-97be-5199-bf52-af7545150ea8",
+              "sourceStep": "/api/3/workflow_steps/bc0eb8d2-f19d-5b2e-9d43-b6aa9e1f4072",
+              "label": "Else",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "f6bd914a-c3eb-54d5-a0d9-0abd7f7ce6ea"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Create Group -> Change Group",
+              "targetStep": "/api/3/workflow_steps/e655184a-c613-55a9-aa97-17945b853abb",
+              "sourceStep": "/api/3/workflow_steps/73010a67-97be-5199-bf52-af7545150ea8",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "843fadef-6996-5909-a0d2-0f1340d5f91c"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Change Group -> Deauth VPN",
+              "targetStep": "/api/3/workflow_steps/dc2e05d4-2dfa-5a19-827d-d207a06b581a",
+              "sourceStep": "/api/3/workflow_steps/e655184a-c613-55a9-aa97-17945b853abb",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "2993ab65-7fa3-5419-8de3-590750b061af"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Deauth VPN -> Deauth SWG",
+              "targetStep": "/api/3/workflow_steps/aea0757c-f008-5805-aa1b-14afabae71ad",
+              "sourceStep": "/api/3/workflow_steps/dc2e05d4-2dfa-5a19-827d-d207a06b581a",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "3c00062a-59d8-5819-bc93-cc6d823bb596"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Deauth SWG -> Report",
+              "targetStep": "/api/3/workflow_steps/657a90a5-644c-5808-90b0-e635f2c353d4",
+              "sourceStep": "/api/3/workflow_steps/aea0757c-f008-5805-aa1b-14afabae71ad",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "fc2b63d9-d8f3-50cd-a0a2-3057dbeb4cdf"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Report -> Done",
+              "targetStep": "/api/3/workflow_steps/f69b5bde-8a3a-5fcf-85f4-f8bd6377acbc",
+              "sourceStep": "/api/3/workflow_steps/657a90a5-644c-5808-90b0-e635f2c353d4",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "a5a1c8c9-75fe-59b3-a46f-ef58ee911060"
+            }
+          ],
+          "groups": [],
+          "priority": "/api/3/picklists/9e8d41e4-8ada-4a2c-bd02-07f62c6d0a00",
+          "playbookOrigin": null,
+          "isEditable": true,
+          "uuid": "6e04287e-9066-557a-8b9d-96f9fdf464b6",
+          "owners": [],
+          "isPrivate": false
+        },
+        {
+          "@type": "Workflow",
+          "name": "FortiSASE - Lift User Restriction",
+          "aliasName": null,
+          "tag": "",
+          "recordTags": [],
+          "description": "Takes a user out of the restricted group and drops their sessions so that it applies at once. The undo of Restrict User.",
+          "isActive": true,
+          "debug": false,
+          "singleRecordExecution": false,
+          "remoteExecutableFlag": 0,
+          "parameters": [
+            "username",
+            "group_name"
+          ],
+          "synchronous": false,
+          "lastModifyDate": 1798477940,
+          "collection": "/api/3/workflow_collections/42ca7968-3c33-55d8-a5b6-4d46d9a02d51",
+          "versions": [],
+          "triggerStep": "/api/3/workflow_steps/45678067-3ef9-5adc-bb22-4dda22671a19",
+          "steps": [
+            {
+              "@type": "WorkflowStep",
+              "name": "Start",
+              "description": null,
+              "arguments": {
+                "inputVariables": [
+                  {
+                    "name": "username",
+                    "label": "FortiSASE User",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": true,
+                    "tooltip": "The user name"
+                  },
+                  {
+                    "name": "group_name",
+                    "label": "Restricted Group",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": false,
+                    "tooltip": "The user group your restricting policy names. Default SOAR-Restricted"
+                  }
+                ],
+                "title": "FortiSASE - Lift User Restriction",
+                "resources": [
+                  "alerts"
+                ],
+                "route": "33c7a50a-931d-56f3-a34f-f05a7a25d6cc",
+                "step_variables": {
+                  "input": {
+                    "params": {
+                      "username": "{{vars.request.data[\"username\"]}}",
+                      "group_name": "{{vars.request.data[\"group_name\"]}}"
+                    },
+                    "records": "{{vars.input.records}}"
+                  }
+                },
+                "triggerOnSource": true,
+                "triggerOnReplicate": false,
+                "noRecordExecution": false,
+                "singleRecordExecution": true,
+                "__triggerLimit": true,
+                "executeButtonText": "Execute",
+                "showToasterMessage": {
+                  "visible": false,
+                  "messageVisible": true
+                },
+                "displayConditions": {
+                  "alerts": {
+                    "sort": [],
+                    "limit": 30,
+                    "logic": "AND",
+                    "filters": []
+                  }
+                }
+              },
+              "status": null,
+              "top": "120",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/f414d039-bb0d-4e59-9c39-a8f1e880b18a",
+              "group": null,
+              "uuid": "45678067-3ef9-5adc-bb22-4dda22671a19"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Set Inputs",
+              "description": null,
+              "arguments": {
+                "username": "{{ vars.input.params.username }}",
+                "group_name": "{{ vars.input.params.group_name | default('SOAR-Restricted', true) }}"
+              },
+              "status": null,
+              "top": "250",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "08e0d81d-5449-573e-a80a-21d88620db77"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Get Group",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "get_user_group",
+                "ignore_errors": true,
+                "params": {
+                  "user_group": "{{ vars.group_name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Get User Group",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "380",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "18e280f0-4735-586f-9f4b-c6d4075826c0"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Group Exists",
+              "description": null,
+              "arguments": {
+                "conditions": [
+                  {
+                    "option": "Yes",
+                    "condition": "{{ vars.steps.Get_Group.data.data is defined and vars.steps.Get_Group.data.data | length > 0 }}",
+                    "step_iri": "/api/3/workflow_steps/b5e5f811-0a56-5a58-a440-f8e711731c95",
+                    "step_name": "Change Group"
+                  },
+                  {
+                    "option": "Else",
+                    "default": true,
+                    "step_iri": "/api/3/workflow_steps/ddb632f7-63bb-5549-b2a3-08a343b04530",
+                    "step_name": "Create Group"
+                  }
+                ]
+              },
+              "status": null,
+              "top": "510",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
+              "group": null,
+              "uuid": "2126b76b-c4e8-5df2-a608-3d089b0ea652"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Create Group",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "create_user_group",
+                "params": {
+                  "user_group": "{{ vars.group_name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Create User Group",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "640",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "ddb632f7-63bb-5549-b2a3-08a343b04530"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Change Group",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "remove_users_from_user_group",
+                "params": {
+                  "user_group": "{{ vars.group_name }}",
+                  "usernames": "{{ vars.username }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Remove Users from User Group",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "770",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "b5e5f811-0a56-5a58-a440-f8e711731c95"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Deauth VPN",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "deauth_vpn_sessions",
+                "ignore_errors": true,
+                "params": {
+                  "usernames": "{{ vars.username }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Deauthorize VPN Sessions",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "900",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "2a85bb95-7059-5e83-af6f-61b2d396b120"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Deauth SWG",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "deauth_swg_sessions",
+                "ignore_errors": true,
+                "params": {
+                  "usernames": "{{ vars.username }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Deauthorize SWG Sessions",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "1030",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "6eeb7015-0cc1-5d26-b604-6d516f465e7e"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Report",
+              "description": null,
+              "arguments": {
+                "outcome": "released",
+                "message": {
+                  "tags": [],
+                  "type": "/api/3/picklists/ff599189-3eeb-4c86-acb0-a7915e85ac3b",
+                  "thread": false,
+                  "content": "<p>FortiSASE: {{ vars.username }} is released (group {{ vars.group_name }}) and their sessions were dropped.</p>",
+                  "records": "{{ vars.input.records[0]['@id'] }}"
+                }
+              },
+              "status": null,
+              "top": "1160",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "f2ed430b-7165-5b61-a2c1-fd76f52ee379"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Done",
+              "description": null,
+              "arguments": {
+                "connector": "cyops_utilities",
+                "operation": "no_op",
+                "config": "",
+                "params": {},
+                "version": "3.7.3",
+                "name": "Utilities",
+                "operationTitle": "Utils: No Operation",
+                "step_variables": [],
+                "pickFromTenant": false
+              },
+              "status": null,
+              "top": "1290",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "f0f9eb0f-98bb-5f47-9ecf-ed11b440fe60"
+            }
+          ],
+          "routes": [
+            {
+              "@type": "WorkflowRoute",
+              "name": "Start -> Set Inputs",
+              "targetStep": "/api/3/workflow_steps/08e0d81d-5449-573e-a80a-21d88620db77",
+              "sourceStep": "/api/3/workflow_steps/45678067-3ef9-5adc-bb22-4dda22671a19",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "004774cc-49c6-5930-83b7-7ba0e11e98c5"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Set Inputs -> Get Group",
+              "targetStep": "/api/3/workflow_steps/18e280f0-4735-586f-9f4b-c6d4075826c0",
+              "sourceStep": "/api/3/workflow_steps/08e0d81d-5449-573e-a80a-21d88620db77",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "435b0c6e-491e-59a6-b4b1-765f980fc78e"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Get Group -> Group Exists",
+              "targetStep": "/api/3/workflow_steps/2126b76b-c4e8-5df2-a608-3d089b0ea652",
+              "sourceStep": "/api/3/workflow_steps/18e280f0-4735-586f-9f4b-c6d4075826c0",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "838f6ab5-9754-50e4-9624-b4f958f56b54"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Group Exists -> Change Group",
+              "targetStep": "/api/3/workflow_steps/b5e5f811-0a56-5a58-a440-f8e711731c95",
+              "sourceStep": "/api/3/workflow_steps/2126b76b-c4e8-5df2-a608-3d089b0ea652",
+              "label": "Yes",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "9515f1b7-e548-5280-9db4-4f92170cc4b8"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Group Exists -> Create Group",
+              "targetStep": "/api/3/workflow_steps/ddb632f7-63bb-5549-b2a3-08a343b04530",
+              "sourceStep": "/api/3/workflow_steps/2126b76b-c4e8-5df2-a608-3d089b0ea652",
+              "label": "Else",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "a4f236eb-31cb-54d9-a77f-0dd898d5580e"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Create Group -> Change Group",
+              "targetStep": "/api/3/workflow_steps/b5e5f811-0a56-5a58-a440-f8e711731c95",
+              "sourceStep": "/api/3/workflow_steps/ddb632f7-63bb-5549-b2a3-08a343b04530",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "b29c432c-2e9c-5b20-b5f5-d6db50add457"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Change Group -> Deauth VPN",
+              "targetStep": "/api/3/workflow_steps/2a85bb95-7059-5e83-af6f-61b2d396b120",
+              "sourceStep": "/api/3/workflow_steps/b5e5f811-0a56-5a58-a440-f8e711731c95",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "895e95ac-43d7-5ae8-af1c-08ae96112192"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Deauth VPN -> Deauth SWG",
+              "targetStep": "/api/3/workflow_steps/6eeb7015-0cc1-5d26-b604-6d516f465e7e",
+              "sourceStep": "/api/3/workflow_steps/2a85bb95-7059-5e83-af6f-61b2d396b120",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "1e9184c1-5346-5949-abbc-58797d77d5dd"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Deauth SWG -> Report",
+              "targetStep": "/api/3/workflow_steps/f2ed430b-7165-5b61-a2c1-fd76f52ee379",
+              "sourceStep": "/api/3/workflow_steps/6eeb7015-0cc1-5d26-b604-6d516f465e7e",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "5fc77585-6d2c-5775-90f8-df23c710990a"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Report -> Done",
+              "targetStep": "/api/3/workflow_steps/f0f9eb0f-98bb-5f47-9ecf-ed11b440fe60",
+              "sourceStep": "/api/3/workflow_steps/f2ed430b-7165-5b61-a2c1-fd76f52ee379",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "21ec13dd-ab30-58cd-8c6c-1204a4bd58a8"
+            }
+          ],
+          "groups": [],
+          "priority": "/api/3/picklists/9e8d41e4-8ada-4a2c-bd02-07f62c6d0a00",
+          "playbookOrigin": null,
+          "isEditable": true,
+          "uuid": "1c88dee6-6813-5f3b-a816-0ee240f6d4a3",
+          "owners": [],
+          "isPrivate": false
+        },
+        {
+          "@type": "Workflow",
+          "name": "FortiSASE - Audit Internet Policies",
+          "aliasName": null,
+          "tag": "",
+          "recordTags": [],
+          "description": "Reads the Internet Access policies and lists those that are switched off, that allow everyone to everywhere, or that do not log. Changes nothing.",
+          "isActive": true,
+          "debug": false,
+          "singleRecordExecution": false,
+          "remoteExecutableFlag": 0,
+          "parameters": [],
+          "synchronous": false,
+          "lastModifyDate": 1798477940,
+          "collection": "/api/3/workflow_collections/42ca7968-3c33-55d8-a5b6-4d46d9a02d51",
+          "versions": [],
+          "triggerStep": "/api/3/workflow_steps/88838744-738d-5bad-bf11-fceb236ddef3",
+          "steps": [
+            {
+              "@type": "WorkflowStep",
+              "name": "Start",
+              "description": null,
+              "arguments": {
+                "title": "FortiSASE - Audit Internet Policies",
+                "resources": [
+                  "alerts"
+                ],
+                "route": "5321b8b9-0b82-5869-97c1-362470eadb3c",
+                "inputVariables": [],
+                "step_variables": {
+                  "input": {
+                    "params": [],
+                    "records": "{{vars.input.records}}"
+                  }
+                },
+                "triggerOnSource": true,
+                "triggerOnReplicate": false,
+                "noRecordExecution": false,
+                "singleRecordExecution": true,
+                "__triggerLimit": true,
+                "executeButtonText": "Execute",
+                "showToasterMessage": {
+                  "visible": false,
+                  "messageVisible": true
+                },
+                "displayConditions": {
+                  "alerts": {
+                    "sort": [],
+                    "limit": 30,
+                    "logic": "AND",
+                    "filters": []
+                  }
+                }
+              },
+              "status": null,
+              "top": "120",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/f414d039-bb0d-4e59-9c39-a8f1e880b18a",
+              "group": null,
+              "uuid": "88838744-738d-5bad-bf11-fceb236ddef3"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Set Inputs",
+              "description": null,
+              "arguments": {
+                "reviewed": "yes"
+              },
+              "status": null,
+              "top": "250",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "eef43e42-bd9d-5236-a98a-f48633401205"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Read Policies",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "get_outbound_policies",
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Get Outbound Policies",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "380",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "a0859ae2-14e3-5a11-b148-1790288cf320"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Sort Findings",
+              "description": null,
+              "arguments": {
+                "disabled": "{% set out = [] %}{% for p in vars.steps.Read_Policies.data.data if not p.enabled %}{% set _ = out.append(p.primaryKey) %}{% endfor %}{{ out | join(', ') }}",
+                "open_allows": "{% set out = [] %}{% for p in vars.steps.Read_Policies.data.data if p.enabled and p.action == 'accept' and p.scope == 'all' and not p.users and (not p.destinations or 'all' in (p.destinations | map(attribute='primaryKey') | list)) %}{% set _ = out.append(p.primaryKey) %}{% endfor %}{{ out | join(', ') }}",
+                "no_log": "{% set out = [] %}{% for p in vars.steps.Read_Policies.data.data if p.enabled and p.logTraffic == 'disable' %}{% set _ = out.append(p.primaryKey) %}{% endfor %}{{ out | join(', ') }}"
+              },
+              "status": null,
+              "top": "510",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "44e16859-b511-57d0-ab21-5366bfcb7030"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Report",
+              "description": null,
+              "arguments": {
+                "outcome": "done",
+                "message": {
+                  "tags": [],
+                  "type": "/api/3/picklists/ff599189-3eeb-4c86-acb0-a7915e85ac3b",
+                  "thread": false,
+                  "content": "<p>FortiSASE Internet Access policy review. Switched off: {{ vars.disabled or 'none' }}. Allow everyone to everywhere: {{ vars.open_allows or 'none' }}. Not logging: {{ vars.no_log or 'none' }}.</p>",
+                  "records": "{{ vars.input.records[0]['@id'] }}"
+                }
+              },
+              "status": null,
+              "top": "640",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "a1bace67-a55e-518b-aee9-0b5de65eb53c"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Done",
+              "description": null,
+              "arguments": {
+                "connector": "cyops_utilities",
+                "operation": "no_op",
+                "config": "",
+                "params": {},
+                "version": "3.7.3",
+                "name": "Utilities",
+                "operationTitle": "Utils: No Operation",
+                "step_variables": [],
+                "pickFromTenant": false
+              },
+              "status": null,
+              "top": "770",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "69abe7e0-b158-5bbf-afdd-ef932bb315bb"
+            }
+          ],
+          "routes": [
+            {
+              "@type": "WorkflowRoute",
+              "name": "Start -> Set Inputs",
+              "targetStep": "/api/3/workflow_steps/eef43e42-bd9d-5236-a98a-f48633401205",
+              "sourceStep": "/api/3/workflow_steps/88838744-738d-5bad-bf11-fceb236ddef3",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "36a5bdba-5b3a-58b8-a55e-f5b9387fb84f"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Set Inputs -> Read Policies",
+              "targetStep": "/api/3/workflow_steps/a0859ae2-14e3-5a11-b148-1790288cf320",
+              "sourceStep": "/api/3/workflow_steps/eef43e42-bd9d-5236-a98a-f48633401205",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "b134e8e6-7267-5c91-be0a-6d3799b387c2"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Read Policies -> Sort Findings",
+              "targetStep": "/api/3/workflow_steps/44e16859-b511-57d0-ab21-5366bfcb7030",
+              "sourceStep": "/api/3/workflow_steps/a0859ae2-14e3-5a11-b148-1790288cf320",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "d6496cc3-b072-5f05-b7fb-35b9862ad508"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Sort Findings -> Report",
+              "targetStep": "/api/3/workflow_steps/a1bace67-a55e-518b-aee9-0b5de65eb53c",
+              "sourceStep": "/api/3/workflow_steps/44e16859-b511-57d0-ab21-5366bfcb7030",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "2c21547a-b8a3-5b90-9796-a23ce03ad119"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Report -> Done",
+              "targetStep": "/api/3/workflow_steps/69abe7e0-b158-5bbf-afdd-ef932bb315bb",
+              "sourceStep": "/api/3/workflow_steps/a1bace67-a55e-518b-aee9-0b5de65eb53c",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "d0e700b7-5bea-52f6-a86f-f329ab8e779f"
+            }
+          ],
+          "groups": [],
+          "priority": "/api/3/picklists/9e8d41e4-8ada-4a2c-bd02-07f62c6d0a00",
+          "playbookOrigin": null,
+          "isEditable": true,
+          "uuid": "bc3d9b79-5719-5c27-96d0-42f9df21bfab",
+          "owners": [],
+          "isPrivate": false
+        },
+        {
+          "@type": "Workflow",
+          "name": "FortiSASE - Delete Unused Address Object",
+          "aliasName": null,
+          "tag": "",
+          "recordTags": [],
+          "description": "Deletes an address object only when no policy or group uses it, and otherwise says where it is used.",
+          "isActive": true,
+          "debug": false,
+          "singleRecordExecution": false,
+          "remoteExecutableFlag": 0,
+          "parameters": [
+            "object_name"
+          ],
+          "synchronous": false,
+          "lastModifyDate": 1798477940,
+          "collection": "/api/3/workflow_collections/42ca7968-3c33-55d8-a5b6-4d46d9a02d51",
+          "versions": [],
+          "triggerStep": "/api/3/workflow_steps/de4b2756-f2c5-56ae-9d96-41b8879bf952",
+          "steps": [
+            {
+              "@type": "WorkflowStep",
+              "name": "Start",
+              "description": null,
+              "arguments": {
+                "inputVariables": [
+                  {
+                    "name": "object_name",
+                    "label": "Address Object",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": true,
+                    "tooltip": "The address object to delete"
+                  }
+                ],
+                "title": "FortiSASE - Delete Unused Address Object",
+                "resources": [
+                  "alerts"
+                ],
+                "route": "9c361ebe-1e6e-5f3d-96f9-90833eb5388e",
+                "step_variables": {
+                  "input": {
+                    "params": {
+                      "object_name": "{{vars.request.data[\"object_name\"]}}"
+                    },
+                    "records": "{{vars.input.records}}"
+                  }
+                },
+                "triggerOnSource": true,
+                "triggerOnReplicate": false,
+                "noRecordExecution": false,
+                "singleRecordExecution": true,
+                "__triggerLimit": true,
+                "executeButtonText": "Execute",
+                "showToasterMessage": {
+                  "visible": false,
+                  "messageVisible": true
+                },
+                "displayConditions": {
+                  "alerts": {
+                    "sort": [],
+                    "limit": 30,
+                    "logic": "AND",
+                    "filters": []
+                  }
+                }
+              },
+              "status": null,
+              "top": "120",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/f414d039-bb0d-4e59-9c39-a8f1e880b18a",
+              "group": null,
+              "uuid": "de4b2756-f2c5-56ae-9d96-41b8879bf952"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Set Inputs",
+              "description": null,
+              "arguments": {
+                "object_name": "{{ vars.input.params.object_name }}"
+              },
+              "status": null,
+              "top": "250",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "99904a9f-2999-5f6a-960d-6950e772db14"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Find Usage",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "find_object_usage",
+                "params": {
+                  "object_name": "{{ vars.object_name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Find Object Usage",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "380",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "647f095d-cb3f-567f-a78b-68c1189610fa"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "In Use",
+              "description": null,
+              "arguments": {
+                "conditions": [
+                  {
+                    "option": "Yes",
+                    "condition": "{{ vars.steps.Find_Usage.data.in_use == true or vars.steps.Find_Usage.data.not_checked | length > 0 }}",
+                    "step_iri": "/api/3/workflow_steps/481f3e9e-1a7f-56a6-9dcd-14a69c47d667",
+                    "step_name": "Report Kept"
+                  },
+                  {
+                    "option": "Else",
+                    "default": true,
+                    "step_iri": "/api/3/workflow_steps/20b2fa44-9f81-5de4-a733-933aeea16fe3",
+                    "step_name": "Delete Object"
+                  }
+                ]
+              },
+              "status": null,
+              "top": "510",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
+              "group": null,
+              "uuid": "aea5ad69-adf0-56c3-a185-e3b0d1fb3fa6"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Delete Object",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "delete_host",
+                "params": {
+                  "primaryKey": "{{ vars.object_name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Delete Host",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "640",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "20b2fa44-9f81-5de4-a733-933aeea16fe3"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Report Deleted",
+              "description": null,
+              "arguments": {
+                "outcome": "deleted",
+                "message": {
+                  "tags": [],
+                  "type": "/api/3/picklists/ff599189-3eeb-4c86-acb0-a7915e85ac3b",
+                  "thread": false,
+                  "content": "<p>FortiSASE: the address object {{ vars.object_name }} was not used and is deleted.</p>",
+                  "records": "{{ vars.input.records[0]['@id'] }}"
+                }
+              },
+              "status": null,
+              "top": "770",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "162d26a8-bfd3-5382-a704-538ccff87485"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Report Kept",
+              "description": null,
+              "arguments": {
+                "outcome": "kept",
+                "message": {
+                  "tags": [],
+                  "type": "/api/3/picklists/ff599189-3eeb-4c86-acb0-a7915e85ac3b",
+                  "thread": false,
+                  "content": "<p>FortiSASE: {{ vars.object_name }} was kept. Used by: {% for u in vars.steps.Find_Usage.data.data %}{{ u.kind }} {{ u.name }}; {% endfor %}Not checked: {{ vars.steps.Find_Usage.data.not_checked | join(', ') or 'none' }}.</p>",
+                  "records": "{{ vars.input.records[0]['@id'] }}"
+                }
+              },
+              "status": null,
+              "top": "640",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "481f3e9e-1a7f-56a6-9dcd-14a69c47d667"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Done",
+              "description": null,
+              "arguments": {
+                "connector": "cyops_utilities",
+                "operation": "no_op",
+                "config": "",
+                "params": {},
+                "version": "3.7.3",
+                "name": "Utilities",
+                "operationTitle": "Utils: No Operation",
+                "step_variables": [],
+                "pickFromTenant": false
+              },
+              "status": null,
+              "top": "900",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "15519f41-1879-59c3-96d4-33b4dd1e8f42"
+            }
+          ],
+          "routes": [
+            {
+              "@type": "WorkflowRoute",
+              "name": "Start -> Set Inputs",
+              "targetStep": "/api/3/workflow_steps/99904a9f-2999-5f6a-960d-6950e772db14",
+              "sourceStep": "/api/3/workflow_steps/de4b2756-f2c5-56ae-9d96-41b8879bf952",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "83127538-17c7-5a4b-b63b-d46323262354"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Set Inputs -> Find Usage",
+              "targetStep": "/api/3/workflow_steps/647f095d-cb3f-567f-a78b-68c1189610fa",
+              "sourceStep": "/api/3/workflow_steps/99904a9f-2999-5f6a-960d-6950e772db14",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "9b59e42f-aa99-5d33-926a-b6a965885902"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Find Usage -> In Use",
+              "targetStep": "/api/3/workflow_steps/aea5ad69-adf0-56c3-a185-e3b0d1fb3fa6",
+              "sourceStep": "/api/3/workflow_steps/647f095d-cb3f-567f-a78b-68c1189610fa",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "02e5dd42-54a1-5455-b3fe-cf498cf272e7"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "In Use -> Report Kept",
+              "targetStep": "/api/3/workflow_steps/481f3e9e-1a7f-56a6-9dcd-14a69c47d667",
+              "sourceStep": "/api/3/workflow_steps/aea5ad69-adf0-56c3-a185-e3b0d1fb3fa6",
+              "label": "Yes",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "600962ee-39c6-5683-b1b5-8053b748ada2"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "In Use -> Delete Object",
+              "targetStep": "/api/3/workflow_steps/20b2fa44-9f81-5de4-a733-933aeea16fe3",
+              "sourceStep": "/api/3/workflow_steps/aea5ad69-adf0-56c3-a185-e3b0d1fb3fa6",
+              "label": "Else",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "e1b30e5c-3189-57f4-976a-74f618034c36"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Delete Object -> Report Deleted",
+              "targetStep": "/api/3/workflow_steps/162d26a8-bfd3-5382-a704-538ccff87485",
+              "sourceStep": "/api/3/workflow_steps/20b2fa44-9f81-5de4-a733-933aeea16fe3",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "3f98c3e4-d2ba-5eaf-9d36-dd6986cd48e3"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Report Deleted -> Done",
+              "targetStep": "/api/3/workflow_steps/15519f41-1879-59c3-96d4-33b4dd1e8f42",
+              "sourceStep": "/api/3/workflow_steps/162d26a8-bfd3-5382-a704-538ccff87485",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "8724d4c0-5860-56ca-b896-d69e5299859d"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Report Kept -> Done",
+              "targetStep": "/api/3/workflow_steps/15519f41-1879-59c3-96d4-33b4dd1e8f42",
+              "sourceStep": "/api/3/workflow_steps/481f3e9e-1a7f-56a6-9dcd-14a69c47d667",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "9915c5c0-7602-50ae-883c-b6c710486acf"
+            }
+          ],
+          "groups": [],
+          "priority": "/api/3/picklists/9e8d41e4-8ada-4a2c-bd02-07f62c6d0a00",
+          "playbookOrigin": null,
+          "isEditable": true,
+          "uuid": "0aed5204-d78c-5189-8383-e4aeaf367e19",
+          "owners": [],
+          "isPrivate": false
+        },
+        {
+          "@type": "Workflow",
+          "name": "FortiSASE - Prepare Contractor Access",
+          "aliasName": null,
+          "tag": "",
+          "recordTags": [],
+          "description": "Creates a profile group, a user group and a switched off Internet Access policy for a new group of outside users, ready for review. Safe to run again.",
+          "isActive": true,
+          "debug": false,
+          "singleRecordExecution": false,
+          "remoteExecutableFlag": 0,
+          "parameters": [
+            "name"
+          ],
+          "synchronous": false,
+          "lastModifyDate": 1798477940,
+          "collection": "/api/3/workflow_collections/42ca7968-3c33-55d8-a5b6-4d46d9a02d51",
+          "versions": [],
+          "triggerStep": "/api/3/workflow_steps/933d3a75-4655-5e69-b003-39f727cd37ae",
+          "steps": [
+            {
+              "@type": "WorkflowStep",
+              "name": "Start",
+              "description": null,
+              "arguments": {
+                "inputVariables": [
+                  {
+                    "name": "name",
+                    "label": "Name",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": true,
+                    "tooltip": "Short name, used for the groups and the policy"
+                  }
+                ],
+                "title": "FortiSASE - Prepare Contractor Access",
+                "resources": [
+                  "alerts"
+                ],
+                "route": "def1dcc5-6758-5545-8079-b2b48f5c8157",
+                "step_variables": {
+                  "input": {
+                    "params": {
+                      "name": "{{vars.request.data[\"name\"]}}"
+                    },
+                    "records": "{{vars.input.records}}"
+                  }
+                },
+                "triggerOnSource": true,
+                "triggerOnReplicate": false,
+                "noRecordExecution": false,
+                "singleRecordExecution": true,
+                "__triggerLimit": true,
+                "executeButtonText": "Execute",
+                "showToasterMessage": {
+                  "visible": false,
+                  "messageVisible": true
+                },
+                "displayConditions": {
+                  "alerts": {
+                    "sort": [],
+                    "limit": 30,
+                    "logic": "AND",
+                    "filters": []
+                  }
+                }
+              },
+              "status": null,
+              "top": "120",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/f414d039-bb0d-4e59-9c39-a8f1e880b18a",
+              "group": null,
+              "uuid": "933d3a75-4655-5e69-b003-39f727cd37ae"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Set Inputs",
+              "description": null,
+              "arguments": {
+                "name": "{{ vars.input.params.name | truncate(35, true, '') }}"
+              },
+              "status": null,
+              "top": "250",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "80d21d3e-8a5d-5422-a208-6e33e977917c"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Get Profile Groups",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "get_profile_groups",
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Get Profile Groups",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "380",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "7cf4b3c8-193d-5a78-9302-32aad0309587"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Profile Group Exists",
+              "description": null,
+              "arguments": {
+                "conditions": [
+                  {
+                    "option": "Yes",
+                    "condition": "{{ vars.name in (vars.steps.Get_Profile_Groups.data.data | map(attribute='primaryKey') | list) }}",
+                    "step_iri": "/api/3/workflow_steps/c3f72cd9-12b9-5a05-9b1c-5ee6d6f48bff",
+                    "step_name": "Get User Group"
+                  },
+                  {
+                    "option": "Else",
+                    "default": true,
+                    "step_iri": "/api/3/workflow_steps/92322dee-eb00-5083-bd65-112370af854f",
+                    "step_name": "Create Profile Group"
+                  }
+                ]
+              },
+              "status": null,
+              "top": "510",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
+              "group": null,
+              "uuid": "5e5a2d53-35f2-5b35-9dc8-20efeba075b4"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Create Profile Group",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "create_profile_group",
+                "params": {
+                  "profile_group": "{{ vars.name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Create Profile Group",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "640",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "92322dee-eb00-5083-bd65-112370af854f"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Get User Group",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "get_user_group",
+                "ignore_errors": true,
+                "params": {
+                  "user_group": "{{ vars.name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Get User Group",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "770",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "c3f72cd9-12b9-5a05-9b1c-5ee6d6f48bff"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "User Group Exists",
+              "description": null,
+              "arguments": {
+                "conditions": [
+                  {
+                    "option": "Yes",
+                    "condition": "{{ vars.steps.Get_User_Group.data.data is defined and vars.steps.Get_User_Group.data.data | length > 0 }}",
+                    "step_iri": "/api/3/workflow_steps/980bc1c4-071a-5faf-887a-3156cbed2695",
+                    "step_name": "Get Policy"
+                  },
+                  {
+                    "option": "Else",
+                    "default": true,
+                    "step_iri": "/api/3/workflow_steps/8c588ae2-899e-5b3f-a55b-75bac22908cf",
+                    "step_name": "Create User Group"
+                  }
+                ]
+              },
+              "status": null,
+              "top": "900",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
+              "group": null,
+              "uuid": "4e4483cc-24e1-5756-ba5b-f6de2062c593"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Create User Group",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "create_user_group",
+                "params": {
+                  "user_group": "{{ vars.name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Create User Group",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "1030",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "8c588ae2-899e-5b3f-a55b-75bac22908cf"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Get Policy",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "get_policy",
+                "ignore_errors": true,
+                "params": {
+                  "policy_type": "Internet Access",
+                  "policy_name": "{{ vars.name }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Get Policy",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "1160",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "980bc1c4-071a-5faf-887a-3156cbed2695"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Policy Exists",
+              "description": null,
+              "arguments": {
+                "conditions": [
+                  {
+                    "option": "Yes",
+                    "condition": "{{ vars.steps.Get_Policy.data.data is defined and vars.steps.Get_Policy.data.data | length > 0 }}",
+                    "step_iri": "/api/3/workflow_steps/6c7fb0b9-ffa1-5df2-8fb9-53e38b82efb4",
+                    "step_name": "Report"
+                  },
+                  {
+                    "option": "Else",
+                    "default": true,
+                    "step_iri": "/api/3/workflow_steps/168968af-728b-506a-a72a-7a2fa9bf72f3",
+                    "step_name": "Create Policy"
+                  }
+                ]
+              },
+              "status": null,
+              "top": "1290",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
+              "group": null,
+              "uuid": "fe7e5a1a-c2a2-5b51-bc2f-6848df2b955b"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Create Policy",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "create_policy",
+                "params": {
+                  "policy_type": "Internet Access",
+                  "policy_name": "{{ vars.name }}",
+                  "action": "Accept",
+                  "users": "{{ vars.name }}",
+                  "profile_group": "{{ vars.name }}",
+                  "enabled": "false"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Create Policy",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "1420",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "168968af-728b-506a-a72a-7a2fa9bf72f3"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Report",
+              "description": null,
+              "arguments": {
+                "outcome": "ready",
+                "message": {
+                  "tags": [],
+                  "type": "/api/3/picklists/ff599189-3eeb-4c86-acb0-a7915e85ac3b",
+                  "thread": false,
+                  "content": "<p>FortiSASE: {{ vars.name }} is prepared. Add its users and web filter rules, then switch the policy on.</p>",
+                  "records": "{{ vars.input.records[0]['@id'] }}"
+                }
+              },
+              "status": null,
+              "top": "1550",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "6c7fb0b9-ffa1-5df2-8fb9-53e38b82efb4"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Done",
+              "description": null,
+              "arguments": {
+                "connector": "cyops_utilities",
+                "operation": "no_op",
+                "config": "",
+                "params": {},
+                "version": "3.7.3",
+                "name": "Utilities",
+                "operationTitle": "Utils: No Operation",
+                "step_variables": [],
+                "pickFromTenant": false
+              },
+              "status": null,
+              "top": "1680",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "e947064c-e5c3-557a-8beb-80637b2bc2d8"
+            }
+          ],
+          "routes": [
+            {
+              "@type": "WorkflowRoute",
+              "name": "Start -> Set Inputs",
+              "targetStep": "/api/3/workflow_steps/80d21d3e-8a5d-5422-a208-6e33e977917c",
+              "sourceStep": "/api/3/workflow_steps/933d3a75-4655-5e69-b003-39f727cd37ae",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "9e2a7bf3-b452-55b9-995d-57a77b9e325e"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Set Inputs -> Get Profile Groups",
+              "targetStep": "/api/3/workflow_steps/7cf4b3c8-193d-5a78-9302-32aad0309587",
+              "sourceStep": "/api/3/workflow_steps/80d21d3e-8a5d-5422-a208-6e33e977917c",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "c7554930-88e0-578b-ab71-1b0cb74a6c40"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Get Profile Groups -> Profile Group Exists",
+              "targetStep": "/api/3/workflow_steps/5e5a2d53-35f2-5b35-9dc8-20efeba075b4",
+              "sourceStep": "/api/3/workflow_steps/7cf4b3c8-193d-5a78-9302-32aad0309587",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "5b03d778-d3c9-5c2c-8ac1-fc08e2cbf78a"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Profile Group Exists -> Get User Group",
+              "targetStep": "/api/3/workflow_steps/c3f72cd9-12b9-5a05-9b1c-5ee6d6f48bff",
+              "sourceStep": "/api/3/workflow_steps/5e5a2d53-35f2-5b35-9dc8-20efeba075b4",
+              "label": "Yes",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "ea615cc1-5b8d-520e-8e15-0b841e8a4a84"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Profile Group Exists -> Create Profile Group",
+              "targetStep": "/api/3/workflow_steps/92322dee-eb00-5083-bd65-112370af854f",
+              "sourceStep": "/api/3/workflow_steps/5e5a2d53-35f2-5b35-9dc8-20efeba075b4",
+              "label": "Else",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "34279116-9df4-543c-ac05-375437712813"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Create Profile Group -> Get User Group",
+              "targetStep": "/api/3/workflow_steps/c3f72cd9-12b9-5a05-9b1c-5ee6d6f48bff",
+              "sourceStep": "/api/3/workflow_steps/92322dee-eb00-5083-bd65-112370af854f",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "fd18064d-f3c0-5140-a37d-34dca0abff70"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Get User Group -> User Group Exists",
+              "targetStep": "/api/3/workflow_steps/4e4483cc-24e1-5756-ba5b-f6de2062c593",
+              "sourceStep": "/api/3/workflow_steps/c3f72cd9-12b9-5a05-9b1c-5ee6d6f48bff",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "789adf50-e875-584d-8417-f23d568e61e8"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "User Group Exists -> Get Policy",
+              "targetStep": "/api/3/workflow_steps/980bc1c4-071a-5faf-887a-3156cbed2695",
+              "sourceStep": "/api/3/workflow_steps/4e4483cc-24e1-5756-ba5b-f6de2062c593",
+              "label": "Yes",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "c443059e-4e14-529d-a238-3586d08d64ce"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "User Group Exists -> Create User Group",
+              "targetStep": "/api/3/workflow_steps/8c588ae2-899e-5b3f-a55b-75bac22908cf",
+              "sourceStep": "/api/3/workflow_steps/4e4483cc-24e1-5756-ba5b-f6de2062c593",
+              "label": "Else",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "3a1dc8ce-0ff1-5760-8f8d-feeecdb59160"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Create User Group -> Get Policy",
+              "targetStep": "/api/3/workflow_steps/980bc1c4-071a-5faf-887a-3156cbed2695",
+              "sourceStep": "/api/3/workflow_steps/8c588ae2-899e-5b3f-a55b-75bac22908cf",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "1f3a4e85-4c0f-5aa6-baeb-4f5dda4bbc58"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Get Policy -> Policy Exists",
+              "targetStep": "/api/3/workflow_steps/fe7e5a1a-c2a2-5b51-bc2f-6848df2b955b",
+              "sourceStep": "/api/3/workflow_steps/980bc1c4-071a-5faf-887a-3156cbed2695",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "87284396-72c7-56b7-8f6d-3a08b42fe106"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Policy Exists -> Report",
+              "targetStep": "/api/3/workflow_steps/6c7fb0b9-ffa1-5df2-8fb9-53e38b82efb4",
+              "sourceStep": "/api/3/workflow_steps/fe7e5a1a-c2a2-5b51-bc2f-6848df2b955b",
+              "label": "Yes",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "a4ebd233-0815-5bdb-99b1-9175674e217a"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Policy Exists -> Create Policy",
+              "targetStep": "/api/3/workflow_steps/168968af-728b-506a-a72a-7a2fa9bf72f3",
+              "sourceStep": "/api/3/workflow_steps/fe7e5a1a-c2a2-5b51-bc2f-6848df2b955b",
+              "label": "Else",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "ffb0fcda-7c5d-5599-8dc3-fd1a9d9aa4b7"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Create Policy -> Report",
+              "targetStep": "/api/3/workflow_steps/6c7fb0b9-ffa1-5df2-8fb9-53e38b82efb4",
+              "sourceStep": "/api/3/workflow_steps/168968af-728b-506a-a72a-7a2fa9bf72f3",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "047a602e-63b0-59a8-b953-ec34f4befac4"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Report -> Done",
+              "targetStep": "/api/3/workflow_steps/e947064c-e5c3-557a-8beb-80637b2bc2d8",
+              "sourceStep": "/api/3/workflow_steps/6c7fb0b9-ffa1-5df2-8fb9-53e38b82efb4",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "aae662c8-ec58-5dcf-8ddc-892b065c6273"
+            }
+          ],
+          "groups": [],
+          "priority": "/api/3/picklists/9e8d41e4-8ada-4a2c-bd02-07f62c6d0a00",
+          "playbookOrigin": null,
+          "isEditable": true,
+          "uuid": "5f871bd2-1e77-5a72-917b-dc33d09b96d2",
+          "owners": [],
+          "isPrivate": false
+        },
+        {
+          "@type": "Workflow",
+          "name": "FortiSASE - Quarantine Host",
+          "aliasName": null,
+          "tag": "",
+          "recordTags": [],
+          "description": "Finds the managed endpoint of a host name and quarantines it.",
+          "isActive": true,
+          "debug": false,
+          "singleRecordExecution": false,
+          "remoteExecutableFlag": 0,
+          "parameters": [
+            "hostname"
+          ],
+          "synchronous": false,
+          "lastModifyDate": 1798477940,
+          "collection": "/api/3/workflow_collections/42ca7968-3c33-55d8-a5b6-4d46d9a02d51",
+          "versions": [],
+          "triggerStep": "/api/3/workflow_steps/e8bd944b-38b1-55f9-b6c7-7b80c292c397",
+          "steps": [
+            {
+              "@type": "WorkflowStep",
+              "name": "Start",
+              "description": null,
+              "arguments": {
+                "inputVariables": [
+                  {
+                    "name": "hostname",
+                    "label": "Host Name",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": true,
+                    "tooltip": "The host as FortiSASE Endpoints shows it"
+                  }
+                ],
+                "title": "FortiSASE - Quarantine Host",
+                "resources": [
+                  "alerts"
+                ],
+                "route": "678893c7-9be9-569e-90b0-f80859855085",
+                "step_variables": {
+                  "input": {
+                    "params": {
+                      "hostname": "{{vars.request.data[\"hostname\"]}}"
+                    },
+                    "records": "{{vars.input.records}}"
+                  }
+                },
+                "triggerOnSource": true,
+                "triggerOnReplicate": false,
+                "noRecordExecution": false,
+                "singleRecordExecution": true,
+                "__triggerLimit": true,
+                "executeButtonText": "Execute",
+                "showToasterMessage": {
+                  "visible": false,
+                  "messageVisible": true
+                },
+                "displayConditions": {
+                  "alerts": {
+                    "sort": [],
+                    "limit": 30,
+                    "logic": "AND",
+                    "filters": []
+                  }
+                }
+              },
+              "status": null,
+              "top": "120",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/f414d039-bb0d-4e59-9c39-a8f1e880b18a",
+              "group": null,
+              "uuid": "e8bd944b-38b1-55f9-b6c7-7b80c292c397"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Set Inputs",
+              "description": null,
+              "arguments": {
+                "hostname": "{{ vars.input.params.hostname | trim }}"
+              },
+              "status": null,
+              "top": "250",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "fa7d8960-a9b0-50f8-8238-a2c951022957"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Read Endpoints",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "get_endpoints",
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Get Endpoints",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "380",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "68c1455b-9bc7-56e0-9152-053519b8ef99"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Match Host",
+              "description": null,
+              "arguments": {
+                "ids": "{% set out = [] %}{% for e in vars.steps.Read_Endpoints.data.data.endpoints if e.name | default(e.host, true) | lower == vars.hostname | lower %}{% set _ = out.append(e.deviceId | string) %}{% endfor %}{{ out | join(',') }}"
+              },
+              "status": null,
+              "top": "510",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "a96fa550-303f-5198-ba2f-e9fa09cbf5ee"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Found",
+              "description": null,
+              "arguments": {
+                "conditions": [
+                  {
+                    "option": "Yes",
+                    "condition": "{{ vars.ids | string | length > 0 }}",
+                    "step_iri": "/api/3/workflow_steps/e348df36-675f-5a0d-a3df-78e1d13ebc4e",
+                    "step_name": "Act"
+                  },
+                  {
+                    "option": "Else",
+                    "default": true,
+                    "step_iri": "/api/3/workflow_steps/d4e8f0a0-013d-5665-b495-7a73d5fd59da",
+                    "step_name": "Report Not Found"
+                  }
+                ]
+              },
+              "status": null,
+              "top": "640",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
+              "group": null,
+              "uuid": "ecc9f9e8-d188-564d-a8ff-f154eb0edf2b"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Act",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "quarantine_endpoints",
+                "params": {
+                  "device_ids": "{{ vars.ids }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Quarantine Endpoints",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "770",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "e348df36-675f-5a0d-a3df-78e1d13ebc4e"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Report",
+              "description": null,
+              "arguments": {
+                "outcome": "quarantined",
+                "message": {
+                  "tags": [],
+                  "type": "/api/3/picklists/ff599189-3eeb-4c86-acb0-a7915e85ac3b",
+                  "thread": false,
+                  "content": "<p>FortiSASE: {{ vars.hostname }} (device {{ vars.ids }}) was sent the request to be quarantined. Check the endpoint to confirm: an offline one does not change.</p>",
+                  "records": "{{ vars.input.records[0]['@id'] }}"
+                }
+              },
+              "status": null,
+              "top": "900",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "9831df08-741c-5921-908a-ae3ba7b42410"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Report Not Found",
+              "description": null,
+              "arguments": {
+                "outcome": "not found",
+                "message": {
+                  "tags": [],
+                  "type": "/api/3/picklists/ff599189-3eeb-4c86-acb0-a7915e85ac3b",
+                  "thread": false,
+                  "content": "<p>FortiSASE: no managed endpoint is named {{ vars.hostname }}. Nothing was changed.</p>",
+                  "records": "{{ vars.input.records[0]['@id'] }}"
+                }
+              },
+              "status": null,
+              "top": "770",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "d4e8f0a0-013d-5665-b495-7a73d5fd59da"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Done",
+              "description": null,
+              "arguments": {
+                "connector": "cyops_utilities",
+                "operation": "no_op",
+                "config": "",
+                "params": {},
+                "version": "3.7.3",
+                "name": "Utilities",
+                "operationTitle": "Utils: No Operation",
+                "step_variables": [],
+                "pickFromTenant": false
+              },
+              "status": null,
+              "top": "1030",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "51ab7a27-a4c5-588c-b374-beee9cc3c458"
+            }
+          ],
+          "routes": [
+            {
+              "@type": "WorkflowRoute",
+              "name": "Start -> Set Inputs",
+              "targetStep": "/api/3/workflow_steps/fa7d8960-a9b0-50f8-8238-a2c951022957",
+              "sourceStep": "/api/3/workflow_steps/e8bd944b-38b1-55f9-b6c7-7b80c292c397",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "3addc49d-4357-58be-92e8-8f16c73791bf"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Set Inputs -> Read Endpoints",
+              "targetStep": "/api/3/workflow_steps/68c1455b-9bc7-56e0-9152-053519b8ef99",
+              "sourceStep": "/api/3/workflow_steps/fa7d8960-a9b0-50f8-8238-a2c951022957",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "d2772295-576c-5334-bfe3-09aed13838d2"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Read Endpoints -> Match Host",
+              "targetStep": "/api/3/workflow_steps/a96fa550-303f-5198-ba2f-e9fa09cbf5ee",
+              "sourceStep": "/api/3/workflow_steps/68c1455b-9bc7-56e0-9152-053519b8ef99",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "b7f1e0ed-bec2-5205-8fe4-d324c0ceb4f4"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Match Host -> Found",
+              "targetStep": "/api/3/workflow_steps/ecc9f9e8-d188-564d-a8ff-f154eb0edf2b",
+              "sourceStep": "/api/3/workflow_steps/a96fa550-303f-5198-ba2f-e9fa09cbf5ee",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "fc93070f-605b-5cb7-8483-77511cfd477a"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Found -> Act",
+              "targetStep": "/api/3/workflow_steps/e348df36-675f-5a0d-a3df-78e1d13ebc4e",
+              "sourceStep": "/api/3/workflow_steps/ecc9f9e8-d188-564d-a8ff-f154eb0edf2b",
+              "label": "Yes",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "d3266d87-8a56-5e50-9a19-91e939545402"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Found -> Report Not Found",
+              "targetStep": "/api/3/workflow_steps/d4e8f0a0-013d-5665-b495-7a73d5fd59da",
+              "sourceStep": "/api/3/workflow_steps/ecc9f9e8-d188-564d-a8ff-f154eb0edf2b",
+              "label": "Else",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "fbc447bc-60ff-5115-b345-65c86ce044eb"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Act -> Report",
+              "targetStep": "/api/3/workflow_steps/9831df08-741c-5921-908a-ae3ba7b42410",
+              "sourceStep": "/api/3/workflow_steps/e348df36-675f-5a0d-a3df-78e1d13ebc4e",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "d3aa2f0c-d007-56ae-8e09-bcf9b9059d2c"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Report -> Done",
+              "targetStep": "/api/3/workflow_steps/51ab7a27-a4c5-588c-b374-beee9cc3c458",
+              "sourceStep": "/api/3/workflow_steps/9831df08-741c-5921-908a-ae3ba7b42410",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "0af81b30-7ed4-5d07-9150-9ba591079c83"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Report Not Found -> Done",
+              "targetStep": "/api/3/workflow_steps/51ab7a27-a4c5-588c-b374-beee9cc3c458",
+              "sourceStep": "/api/3/workflow_steps/d4e8f0a0-013d-5665-b495-7a73d5fd59da",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "c9312b8b-7edc-572d-a2ef-0b8d60d81665"
+            }
+          ],
+          "groups": [],
+          "priority": "/api/3/picklists/9e8d41e4-8ada-4a2c-bd02-07f62c6d0a00",
+          "playbookOrigin": null,
+          "isEditable": true,
+          "uuid": "88e08e87-8426-529f-8779-49723f81c2aa",
+          "owners": [],
+          "isPrivate": false
+        },
+        {
+          "@type": "Workflow",
+          "name": "FortiSASE - Release Host",
+          "aliasName": null,
+          "tag": "",
+          "recordTags": [],
+          "description": "Finds the managed endpoint of a host name and releases it from quarantine. The undo of Quarantine Host.",
+          "isActive": true,
+          "debug": false,
+          "singleRecordExecution": false,
+          "remoteExecutableFlag": 0,
+          "parameters": [
+            "hostname"
+          ],
+          "synchronous": false,
+          "lastModifyDate": 1798477940,
+          "collection": "/api/3/workflow_collections/42ca7968-3c33-55d8-a5b6-4d46d9a02d51",
+          "versions": [],
+          "triggerStep": "/api/3/workflow_steps/4580f24b-991f-5c55-bd7c-0877bcae5710",
+          "steps": [
+            {
+              "@type": "WorkflowStep",
+              "name": "Start",
+              "description": null,
+              "arguments": {
+                "inputVariables": [
+                  {
+                    "name": "hostname",
+                    "label": "Host Name",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": true,
+                    "tooltip": "The host as FortiSASE Endpoints shows it"
+                  }
+                ],
+                "title": "FortiSASE - Release Host",
+                "resources": [
+                  "alerts"
+                ],
+                "route": "829285f2-471c-5d29-a7f5-6a9bf817533e",
+                "step_variables": {
+                  "input": {
+                    "params": {
+                      "hostname": "{{vars.request.data[\"hostname\"]}}"
+                    },
+                    "records": "{{vars.input.records}}"
+                  }
+                },
+                "triggerOnSource": true,
+                "triggerOnReplicate": false,
+                "noRecordExecution": false,
+                "singleRecordExecution": true,
+                "__triggerLimit": true,
+                "executeButtonText": "Execute",
+                "showToasterMessage": {
+                  "visible": false,
+                  "messageVisible": true
+                },
+                "displayConditions": {
+                  "alerts": {
+                    "sort": [],
+                    "limit": 30,
+                    "logic": "AND",
+                    "filters": []
+                  }
+                }
+              },
+              "status": null,
+              "top": "120",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/f414d039-bb0d-4e59-9c39-a8f1e880b18a",
+              "group": null,
+              "uuid": "4580f24b-991f-5c55-bd7c-0877bcae5710"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Set Inputs",
+              "description": null,
+              "arguments": {
+                "hostname": "{{ vars.input.params.hostname | trim }}"
+              },
+              "status": null,
+              "top": "250",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "746c0f86-3125-5327-b1e7-5d2c5c85f361"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Read Endpoints",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "get_endpoints",
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Get Endpoints",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "380",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "58bd5874-caca-59e6-98a3-db5796dc3f83"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Match Host",
+              "description": null,
+              "arguments": {
+                "ids": "{% set out = [] %}{% for e in vars.steps.Read_Endpoints.data.data.endpoints if e.name | default(e.host, true) | lower == vars.hostname | lower %}{% set _ = out.append(e.deviceId | string) %}{% endfor %}{{ out | join(',') }}"
+              },
+              "status": null,
+              "top": "510",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "5023a09a-cc3a-5d7d-a35c-a40ecf48702f"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Found",
+              "description": null,
+              "arguments": {
+                "conditions": [
+                  {
+                    "option": "Yes",
+                    "condition": "{{ vars.ids | string | length > 0 }}",
+                    "step_iri": "/api/3/workflow_steps/542901c0-241f-5e9c-a54d-1bc9c5f0b393",
+                    "step_name": "Act"
+                  },
+                  {
+                    "option": "Else",
+                    "default": true,
+                    "step_iri": "/api/3/workflow_steps/07677004-e642-5b39-ba57-4b0478e32247",
+                    "step_name": "Report Not Found"
+                  }
+                ]
+              },
+              "status": null,
+              "top": "640",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
+              "group": null,
+              "uuid": "98e5c10f-fd27-5d90-b05f-7beee4dafda8"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Act",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "unquarantine_endpoints",
+                "params": {
+                  "device_ids": "{{ vars.ids }}"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Unquarantine Endpoints",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "770",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "542901c0-241f-5e9c-a54d-1bc9c5f0b393"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Report",
+              "description": null,
+              "arguments": {
+                "outcome": "released",
+                "message": {
+                  "tags": [],
+                  "type": "/api/3/picklists/ff599189-3eeb-4c86-acb0-a7915e85ac3b",
+                  "thread": false,
+                  "content": "<p>FortiSASE: {{ vars.hostname }} (device {{ vars.ids }}) was sent the request to be released. Check the endpoint to confirm: an offline one does not change.</p>",
+                  "records": "{{ vars.input.records[0]['@id'] }}"
+                }
+              },
+              "status": null,
+              "top": "900",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "3565a623-aac8-54d9-95cc-eaa6929a53a6"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Report Not Found",
+              "description": null,
+              "arguments": {
+                "outcome": "not found",
+                "message": {
+                  "tags": [],
+                  "type": "/api/3/picklists/ff599189-3eeb-4c86-acb0-a7915e85ac3b",
+                  "thread": false,
+                  "content": "<p>FortiSASE: no managed endpoint is named {{ vars.hostname }}. Nothing was changed.</p>",
+                  "records": "{{ vars.input.records[0]['@id'] }}"
+                }
+              },
+              "status": null,
+              "top": "770",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "07677004-e642-5b39-ba57-4b0478e32247"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Done",
+              "description": null,
+              "arguments": {
+                "connector": "cyops_utilities",
+                "operation": "no_op",
+                "config": "",
+                "params": {},
+                "version": "3.7.3",
+                "name": "Utilities",
+                "operationTitle": "Utils: No Operation",
+                "step_variables": [],
+                "pickFromTenant": false
+              },
+              "status": null,
+              "top": "1030",
+              "left": "540",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "aa54386d-c1a3-57c2-b8cd-3573b1c8bcfb"
+            }
+          ],
+          "routes": [
+            {
+              "@type": "WorkflowRoute",
+              "name": "Start -> Set Inputs",
+              "targetStep": "/api/3/workflow_steps/746c0f86-3125-5327-b1e7-5d2c5c85f361",
+              "sourceStep": "/api/3/workflow_steps/4580f24b-991f-5c55-bd7c-0877bcae5710",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "4f8d49c2-5706-5af1-8f00-5543dbab1fcf"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Set Inputs -> Read Endpoints",
+              "targetStep": "/api/3/workflow_steps/58bd5874-caca-59e6-98a3-db5796dc3f83",
+              "sourceStep": "/api/3/workflow_steps/746c0f86-3125-5327-b1e7-5d2c5c85f361",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "20f8d342-a0c4-5192-9b3e-76b993d23983"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Read Endpoints -> Match Host",
+              "targetStep": "/api/3/workflow_steps/5023a09a-cc3a-5d7d-a35c-a40ecf48702f",
+              "sourceStep": "/api/3/workflow_steps/58bd5874-caca-59e6-98a3-db5796dc3f83",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "b4bc5621-6b46-5041-9858-7b2a8f3a4688"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Match Host -> Found",
+              "targetStep": "/api/3/workflow_steps/98e5c10f-fd27-5d90-b05f-7beee4dafda8",
+              "sourceStep": "/api/3/workflow_steps/5023a09a-cc3a-5d7d-a35c-a40ecf48702f",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "ec6b480e-2a87-5ddc-ad4a-530f0d0a34a7"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Found -> Act",
+              "targetStep": "/api/3/workflow_steps/542901c0-241f-5e9c-a54d-1bc9c5f0b393",
+              "sourceStep": "/api/3/workflow_steps/98e5c10f-fd27-5d90-b05f-7beee4dafda8",
+              "label": "Yes",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "b6b672a1-2937-5f20-9676-6c28e1bf2259"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Found -> Report Not Found",
+              "targetStep": "/api/3/workflow_steps/07677004-e642-5b39-ba57-4b0478e32247",
+              "sourceStep": "/api/3/workflow_steps/98e5c10f-fd27-5d90-b05f-7beee4dafda8",
+              "label": "Else",
+              "isExecuted": false,
+              "group": null,
+              "uuid": "539edc41-b0b0-513f-af82-7651738ed4e2"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Act -> Report",
+              "targetStep": "/api/3/workflow_steps/3565a623-aac8-54d9-95cc-eaa6929a53a6",
+              "sourceStep": "/api/3/workflow_steps/542901c0-241f-5e9c-a54d-1bc9c5f0b393",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "3a1a4f69-00f2-5e42-b960-3f2924c08aef"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Report -> Done",
+              "targetStep": "/api/3/workflow_steps/aa54386d-c1a3-57c2-b8cd-3573b1c8bcfb",
+              "sourceStep": "/api/3/workflow_steps/3565a623-aac8-54d9-95cc-eaa6929a53a6",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "1f40fefd-b7df-5a0e-a38e-ac500faaac13"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Report Not Found -> Done",
+              "targetStep": "/api/3/workflow_steps/aa54386d-c1a3-57c2-b8cd-3573b1c8bcfb",
+              "sourceStep": "/api/3/workflow_steps/07677004-e642-5b39-ba57-4b0478e32247",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "69c8c852-82f7-5e15-ba2d-5a6750716413"
+            }
+          ],
+          "groups": [],
+          "priority": "/api/3/picklists/9e8d41e4-8ada-4a2c-bd02-07f62c6d0a00",
+          "playbookOrigin": null,
+          "isEditable": true,
+          "uuid": "e3d793d2-5474-500e-975c-beae392ffc0f",
+          "owners": [],
+          "isPrivate": false
+        },
+        {
+          "@type": "Workflow",
+          "name": "FortiSASE - Authorize Edge Device",
+          "aliasName": null,
+          "tag": "",
+          "recordTags": [],
+          "description": "Authorizes a FortiGate or FortiExtender that is waiting to join.",
+          "isActive": true,
+          "debug": false,
+          "singleRecordExecution": false,
+          "remoteExecutableFlag": 0,
+          "parameters": [
+            "device_type",
+            "device_id"
+          ],
+          "synchronous": false,
+          "lastModifyDate": 1798477940,
+          "collection": "/api/3/workflow_collections/42ca7968-3c33-55d8-a5b6-4d46d9a02d51",
+          "versions": [],
+          "triggerStep": "/api/3/workflow_steps/1dac3af0-4538-51d7-a9dd-ce981d40c771",
+          "steps": [
+            {
+              "@type": "WorkflowStep",
+              "name": "Start",
+              "description": null,
+              "arguments": {
+                "inputVariables": [
+                  {
+                    "name": "device_type",
+                    "label": "Device Type",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": false,
+                    "tooltip": "FortiGate or FortiExtender. Default FortiGate"
+                  },
+                  {
+                    "name": "device_id",
+                    "label": "Device",
+                    "type": "string",
+                    "dataType": "text",
+                    "formType": "text",
+                    "required": true,
+                    "tooltip": "The device as FortiSASE lists it"
+                  }
+                ],
+                "title": "FortiSASE - Authorize Edge Device",
+                "resources": [
+                  "alerts"
+                ],
+                "route": "f60f2a66-d0f3-583c-9042-73f49ea34a5e",
+                "step_variables": {
+                  "input": {
+                    "params": {
+                      "device_type": "{{vars.request.data[\"device_type\"]}}",
+                      "device_id": "{{vars.request.data[\"device_id\"]}}"
+                    },
+                    "records": "{{vars.input.records}}"
+                  }
+                },
+                "triggerOnSource": true,
+                "triggerOnReplicate": false,
+                "noRecordExecution": false,
+                "singleRecordExecution": true,
+                "__triggerLimit": true,
+                "executeButtonText": "Execute",
+                "showToasterMessage": {
+                  "visible": false,
+                  "messageVisible": true
+                },
+                "displayConditions": {
+                  "alerts": {
+                    "sort": [],
+                    "limit": 30,
+                    "logic": "AND",
+                    "filters": []
+                  }
+                }
+              },
+              "status": null,
+              "top": "120",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/f414d039-bb0d-4e59-9c39-a8f1e880b18a",
+              "group": null,
+              "uuid": "1dac3af0-4538-51d7-a9dd-ce981d40c771"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Set Inputs",
+              "description": null,
+              "arguments": {
+                "device_type": "{{ vars.input.params.device_type | default('FortiGate', true) }}",
+                "device_id": "{{ vars.input.params.device_id }}"
+              },
+              "status": null,
+              "top": "250",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "91a1b1e0-1e58-52bc-b4be-c95b6533093d"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Authorize",
+              "description": null,
+              "arguments": {
+                "connector": "fortinet-fortisase",
+                "operation": "set_edge_device_status",
+                "params": {
+                  "device_type": "{{ vars.device_type }}",
+                  "device_id": "{{ vars.device_id }}",
+                  "status": "Authorize"
+                },
+                "version": "1.1.0",
+                "name": "Fortinet FortiSASE",
+                "operationTitle": "Authorize or Deauthorize Edge Device",
+                "step_variables": [],
+                "pickFromTenant": false,
+                "config": ""
+              },
+              "status": null,
+              "top": "380",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "d7bbfe12-f017-55d3-9358-b9faebe84cf8"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Report",
+              "description": null,
+              "arguments": {
+                "outcome": "authorized",
+                "message": {
+                  "tags": [],
+                  "type": "/api/3/picklists/ff599189-3eeb-4c86-acb0-a7915e85ac3b",
+                  "thread": false,
+                  "content": "<p>FortiSASE: {{ vars.device_type }} {{ vars.device_id }} is authorized.</p>",
+                  "records": "{{ vars.input.records[0]['@id'] }}"
+                }
+              },
+              "status": null,
+              "top": "510",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
+              "group": null,
+              "uuid": "5c179b00-d7a1-57f6-bbc5-c973c31a2098"
+            },
+            {
+              "@type": "WorkflowStep",
+              "name": "Done",
+              "description": null,
+              "arguments": {
+                "connector": "cyops_utilities",
+                "operation": "no_op",
+                "config": "",
+                "params": {},
+                "version": "3.7.3",
+                "name": "Utilities",
+                "operationTitle": "Utils: No Operation",
+                "step_variables": [],
+                "pickFromTenant": false
+              },
+              "status": null,
+              "top": "640",
+              "left": "200",
+              "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
+              "group": null,
+              "uuid": "74c3eed9-8fd1-5088-9106-0be0e19937c2"
+            }
+          ],
+          "routes": [
+            {
+              "@type": "WorkflowRoute",
+              "name": "Start -> Set Inputs",
+              "targetStep": "/api/3/workflow_steps/91a1b1e0-1e58-52bc-b4be-c95b6533093d",
+              "sourceStep": "/api/3/workflow_steps/1dac3af0-4538-51d7-a9dd-ce981d40c771",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "487b7af9-1a15-5710-922b-1bc2bdfb4f36"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Set Inputs -> Authorize",
+              "targetStep": "/api/3/workflow_steps/d7bbfe12-f017-55d3-9358-b9faebe84cf8",
+              "sourceStep": "/api/3/workflow_steps/91a1b1e0-1e58-52bc-b4be-c95b6533093d",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "aaa0d036-75d2-5c51-bbda-ee789c1e687f"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Authorize -> Report",
+              "targetStep": "/api/3/workflow_steps/5c179b00-d7a1-57f6-bbc5-c973c31a2098",
+              "sourceStep": "/api/3/workflow_steps/d7bbfe12-f017-55d3-9358-b9faebe84cf8",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "daa22c64-958a-5bd5-b2eb-cf1f12aea4f3"
+            },
+            {
+              "@type": "WorkflowRoute",
+              "name": "Report -> Done",
+              "targetStep": "/api/3/workflow_steps/74c3eed9-8fd1-5088-9106-0be0e19937c2",
+              "sourceStep": "/api/3/workflow_steps/5c179b00-d7a1-57f6-bbc5-c973c31a2098",
+              "label": null,
+              "isExecuted": false,
+              "group": null,
+              "uuid": "ca0c3a66-1bcd-5d43-8ec0-829c0995b9b9"
+            }
+          ],
+          "groups": [],
+          "priority": "/api/3/picklists/9e8d41e4-8ada-4a2c-bd02-07f62c6d0a00",
+          "playbookOrigin": null,
+          "isEditable": true,
+          "uuid": "b29763f1-9887-5f8e-b914-e8a1a2404965",
           "owners": [],
           "isPrivate": false
         }

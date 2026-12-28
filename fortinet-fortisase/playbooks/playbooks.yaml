@@ -623,7 +623,7 @@ playbooks:
   - name: Group Exists
     type: decision
     conditions:
-    - display: Yes
+    - display: "Yes"
       when: "{{ vars.steps.Get_Group.data.data is defined and vars.steps.Get_Group.data.data | length > 0 }}"
       next: Get Policy
     default: Create Group
@@ -649,7 +649,7 @@ playbooks:
   - name: Policy Exists
     type: decision
     conditions:
-    - display: Yes
+    - display: "Yes"
       when: "{{ vars.steps.Get_Policy.data.data is defined and vars.steps.Get_Policy.data.data | length > 0 }}"
       next: Place Policy
     default: Create Policy
@@ -716,7 +716,7 @@ playbooks:
   - name: Feed Exists
     type: decision
     conditions:
-    - display: Yes
+    - display: "Yes"
       when: "{{ vars.feed_name in (vars.steps.Read_Feeds.data.data | map(attribute='primaryKey') | list) }}"
       next: Get Policy
     default: Create Feed
@@ -744,7 +744,7 @@ playbooks:
   - name: Policy Exists
     type: decision
     conditions:
-    - display: Yes
+    - display: "Yes"
       when: "{{ vars.steps.Get_Policy.data.data is defined and vars.steps.Get_Policy.data.data | length > 0 }}"
       next: Place Policy
     default: Create Policy
@@ -773,7 +773,7 @@ playbooks:
   - name: Report
     type: set_variable
     vars:
-      result: "{{ vars.policy_name }}"
+      outcome: "{{ vars.policy_name }}"
     message:
       record: "{{ vars.input.records[0]['@id'] }}"
       content: "FortiSASE: the policy {{ vars.policy_name }} denies the threat feed {{ vars.feed_name }}."
@@ -867,7 +867,7 @@ playbooks:
   - name: Group Exists
     type: decision
     conditions:
-    - display: Yes
+    - display: "Yes"
       when: "{{ vars.steps.Get_Group.data.data is defined and vars.steps.Get_Group.data.data | length > 0 }}"
       next: Change Group
     default: Create Group
@@ -910,7 +910,7 @@ playbooks:
   - name: Report
     type: set_variable
     vars:
-      result: "restricted"
+      outcome: "restricted"
     message:
       record: "{{ vars.input.records[0]['@id'] }}"
       content: "FortiSASE: {{ vars.username }} is restricted (group {{ vars.group_name }}) and their sessions were dropped."
@@ -955,7 +955,7 @@ playbooks:
   - name: Group Exists
     type: decision
     conditions:
-    - display: Yes
+    - display: "Yes"
       when: "{{ vars.steps.Get_Group.data.data is defined and vars.steps.Get_Group.data.data | length > 0 }}"
       next: Change Group
     default: Create Group
@@ -998,7 +998,7 @@ playbooks:
   - name: Report
     type: set_variable
     vars:
-      result: "released"
+      outcome: "released"
     message:
       record: "{{ vars.input.records[0]['@id'] }}"
       content: "FortiSASE: {{ vars.username }} is released (group {{ vars.group_name }}) and their sessions were dropped."
@@ -1042,7 +1042,7 @@ playbooks:
   - name: Report
     type: set_variable
     vars:
-      result: "done"
+      outcome: "done"
     message:
       record: "{{ vars.input.records[0]['@id'] }}"
       content: "FortiSASE Internet Access policy review. Switched off: {{ vars.disabled or 'none' }}. Allow everyone to everywhere: {{ vars.open_allows or 'none' }}. Not logging: {{ vars.no_log or 'none' }}."
@@ -1083,8 +1083,8 @@ playbooks:
   - name: In Use
     type: decision
     conditions:
-    - display: Yes
-      when: "{{ vars.steps.Find_Usage.data.in_use or vars.steps.Find_Usage.data.not_checked | length > 0 }}"
+    - display: "Yes"
+      when: "{{ vars.steps.Find_Usage.data.in_use == true or vars.steps.Find_Usage.data.not_checked | length > 0 }}"
       next: Report Kept
     default: Delete Object
 
@@ -1099,7 +1099,7 @@ playbooks:
   - name: Report Deleted
     type: set_variable
     vars:
-      result: "deleted"
+      outcome: "deleted"
     message:
       record: "{{ vars.input.records[0]['@id'] }}"
       content: "FortiSASE: the address object {{ vars.object_name }} was not used and is deleted."
@@ -1108,7 +1108,7 @@ playbooks:
   - name: Report Kept
     type: set_variable
     vars:
-      result: "kept"
+      outcome: "kept"
     message:
       record: "{{ vars.input.records[0]['@id'] }}"
       content: "FortiSASE: {{ vars.object_name }} was kept. Used by: {% for u in vars.steps.Find_Usage.data.data %}{{ u.kind }} {{ u.name }}; {% endfor %}Not checked: {{ vars.steps.Find_Usage.data.not_checked | join(', ') or 'none' }}."
@@ -1147,7 +1147,7 @@ playbooks:
   - name: Profile Group Exists
     type: decision
     conditions:
-    - display: Yes
+    - display: "Yes"
       when: "{{ vars.name in (vars.steps.Get_Profile_Groups.data.data | map(attribute='primaryKey') | list) }}"
       next: Get User Group
     default: Create Profile Group
@@ -1172,7 +1172,7 @@ playbooks:
   - name: User Group Exists
     type: decision
     conditions:
-    - display: Yes
+    - display: "Yes"
       when: "{{ vars.steps.Get_User_Group.data.data is defined and vars.steps.Get_User_Group.data.data | length > 0 }}"
       next: Get Policy
     default: Create User Group
@@ -1198,7 +1198,7 @@ playbooks:
   - name: Policy Exists
     type: decision
     conditions:
-    - display: Yes
+    - display: "Yes"
       when: "{{ vars.steps.Get_Policy.data.data is defined and vars.steps.Get_Policy.data.data | length > 0 }}"
       next: Report
     default: Create Policy
@@ -1219,7 +1219,7 @@ playbooks:
   - name: Report
     type: set_variable
     vars:
-      result: "ready"
+      outcome: "ready"
     message:
       record: "{{ vars.input.records[0]['@id'] }}"
       content: "FortiSASE: {{ vars.name }} is prepared. Add its users and web filter rules, then switch the policy on."
@@ -1264,7 +1264,7 @@ playbooks:
   - name: Found
     type: decision
     conditions:
-    - display: Yes
+    - display: "Yes"
       when: "{{ vars.ids | string | length > 0 }}"
       next: Act
     default: Report Not Found
@@ -1280,7 +1280,7 @@ playbooks:
   - name: Report
     type: set_variable
     vars:
-      result: "quarantined"
+      outcome: "quarantined"
     message:
       record: "{{ vars.input.records[0]['@id'] }}"
       content: "FortiSASE: {{ vars.hostname }} (device {{ vars.ids }}) was sent the request to be quarantined. Check the endpoint to confirm: an offline one does not change."
@@ -1289,7 +1289,7 @@ playbooks:
   - name: Report Not Found
     type: set_variable
     vars:
-      result: "not found"
+      outcome: "not found"
     message:
       record: "{{ vars.input.records[0]['@id'] }}"
       content: "FortiSASE: no managed endpoint is named {{ vars.hostname }}. Nothing was changed."
@@ -1334,7 +1334,7 @@ playbooks:
   - name: Found
     type: decision
     conditions:
-    - display: Yes
+    - display: "Yes"
       when: "{{ vars.ids | string | length > 0 }}"
       next: Act
     default: Report Not Found
@@ -1350,7 +1350,7 @@ playbooks:
   - name: Report
     type: set_variable
     vars:
-      result: "released"
+      outcome: "released"
     message:
       record: "{{ vars.input.records[0]['@id'] }}"
       content: "FortiSASE: {{ vars.hostname }} (device {{ vars.ids }}) was sent the request to be released. Check the endpoint to confirm: an offline one does not change."
@@ -1359,7 +1359,7 @@ playbooks:
   - name: Report Not Found
     type: set_variable
     vars:
-      result: "not found"
+      outcome: "not found"
     message:
       record: "{{ vars.input.records[0]['@id'] }}"
       content: "FortiSASE: no managed endpoint is named {{ vars.hostname }}. Nothing was changed."
@@ -1405,7 +1405,7 @@ playbooks:
   - name: Report
     type: set_variable
     vars:
-      result: "authorized"
+      outcome: "authorized"
     message:
       record: "{{ vars.input.records[0]['@id'] }}"
       content: "FortiSASE: {{ vars.device_type }} {{ vars.device_id }} is authorized."
