@@ -1,6 +1,6 @@
 {
   "name": "fortinet-fortisase",
-  "version": "1.0.5",
+  "version": "1.1.0",
   "label": "Fortinet FortiSASE",
   "description": "FortiSASE is a cloud-delivered security service edge (SSE) solution that provides always-on secure access to private applications. This connector facilitates automated operations to manage services, hosts, host groups, users, user groups, policies, web-filter categories, endpoints and their sessions: block or unblock addresses, quarantine endpoints, deauthorize sessions, and pull endpoint posture and traffic data from the FortiSASE API.",
   "publisher": "Fortinet",
@@ -1797,6 +1797,1816 @@
           "properties": {}
         }
       }
+    },
+    {
+      "operation": "get_policy",
+      "title": "Get Policy",
+      "description": "Retrieves one policy with its sources, destinations, users, services, action and usage counters.",
+      "category": "investigation",
+      "annotation": "get_policy",
+      "parameters": [
+        {
+          "title": "Policy Type",
+          "description": "Which policy list the policy is in.",
+          "tooltip": "Which policy list the policy is in.",
+          "type": "select",
+          "name": "policy_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Internet Access",
+            "Private Access",
+            "From Hub",
+            "Internet Access Proxy",
+            "Private Access Proxy",
+            "Endpoint to Endpoint"
+          ],
+          "value": "Internet Access"
+        },
+        {
+          "title": "Policy Name",
+          "description": "The name of the policy, as FortiSASE shows it.",
+          "tooltip": "The name of the policy, as FortiSASE shows it.",
+          "type": "text",
+          "name": "policy_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "create_policy",
+      "title": "Create Policy",
+      "description": "Creates a policy from plain names. New policies go to the bottom of the list; use Move Policy to place a block above the allows.",
+      "category": "containment",
+      "annotation": "create_policy",
+      "parameters": [
+        {
+          "title": "Policy Type",
+          "description": "Which policy list the policy is in.",
+          "tooltip": "Which policy list the policy is in.",
+          "type": "select",
+          "name": "policy_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Internet Access",
+            "Private Access",
+            "From Hub",
+            "Internet Access Proxy",
+            "Private Access Proxy",
+            "Endpoint to Endpoint"
+          ],
+          "value": "Internet Access"
+        },
+        {
+          "title": "Policy Name",
+          "description": "The name of the policy, as FortiSASE shows it.",
+          "tooltip": "The name of the policy, as FortiSASE shows it.",
+          "type": "text",
+          "name": "policy_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Action",
+          "description": "What the policy does with matching traffic. Isolate applies to Internet Access only.",
+          "tooltip": "What the policy does with matching traffic. Isolate applies to Internet Access only.",
+          "type": "select",
+          "name": "action",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Accept",
+            "Deny",
+            "Isolate"
+          ]
+        },
+        {
+          "title": "Sources",
+          "description": "Names of address objects, address groups, IP threat feeds or ZTNA tags, comma separated. Empty means all.",
+          "tooltip": "Names of address objects, address groups, IP threat feeds or ZTNA tags, comma separated. Empty means all.",
+          "type": "text",
+          "name": "sources",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Destinations",
+          "description": "Names of address objects, address groups or IP threat feeds, comma separated.",
+          "tooltip": "Names of address objects, address groups or IP threat feeds, comma separated.",
+          "type": "text",
+          "name": "destinations",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Services",
+          "description": "Names of services or service groups, comma separated. Default ALL.",
+          "tooltip": "Names of services or service groups, comma separated. Default ALL.",
+          "type": "text",
+          "name": "services",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Users and Groups",
+          "description": "User names or user group names, comma separated.",
+          "tooltip": "User names or user group names, comma separated.",
+          "type": "text",
+          "name": "users",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Profile Group",
+          "description": "The profile group that inspects accepted traffic. Needed for Accept and Isolate.",
+          "tooltip": "The profile group that inspects accepted traffic. Needed for Accept and Isolate.",
+          "type": "text",
+          "name": "profile_group",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Scope",
+          "description": "Which traffic the policy covers. Empty: specify when sources are given, otherwise all.",
+          "tooltip": "Which traffic the policy covers. Empty: specify when sources are given, otherwise all.",
+          "type": "select",
+          "name": "scope",
+          "required": false,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "all",
+            "vpn-user",
+            "thin-edge",
+            "all-pre-logon-users",
+            "specify"
+          ]
+        },
+        {
+          "title": "Log Traffic",
+          "description": "Which sessions are logged.",
+          "tooltip": "Which sessions are logged.",
+          "type": "select",
+          "name": "log_traffic",
+          "required": false,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "all",
+            "utm",
+            "disable"
+          ]
+        },
+        {
+          "title": "Schedule",
+          "description": "Name of a schedule or schedule group. Default always.",
+          "tooltip": "Name of a schedule or schedule group. Default always.",
+          "type": "text",
+          "name": "schedule",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Comments",
+          "description": "A comment on the policy.",
+          "tooltip": "A comment on the policy.",
+          "type": "text",
+          "name": "comments",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Enabled",
+          "description": "Whether the policy is on once created.",
+          "tooltip": "Whether the policy is on once created.",
+          "type": "checkbox",
+          "name": "enabled",
+          "required": false,
+          "visible": true,
+          "editable": true,
+          "value": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "update_policy",
+      "title": "Update Policy",
+      "description": "Changes the fields you give and keeps the rest of the policy.",
+      "category": "remediation",
+      "annotation": "update_policy",
+      "parameters": [
+        {
+          "title": "Policy Type",
+          "description": "Which policy list the policy is in.",
+          "tooltip": "Which policy list the policy is in.",
+          "type": "select",
+          "name": "policy_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Internet Access",
+            "Private Access",
+            "From Hub",
+            "Internet Access Proxy",
+            "Private Access Proxy",
+            "Endpoint to Endpoint"
+          ],
+          "value": "Internet Access"
+        },
+        {
+          "title": "Policy Name",
+          "description": "The name of the policy, as FortiSASE shows it.",
+          "tooltip": "The name of the policy, as FortiSASE shows it.",
+          "type": "text",
+          "name": "policy_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Action",
+          "description": "What the policy does with matching traffic. Isolate applies to Internet Access only.",
+          "tooltip": "What the policy does with matching traffic. Isolate applies to Internet Access only.",
+          "type": "select",
+          "name": "action",
+          "required": false,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Accept",
+            "Deny",
+            "Isolate"
+          ]
+        },
+        {
+          "title": "Sources",
+          "description": "Names of address objects, address groups, IP threat feeds or ZTNA tags, comma separated. Replaces the current list; empty keeps it.",
+          "tooltip": "Names of address objects, address groups, IP threat feeds or ZTNA tags, comma separated. Replaces the current list; empty keeps it.",
+          "type": "text",
+          "name": "sources",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Destinations",
+          "description": "Names of address objects, address groups or IP threat feeds, comma separated. Replaces the current list; empty keeps it.",
+          "tooltip": "Names of address objects, address groups or IP threat feeds, comma separated. Replaces the current list; empty keeps it.",
+          "type": "text",
+          "name": "destinations",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Services",
+          "description": "Names of services or service groups, comma separated. Replaces the current list; empty keeps it.",
+          "tooltip": "Names of services or service groups, comma separated. Replaces the current list; empty keeps it.",
+          "type": "text",
+          "name": "services",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Users and Groups",
+          "description": "User names or user group names, comma separated. Replaces the current list; empty keeps it.",
+          "tooltip": "User names or user group names, comma separated. Replaces the current list; empty keeps it.",
+          "type": "text",
+          "name": "users",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Profile Group",
+          "description": "The profile group that inspects accepted traffic. Needed for Accept and Isolate.",
+          "tooltip": "The profile group that inspects accepted traffic. Needed for Accept and Isolate.",
+          "type": "text",
+          "name": "profile_group",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Scope",
+          "description": "Empty keeps the current scope.",
+          "tooltip": "Empty keeps the current scope.",
+          "type": "select",
+          "name": "scope",
+          "required": false,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "all",
+            "vpn-user",
+            "thin-edge",
+            "all-pre-logon-users",
+            "specify"
+          ]
+        },
+        {
+          "title": "Log Traffic",
+          "description": "Which sessions are logged.",
+          "tooltip": "Which sessions are logged.",
+          "type": "select",
+          "name": "log_traffic",
+          "required": false,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "all",
+            "utm",
+            "disable"
+          ]
+        },
+        {
+          "title": "Schedule",
+          "description": "Name of a schedule or schedule group.",
+          "tooltip": "Name of a schedule or schedule group.",
+          "type": "text",
+          "name": "schedule",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Comments",
+          "description": "A comment on the policy.",
+          "tooltip": "A comment on the policy.",
+          "type": "text",
+          "name": "comments",
+          "required": false,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "delete_policy",
+      "title": "Delete Policy",
+      "description": "Deletes a policy.",
+      "category": "remediation",
+      "annotation": "delete_policy",
+      "parameters": [
+        {
+          "title": "Policy Type",
+          "description": "Which policy list the policy is in.",
+          "tooltip": "Which policy list the policy is in.",
+          "type": "select",
+          "name": "policy_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Internet Access",
+            "Private Access",
+            "From Hub",
+            "Internet Access Proxy",
+            "Private Access Proxy",
+            "Endpoint to Endpoint"
+          ],
+          "value": "Internet Access"
+        },
+        {
+          "title": "Policy Name",
+          "description": "The name of the policy, as FortiSASE shows it.",
+          "tooltip": "The name of the policy, as FortiSASE shows it.",
+          "type": "text",
+          "name": "policy_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "set_policy_status",
+      "title": "Enable or Disable Policy",
+      "description": "Turns a policy on or off and reports its previous state.",
+      "category": "containment",
+      "annotation": "set_policy_status",
+      "parameters": [
+        {
+          "title": "Policy Type",
+          "description": "Which policy list the policy is in.",
+          "tooltip": "Which policy list the policy is in.",
+          "type": "select",
+          "name": "policy_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Internet Access",
+            "Private Access",
+            "From Hub",
+            "Internet Access Proxy",
+            "Private Access Proxy",
+            "Endpoint to Endpoint"
+          ],
+          "value": "Internet Access"
+        },
+        {
+          "title": "Policy Name",
+          "description": "The name of the policy, as FortiSASE shows it.",
+          "tooltip": "The name of the policy, as FortiSASE shows it.",
+          "type": "text",
+          "name": "policy_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Status",
+          "description": "The state to set.",
+          "tooltip": "The state to set.",
+          "type": "select",
+          "name": "status",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Enabled",
+            "Disabled"
+          ]
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        },
+        "previous_status": "",
+        "status": ""
+      }
+    },
+    {
+      "operation": "add_to_policy",
+      "title": "Add to Policy",
+      "description": "Adds sources, destinations, services or users to a policy and keeps the ones it has. Safe to run again.",
+      "category": "containment",
+      "annotation": "add_to_policy",
+      "parameters": [
+        {
+          "title": "Policy Type",
+          "description": "Which policy list the policy is in.",
+          "tooltip": "Which policy list the policy is in.",
+          "type": "select",
+          "name": "policy_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Internet Access",
+            "Private Access",
+            "From Hub",
+            "Internet Access Proxy",
+            "Private Access Proxy",
+            "Endpoint to Endpoint"
+          ],
+          "value": "Internet Access"
+        },
+        {
+          "title": "Policy Name",
+          "description": "The name of the policy, as FortiSASE shows it.",
+          "tooltip": "The name of the policy, as FortiSASE shows it.",
+          "type": "text",
+          "name": "policy_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Field",
+          "description": "Which list of the policy to change.",
+          "tooltip": "Which list of the policy to change.",
+          "type": "select",
+          "name": "field",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Sources",
+            "Destinations",
+            "Services",
+            "Users"
+          ]
+        },
+        {
+          "title": "Members",
+          "description": "Names, comma separated.",
+          "tooltip": "Names, comma separated.",
+          "type": "text",
+          "name": "members",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        },
+        "added": []
+      }
+    },
+    {
+      "operation": "remove_from_policy",
+      "title": "Remove from Policy",
+      "description": "Takes sources, destinations, services or users off a policy. The undo of Add to Policy.",
+      "category": "remediation",
+      "annotation": "remove_from_policy",
+      "parameters": [
+        {
+          "title": "Policy Type",
+          "description": "Which policy list the policy is in.",
+          "tooltip": "Which policy list the policy is in.",
+          "type": "select",
+          "name": "policy_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Internet Access",
+            "Private Access",
+            "From Hub",
+            "Internet Access Proxy",
+            "Private Access Proxy",
+            "Endpoint to Endpoint"
+          ],
+          "value": "Internet Access"
+        },
+        {
+          "title": "Policy Name",
+          "description": "The name of the policy, as FortiSASE shows it.",
+          "tooltip": "The name of the policy, as FortiSASE shows it.",
+          "type": "text",
+          "name": "policy_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Field",
+          "description": "Which list of the policy to change.",
+          "tooltip": "Which list of the policy to change.",
+          "type": "select",
+          "name": "field",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Sources",
+            "Destinations",
+            "Services",
+            "Users"
+          ]
+        },
+        {
+          "title": "Members",
+          "description": "Names, comma separated.",
+          "tooltip": "Names, comma separated.",
+          "type": "text",
+          "name": "members",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        },
+        "removed": []
+      }
+    },
+    {
+      "operation": "move_policy",
+      "title": "Move Policy",
+      "description": "Moves a policy before or after another. Policies are read from the top and the first match decides.",
+      "category": "containment",
+      "annotation": "move_policy",
+      "parameters": [
+        {
+          "title": "Policy Type",
+          "description": "Which policy list the policy is in.",
+          "tooltip": "Which policy list the policy is in.",
+          "type": "select",
+          "name": "policy_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Internet Access",
+            "Private Access",
+            "From Hub"
+          ],
+          "value": "Internet Access"
+        },
+        {
+          "title": "Policy Name",
+          "description": "The name of the policy, as FortiSASE shows it.",
+          "tooltip": "The name of the policy, as FortiSASE shows it.",
+          "type": "text",
+          "name": "policy_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Position",
+          "description": "Where to put the policy.",
+          "tooltip": "Where to put the policy.",
+          "type": "select",
+          "name": "position",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Before",
+            "After"
+          ],
+          "value": "Before"
+        },
+        {
+          "title": "Other Policy",
+          "description": "The policy to stand before or after.",
+          "tooltip": "The policy to stand before or after.",
+          "type": "text",
+          "name": "reference_policy",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        },
+        "order": []
+      }
+    },
+    {
+      "operation": "find_object_usage",
+      "title": "Find Object Usage",
+      "description": "Lists the policies and groups that use an object, group, user, service, schedule or profile. Check before you change or delete it.",
+      "category": "investigation",
+      "annotation": "find_object_usage",
+      "parameters": [
+        {
+          "title": "Name",
+          "description": "The name of the object, group, user, service, schedule or profile.",
+          "tooltip": "The name of the object, group, user, service, schedule or profile.",
+          "type": "text",
+          "name": "object_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": [
+          {
+            "kind": "",
+            "name": "",
+            "field": "",
+            "enabled": true
+          }
+        ],
+        "in_use": true,
+        "not_checked": []
+      }
+    },
+    {
+      "operation": "update_host",
+      "title": "Update Address Object",
+      "description": "Changes the address of an address object and keeps everything that uses it.",
+      "category": "remediation",
+      "annotation": "update_host",
+      "parameters": [
+        {
+          "title": "Address Object",
+          "description": "The address object to change.",
+          "tooltip": "The address object to change.",
+          "type": "select",
+          "name": "primaryKey",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "apiOperation": "get_host_options"
+        },
+        {
+          "title": "Subnet",
+          "description": "New subnet, for an IP Mask object.",
+          "tooltip": "New subnet, for an IP Mask object.",
+          "type": "text",
+          "name": "subnet",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Start IP",
+          "description": "New first address, for a range.",
+          "tooltip": "New first address, for a range.",
+          "type": "text",
+          "name": "startIp",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "End IP",
+          "description": "New last address, for a range.",
+          "tooltip": "New last address, for a range.",
+          "type": "text",
+          "name": "endIp",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "FQDN",
+          "description": "New domain name, for an FQDN object.",
+          "tooltip": "New domain name, for an FQDN object.",
+          "type": "text",
+          "name": "fqdn",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Country",
+          "description": "New two letter country code, for a geography object.",
+          "tooltip": "New two letter country code, for a geography object.",
+          "type": "text",
+          "name": "countryId",
+          "required": false,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "create_service_group",
+      "title": "Create Service Group",
+      "description": "Creates a group of services.",
+      "category": "miscellaneous",
+      "annotation": "create_service_group",
+      "parameters": [
+        {
+          "title": "Service Group",
+          "description": "Name of the new group.",
+          "tooltip": "Name of the new group.",
+          "type": "text",
+          "name": "service_group",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Services",
+          "description": "Names of services, comma separated.",
+          "tooltip": "Names of services, comma separated.",
+          "type": "text",
+          "name": "services",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "delete_service_group",
+      "title": "Delete Service Group",
+      "description": "Deletes a service group that no policy uses.",
+      "category": "remediation",
+      "annotation": "delete_service_group",
+      "parameters": [
+        {
+          "title": "Service Group",
+          "description": "Name of the group.",
+          "tooltip": "Name of the group.",
+          "type": "text",
+          "name": "service_group",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "create_user_group",
+      "title": "Create User Group",
+      "description": "Creates a local user group.",
+      "category": "miscellaneous",
+      "annotation": "create_user_group",
+      "parameters": [
+        {
+          "title": "User Group",
+          "description": "Name of the new group.",
+          "tooltip": "Name of the new group.",
+          "type": "text",
+          "name": "user_group",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Users",
+          "description": "User names to put in it, comma separated.",
+          "tooltip": "User names to put in it, comma separated.",
+          "type": "text",
+          "name": "usernames",
+          "required": false,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "delete_user_group",
+      "title": "Delete User Group",
+      "description": "Deletes a user group that no policy uses.",
+      "category": "remediation",
+      "annotation": "delete_user_group",
+      "parameters": [
+        {
+          "title": "User Group",
+          "description": "The user group.",
+          "tooltip": "The user group.",
+          "type": "select",
+          "name": "user_group",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "apiOperation": "get_user_group_options"
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "add_users_to_user_group",
+      "title": "Add Users to User Group",
+      "description": "Adds users to a group, for example a restricted group that a deny policy names. Counts from the next sign-in: disconnect their sessions to apply it now.",
+      "category": "containment",
+      "annotation": "add_users_to_user_group",
+      "parameters": [
+        {
+          "title": "User Group",
+          "description": "The user group.",
+          "tooltip": "The user group.",
+          "type": "select",
+          "name": "user_group",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "apiOperation": "get_user_group_options"
+        },
+        {
+          "title": "Users",
+          "description": "User names, comma separated.",
+          "tooltip": "User names, comma separated.",
+          "type": "text",
+          "name": "usernames",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        },
+        "added_users": []
+      }
+    },
+    {
+      "operation": "remove_users_from_user_group",
+      "title": "Remove Users from User Group",
+      "description": "Takes users out of a group. The undo of Add Users to User Group.",
+      "category": "remediation",
+      "annotation": "remove_users_from_user_group",
+      "parameters": [
+        {
+          "title": "User Group",
+          "description": "The user group.",
+          "tooltip": "The user group.",
+          "type": "select",
+          "name": "user_group",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "apiOperation": "get_user_group_options"
+        },
+        {
+          "title": "Users",
+          "description": "User names, comma separated.",
+          "tooltip": "User names, comma separated.",
+          "type": "text",
+          "name": "usernames",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        },
+        "removed_users": []
+      }
+    },
+    {
+      "operation": "get_profile_groups",
+      "title": "Get Profile Groups",
+      "description": "Retrieves the profile groups and which security profiles each one has on.",
+      "category": "investigation",
+      "annotation": "get_profile_groups",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "create_profile_group",
+      "title": "Create Profile Group",
+      "description": "Creates a profile group with its own security profiles.",
+      "category": "miscellaneous",
+      "annotation": "create_profile_group",
+      "parameters": [
+        {
+          "title": "Profile Group",
+          "description": "Name of the new group.",
+          "tooltip": "Name of the new group.",
+          "type": "text",
+          "name": "profile_group",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "delete_profile_group",
+      "title": "Delete Profile Group",
+      "description": "Deletes a profile group that no policy uses, with its profiles.",
+      "category": "remediation",
+      "annotation": "delete_profile_group",
+      "parameters": [
+        {
+          "title": "Profile Group",
+          "description": "The profile group.",
+          "tooltip": "The profile group.",
+          "type": "select",
+          "name": "profile_group",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "apiOperation": "get_profile_group_options"
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "set_profile_status",
+      "title": "Enable or Disable Security Profile",
+      "description": "Turns one security profile of a profile group on or off.",
+      "category": "containment",
+      "annotation": "set_profile_status",
+      "parameters": [
+        {
+          "title": "Profile Group",
+          "description": "The profile group.",
+          "tooltip": "The profile group.",
+          "type": "select",
+          "name": "profile_group",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "apiOperation": "get_profile_group_options"
+        },
+        {
+          "title": "Profile Type",
+          "description": "Which kind of security profile.",
+          "tooltip": "Which kind of security profile.",
+          "type": "select",
+          "name": "profile_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Antivirus",
+            "Web Filter",
+            "DNS Filter",
+            "Application Control",
+            "Intrusion Prevention",
+            "SSL Inspection",
+            "File Filter",
+            "Video Filter",
+            "DLP"
+          ],
+          "value": "Web Filter"
+        },
+        {
+          "title": "Status",
+          "description": "The state to set.",
+          "tooltip": "The state to set.",
+          "type": "select",
+          "name": "status",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Enabled",
+            "Disabled"
+          ]
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        },
+        "previous_status": ""
+      }
+    },
+    {
+      "operation": "get_security_profiles",
+      "title": "Get Security Profiles",
+      "description": "Retrieves the security profiles of one kind, or one of them.",
+      "category": "investigation",
+      "annotation": "get_security_profiles",
+      "parameters": [
+        {
+          "title": "Profile Type",
+          "description": "Which kind of security profile.",
+          "tooltip": "Which kind of security profile.",
+          "type": "select",
+          "name": "profile_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Antivirus",
+            "Web Filter",
+            "DNS Filter",
+            "Application Control",
+            "Intrusion Prevention",
+            "SSL Inspection",
+            "File Filter",
+            "Video Filter",
+            "DLP"
+          ],
+          "value": "Web Filter"
+        },
+        {
+          "title": "Profile Name",
+          "description": "The profile has the name of its profile group.",
+          "tooltip": "The profile has the name of its profile group.",
+          "type": "text",
+          "name": "profile_name",
+          "required": false,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "update_security_profile",
+      "title": "Update Security Profile",
+      "description": "Changes settings of a security profile and keeps the rest.",
+      "category": "remediation",
+      "annotation": "update_security_profile",
+      "parameters": [
+        {
+          "title": "Profile Type",
+          "description": "Which kind of security profile.",
+          "tooltip": "Which kind of security profile.",
+          "type": "select",
+          "name": "profile_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Antivirus",
+            "Web Filter",
+            "DNS Filter",
+            "Application Control",
+            "Intrusion Prevention",
+            "SSL Inspection",
+            "File Filter",
+            "Video Filter",
+            "DLP"
+          ],
+          "value": "Web Filter"
+        },
+        {
+          "title": "Profile Name",
+          "description": "The profile has the name of its profile group.",
+          "tooltip": "The profile has the name of its profile group.",
+          "type": "text",
+          "name": "profile_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Settings",
+          "description": "A JSON object of the top level settings to change.",
+          "tooltip": "A JSON object of the top level settings to change.",
+          "type": "json",
+          "name": "settings",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "set_web_filter_category_action",
+      "title": "Set Web Filter Category Action",
+      "description": "Blocks, warns on, monitors or switches off one web category in a web filter profile.",
+      "category": "containment",
+      "annotation": "set_web_filter_category_action",
+      "parameters": [
+        {
+          "title": "Profile Name",
+          "description": "The web filter profile; it has the name of its profile group.",
+          "tooltip": "The web filter profile; it has the name of its profile group.",
+          "type": "text",
+          "name": "profile_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Category",
+          "description": "A FortiGuard category name or number, or a local category name.",
+          "tooltip": "A FortiGuard category name or number, or a local category name.",
+          "type": "text",
+          "name": "category",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Action",
+          "description": "What to do with the category.",
+          "tooltip": "What to do with the category.",
+          "type": "select",
+          "name": "action",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Block",
+            "Warning",
+            "Monitor",
+            "Disable"
+          ],
+          "value": "Block"
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        },
+        "previous_action": ""
+      }
+    },
+    {
+      "operation": "get_threat_feeds",
+      "title": "Get Threat Feeds",
+      "description": "Retrieves the external threat feeds of one kind.",
+      "category": "investigation",
+      "annotation": "get_threat_feeds",
+      "parameters": [
+        {
+          "title": "Feed Type",
+          "description": "Which kind of threat feed.",
+          "tooltip": "Which kind of threat feed.",
+          "type": "select",
+          "name": "feed_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "IP Address",
+            "Domain",
+            "URL"
+          ],
+          "value": "IP Address"
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "create_threat_feed",
+      "title": "Create Threat Feed",
+      "description": "Points FortiSASE at an external list that it reads on a timer. Use it as a source or destination of a deny policy.",
+      "category": "containment",
+      "annotation": "create_threat_feed",
+      "parameters": [
+        {
+          "title": "Feed Type",
+          "description": "Which kind of threat feed.",
+          "tooltip": "Which kind of threat feed.",
+          "type": "select",
+          "name": "feed_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "IP Address",
+            "Domain",
+            "URL"
+          ],
+          "value": "IP Address"
+        },
+        {
+          "title": "Name",
+          "description": "Name of the feed.",
+          "tooltip": "Name of the feed.",
+          "type": "text",
+          "name": "feed_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "URL",
+          "description": "Where the list is.",
+          "tooltip": "Where the list is.",
+          "type": "text",
+          "name": "uri",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Refresh Minutes",
+          "description": "How often it is read.",
+          "tooltip": "How often it is read.",
+          "type": "integer",
+          "name": "refresh_rate",
+          "required": false,
+          "visible": true,
+          "editable": true,
+          "value": 60
+        },
+        {
+          "title": "Comments",
+          "description": "A comment.",
+          "tooltip": "A comment.",
+          "type": "text",
+          "name": "comments",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Username",
+          "description": "For a list behind basic authentication.",
+          "tooltip": "For a list behind basic authentication.",
+          "type": "text",
+          "name": "username",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Password",
+          "description": "For a list behind basic authentication.",
+          "tooltip": "For a list behind basic authentication.",
+          "type": "password",
+          "name": "password",
+          "required": false,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "delete_threat_feed",
+      "title": "Delete Threat Feed",
+      "description": "Deletes a threat feed that no policy uses.",
+      "category": "remediation",
+      "annotation": "delete_threat_feed",
+      "parameters": [
+        {
+          "title": "Feed Type",
+          "description": "Which kind of threat feed.",
+          "tooltip": "Which kind of threat feed.",
+          "type": "select",
+          "name": "feed_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "IP Address",
+            "Domain",
+            "URL"
+          ],
+          "value": "IP Address"
+        },
+        {
+          "title": "Name",
+          "description": "Name of the feed.",
+          "tooltip": "Name of the feed.",
+          "type": "text",
+          "name": "feed_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "get_schedules",
+      "title": "Get Schedules",
+      "description": "Retrieves the schedules of one kind.",
+      "category": "investigation",
+      "annotation": "get_schedules",
+      "parameters": [
+        {
+          "title": "Schedule Type",
+          "description": "Which kind of schedule.",
+          "tooltip": "Which kind of schedule.",
+          "type": "select",
+          "name": "schedule_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Recurring",
+            "One Time",
+            "Group"
+          ],
+          "value": "Recurring"
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "create_recurring_schedule",
+      "title": "Create Recurring Schedule",
+      "description": "Creates a weekly schedule for policies.",
+      "category": "miscellaneous",
+      "annotation": "create_recurring_schedule",
+      "parameters": [
+        {
+          "title": "Name",
+          "description": "Name of the schedule.",
+          "tooltip": "Name of the schedule.",
+          "type": "text",
+          "name": "schedule_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Days",
+          "description": "Day names, comma separated, for example monday,tuesday.",
+          "tooltip": "Day names, comma separated, for example monday,tuesday.",
+          "type": "text",
+          "name": "days",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Start Time",
+          "description": "HH:MM.",
+          "tooltip": "HH:MM.",
+          "type": "text",
+          "name": "start_time",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "End Time",
+          "description": "HH:MM.",
+          "tooltip": "HH:MM.",
+          "type": "text",
+          "name": "end_time",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "delete_schedule",
+      "title": "Delete Schedule",
+      "description": "Deletes a schedule that no policy uses.",
+      "category": "remediation",
+      "annotation": "delete_schedule",
+      "parameters": [
+        {
+          "title": "Schedule Type",
+          "description": "Which kind of schedule.",
+          "tooltip": "Which kind of schedule.",
+          "type": "select",
+          "name": "schedule_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Recurring",
+            "One Time",
+            "Group"
+          ],
+          "value": "Recurring"
+        },
+        {
+          "title": "Name",
+          "description": "Name of the schedule.",
+          "tooltip": "Name of the schedule.",
+          "type": "text",
+          "name": "schedule_name",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "create_dns_rule",
+      "title": "Create DNS Rule",
+      "description": "Sends the DNS lookups of some domains to your own resolver.",
+      "category": "miscellaneous",
+      "annotation": "create_dns_rule",
+      "parameters": [
+        {
+          "title": "Domains",
+          "description": "Domain names, comma separated.",
+          "tooltip": "Domain names, comma separated.",
+          "type": "text",
+          "name": "domains",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Primary DNS",
+          "description": "Address of the resolver.",
+          "tooltip": "Address of the resolver.",
+          "type": "text",
+          "name": "primary_dns",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Secondary DNS",
+          "description": "A second resolver.",
+          "tooltip": "A second resolver.",
+          "type": "text",
+          "name": "secondary_dns",
+          "required": false,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "For Private Access",
+          "description": "Whether the rule is for private access.",
+          "tooltip": "Whether the rule is for private access.",
+          "type": "checkbox",
+          "name": "for_private",
+          "required": false,
+          "visible": true,
+          "editable": true,
+          "value": false
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "delete_dns_rule",
+      "title": "Delete DNS Rule",
+      "description": "Deletes a DNS rule.",
+      "category": "remediation",
+      "annotation": "delete_dns_rule",
+      "parameters": [
+        {
+          "title": "Rule ID",
+          "description": "The primaryKey of the rule, from Get DNS Rules.",
+          "tooltip": "The primaryKey of the rule, from Get DNS Rules.",
+          "type": "text",
+          "name": "rule_id",
+          "required": true,
+          "visible": true,
+          "editable": true
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "set_ztna_tag_rule_status",
+      "title": "Enable or Disable ZTNA Tag Rule",
+      "description": "Turns a ZTNA tagging rule on or off.",
+      "category": "containment",
+      "annotation": "set_ztna_tag_rule_status",
+      "parameters": [
+        {
+          "title": "Tag Rule",
+          "description": "Name of the rule.",
+          "tooltip": "Name of the rule.",
+          "type": "text",
+          "name": "tag_rule",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Status",
+          "description": "The state to set.",
+          "tooltip": "The state to set.",
+          "type": "select",
+          "name": "status",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Enabled",
+            "Disabled"
+          ]
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        },
+        "previous_status": ""
+      }
+    },
+    {
+      "operation": "get_edge_devices",
+      "title": "Get Edge Devices",
+      "description": "Retrieves the FortiGates or FortiExtenders connected to FortiSASE and whether each is authorized.",
+      "category": "investigation",
+      "annotation": "get_edge_devices",
+      "parameters": [
+        {
+          "title": "Device Type",
+          "description": "Which kind of edge device.",
+          "tooltip": "Which kind of edge device.",
+          "type": "select",
+          "name": "device_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "FortiGate",
+            "FortiExtender"
+          ],
+          "value": "FortiGate"
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": []
+      }
+    },
+    {
+      "operation": "set_edge_device_status",
+      "title": "Authorize or Deauthorize Edge Device",
+      "description": "Authorizes an edge device that asked to join, or removes its authorization.",
+      "category": "containment",
+      "annotation": "set_edge_device_status",
+      "parameters": [
+        {
+          "title": "Device Type",
+          "description": "Which kind of edge device.",
+          "tooltip": "Which kind of edge device.",
+          "type": "select",
+          "name": "device_type",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "FortiGate",
+            "FortiExtender"
+          ],
+          "value": "FortiGate"
+        },
+        {
+          "title": "Device",
+          "description": "The device, from Get Edge Devices.",
+          "tooltip": "The device, from Get Edge Devices.",
+          "type": "text",
+          "name": "device_id",
+          "required": true,
+          "visible": true,
+          "editable": true
+        },
+        {
+          "title": "Status",
+          "description": "What to do.",
+          "tooltip": "What to do.",
+          "type": "select",
+          "name": "status",
+          "required": true,
+          "visible": true,
+          "editable": true,
+          "options": [
+            "Authorize",
+            "Deauthorize"
+          ]
+        }
+      ],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {
+          "primaryKey": ""
+        }
+      }
+    },
+    {
+      "operation": "get_profile_group_options",
+      "title": "Get Profile Group Options",
+      "description": "Names of the profile groups, for dropdowns.",
+      "category": "investigation",
+      "annotation": "get_profile_group_options",
+      "parameters": [],
+      "enabled": true,
+      "output_schema": {
+        "code": 200,
+        "data": {}
+      },
+      "visible": false
     }
   ]
 }

@@ -6,79 +6,21 @@ Copyright end
 """
 
 import json
-import urllib.parse
 
 from connectors.core.connector import get_logger, ConnectorError
 
 from .constants import *
 from .fortisase_api_auth import FortiSASE, check
+from .operations_common import as_list
+from .operations_common import data_rows as _data_rows
+from .operations_common import distinct_primary_keys as _distinct_primary_keys
+from .operations_common import get as _get
+from .operations_common import json_value as _json_value
+from .operations_common import quote as _quote
+from .operations_common import require as _require
+from .operations_config import config_operations
 
 logger = get_logger('fortinet-fortisase')
-
-
-def _require(params, name, operation):
-    """A required parameter: empty or missing is a ConnectorError, not a KeyError."""
-    value = params.get(name)
-    if value is None or value == '':
-        raise ConnectorError(f"The '{name}' parameter is required for {operation}")
-    return value
-
-
-def _quote(value):
-    """Path segments come from the operator: a name with a space or an @ must not
-    break the URL."""
-    return urllib.parse.quote(str(value), safe='')
-
-
-def _json_value(value, name):
-    """The platform passes json-typed parameters (tcpPortrange, policy_config) as
-    strings: parse them so the request body carries the array or object the API
-    expects, not a quoted string. A list or dict passes through unchanged."""
-    if isinstance(value, str):
-        try:
-            return json.loads(value)
-        except ValueError:
-            raise ConnectorError(
-                f"The '{name}' parameter must be valid JSON, e.g. "
-                f"'[{{\"destination\": {{\"low\": 80}}}}]'")
-    return value
-
-
-def as_list(value):
-    """Accepts a list, one comma-separated (or newline-separated) string, or a single
-    value, and returns the non-empty trimmed string list."""
-    if value is None or value == '':
-        return []
-    if isinstance(value, list):
-        items = value
-    else:
-        items = str(value).replace('\n', ',').split(',')
-    seen, out = set(), []
-    for item in items:
-        item = str(item).strip()
-        if item and item not in seen:
-            seen.add(item)
-            out.append(item)
-    return out
-
-
-def _get(co, endpoint):
-    return co.make_rest_call(endpoint, 'GET')
-
-
-def _data_rows(response):
-    """The envelope every read answers with is {'code': ..., 'data': ...}; a missing or
-    empty 'data' is an empty list."""
-    if not isinstance(response, dict):
-        return []
-    data = response.get('data')
-    if isinstance(data, list):
-        return data
-    return []
-
-
-def _distinct_primary_keys(rows):
-    return sorted({str(row.get('primaryKey')) for row in rows if isinstance(row, dict) and row.get('primaryKey')})
 
 
 # - services ----------------------------------------------------------------------
@@ -801,4 +743,7 @@ operations = {
     'get_user_options': get_user_options,
     'get_user_group_options': get_user_group_options,
     'get_local_category_options': get_local_category_options,
+
+    # policies, objects, groups, profiles and the rest of the configuration (operations_config.py)
+    **config_operations,
 }
