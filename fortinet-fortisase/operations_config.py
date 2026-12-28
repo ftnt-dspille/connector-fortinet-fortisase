@@ -204,7 +204,7 @@ def create_policy(config, params):
             record.setdefault('users', [])
             record.setdefault('destinations', [])
     response = _send(co, 'POST', path, _settle(record, path))
-    # FortiSASE adds a policy below the catch-all, where it never matches
+    # FortiSASE adds a policy at the bottom, where an earlier allow (a catch-all) wins over it
     position = str(params.get('position') or 'Above Catch-All').lower()
     policy_type = params.get('policy_type')
     if policy_type in MOVABLE and position != 'leave at bottom':

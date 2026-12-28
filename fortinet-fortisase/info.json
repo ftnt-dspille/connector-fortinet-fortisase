@@ -1844,7 +1844,7 @@
     {
       "operation": "create_policy",
       "title": "Create Policy",
-      "description": "Creates a policy from plain names. FortiSASE adds a policy below the catch-all, where it never matches, so an Internet Access, Private Access or From Hub policy is then moved to the position you choose.",
+      "description": "Creates a policy from plain names. FortiSASE adds a policy at the bottom of your own policies, where an earlier allow wins, so an Internet Access, Private Access or From Hub policy is then moved to the position you choose.",
       "category": "containment",
       "annotation": "create_policy",
       "parameters": [
