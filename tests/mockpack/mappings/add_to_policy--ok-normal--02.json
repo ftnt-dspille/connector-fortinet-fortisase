@@ -1,0 +1,3515 @@
+{
+  "name": "add_to_policy ok-normal step 2",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/network/hosts"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-90f546af",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-aea76f0ca2a7",
+            "uuid": "id-89421e7b3fd5"
+          },
+          "primaryKey": "id-aea76f0ca2a7"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-557f2a12",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-b0389b9679f8",
+            "uuid": "4740a8c5-8a9f-5d56-9f04-38799730556a"
+          },
+          "primaryKey": "id-b0389b9679f8"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-02793b8e",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-f43d08717cf9",
+            "uuid": "id-8cda610b9661"
+          },
+          "primaryKey": "id-f43d08717cf9"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-22753c28",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-ff00c001b122",
+            "uuid": "77139987-97ee-55ef-a7a5-484a8e11e217"
+          },
+          "primaryKey": "id-ff00c001b122"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-b37ef733",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-be8a7dbe9b88",
+            "uuid": "8aff25df-18a2-5583-b576-3e3bdb6b860f"
+          },
+          "primaryKey": "id-be8a7dbe9b88"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-7b15f787",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-67a3a75ddce5",
+            "uuid": "fd2b4e5c-da5c-5473-8102-3dac8bc4aca2"
+          },
+          "primaryKey": "id-67a3a75ddce5"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-41ee8c8e",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-22a8c8df434f",
+            "uuid": "100b3a37-e6d5-5a8b-8792-1795e1459495"
+          },
+          "primaryKey": "id-22a8c8df434f"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-7c305a9d",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-eb6c8c18b698",
+            "uuid": "id-057da055f170"
+          },
+          "primaryKey": "id-eb6c8c18b698"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-b46d2c6e",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-7a7d05b3787b",
+            "uuid": "4b8f20c8-f014-5115-9475-58a39d1f3651"
+          },
+          "primaryKey": "id-7a7d05b3787b"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "id-3b6c97fc0808/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-3b6c97fc0808",
+            "uuid": "790cae3f-e6bf-5ae1-b701-f4c22e4717fb"
+          },
+          "primaryKey": "id-3b6c97fc0808"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.237/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-351d62f4adbf",
+            "uuid": "108ea05b-054e-5c80-a452-8ad8f4b56f98"
+          },
+          "primaryKey": "id-351d62f4adbf"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "id-9036d9620a7b/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-9036d9620a7b",
+            "uuid": "id-99ad991fe839"
+          },
+          "primaryKey": "id-9036d9620a7b"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "id-422a86cecf8e/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-422a86cecf8e",
+            "uuid": "432b522c-c26f-55a7-a5e3-f3191e0068ff"
+          },
+          "primaryKey": "id-422a86cecf8e"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.83/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-69bf4692f96c",
+            "uuid": "id-a31ea89c27d8"
+          },
+          "primaryKey": "id-69bf4692f96c"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "id-dee1c5e282fc/32",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-dee1c5e282fc",
+            "uuid": "6665f8c1-fc53-5423-aa72-d8ba3a81bbd6"
+          },
+          "primaryKey": "id-dee1c5e282fc"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.123/32",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-3b7970a55c41",
+            "uuid": "id-03873605ef9e"
+          },
+          "primaryKey": "id-3b7970a55c41"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.37/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-1f8b8583addd",
+            "uuid": "2ed095aa-351e-526b-8910-c96675d94dc7"
+          },
+          "primaryKey": "id-1f8b8583addd"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.27/22",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-d10ca452804d",
+            "uuid": "72414e9b-b17e-5e10-b03d-5cc5afd00ac0"
+          },
+          "primaryKey": "id-d10ca452804d"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.173/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-858c8e2c38ec",
+            "uuid": "id-508a3afc4599"
+          },
+          "primaryKey": "id-858c8e2c38ec"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.177/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-217a94b3c7df",
+            "uuid": "cb9107e6-93c7-501a-87bb-c0808c3a2311"
+          },
+          "primaryKey": "id-217a94b3c7df"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.125/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-a1ab82b6a8c0",
+            "uuid": "7bbfbcad-1b77-5695-a318-ffca3909d73b"
+          },
+          "primaryKey": "id-a1ab82b6a8c0"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.58/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-a4447adc286f",
+            "uuid": "0d309d19-cd17-5fa3-8edd-458d74fb88e8"
+          },
+          "primaryKey": "id-a4447adc286f"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-cdc11fdb",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-5416e4b9e1a7",
+            "uuid": "0b2e2c7b-0036-565c-a467-7047ec964627"
+          },
+          "primaryKey": "id-5416e4b9e1a7"
+        },
+        {
+          "type": "geography",
+          "location": "unspecified",
+          "countryId": "AS",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-c0aca3f7de39",
+            "uuid": "id-124ff73ec07e"
+          },
+          "primaryKey": "id-c0aca3f7de39"
+        },
+        {
+          "type": "geography",
+          "location": "unspecified",
+          "countryId": "AT",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-dfe129460f1b",
+            "uuid": "90a9978f-52bd-5b2b-a28b-07c8dd8173b5"
+          },
+          "primaryKey": "id-dfe129460f1b"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-4aac65e1",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-38772dc366ce",
+            "uuid": "id-9087e61d23a3"
+          },
+          "primaryKey": "id-38772dc366ce"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.63/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-af0a22090cc9",
+            "uuid": "3def9213-2bb4-5972-9577-7fb179057426"
+          },
+          "primaryKey": "id-af0a22090cc9"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.112/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-0f2c15a0e955",
+            "uuid": "0e8a46d3-d6fd-5643-9392-582de57f5cb4"
+          },
+          "primaryKey": "id-0f2c15a0e955"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.174/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-bea741289b55",
+            "uuid": "0e5ebba8-7b9c-52eb-8d95-d8b8bc59686d"
+          },
+          "primaryKey": "id-bea741289b55"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.113/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-cead97b37cb3",
+            "uuid": "id-325520105138"
+          },
+          "primaryKey": "id-cead97b37cb3"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.74/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-bdfd60953d0f",
+            "uuid": "93b68cc7-87a4-5221-af2f-ac377ecd6490"
+          },
+          "primaryKey": "id-bdfd60953d0f"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.207/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-d3ba4659739b",
+            "uuid": "id-87c78bb03820"
+          },
+          "primaryKey": "id-d3ba4659739b"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.225/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-ce8343c8eacc",
+            "uuid": "bb4d4ec2-99ff-592b-ae74-4f8ee1275314"
+          },
+          "primaryKey": "id-ce8343c8eacc"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.125/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-a059239f2048",
+            "uuid": "94214883-5a83-566f-a4e1-ccc6878113e8"
+          },
+          "primaryKey": "id-a059239f2048"
+        },
+        {
+          "type": "fqdn",
+          "location": "private-access",
+          "fqdn": "host-2bda116f",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-7f8b98fc62d7",
+            "uuid": "1f80456b-f772-543a-bc14-ea1707165807"
+          },
+          "primaryKey": "id-7f8b98fc62d7"
+        },
+        {
+          "type": "ipmask",
+          "location": "private-access",
+          "subnet": "198.51.100.138/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-e9b085deb138",
+            "uuid": "7095f09e-ebb3-5905-992b-ec92fe5087d3"
+          },
+          "primaryKey": "id-e9b085deb138"
+        },
+        {
+          "type": "ipmask",
+          "location": "private-access",
+          "subnet": "198.51.100.142/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-d68a2e757f79",
+            "uuid": "9d508f0e-db45-5213-bbb4-f8b8aee842c1"
+          },
+          "primaryKey": "id-d68a2e757f79"
+        },
+        {
+          "type": "ipmask",
+          "location": "private-access",
+          "subnet": "198.51.100.47/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-effad498b59a",
+            "uuid": "9d9a427e-6d0b-5427-a388-f60e6b4ca0de"
+          },
+          "primaryKey": "id-effad498b59a"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.146/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-9b74ab372385",
+            "uuid": "id-db6262cf6a88"
+          },
+          "primaryKey": "id-9b74ab372385"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.3/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-3546c1a6bf57",
+            "uuid": "81794d06-65f5-5adb-ab66-f659f98fbf47"
+          },
+          "primaryKey": "id-3546c1a6bf57"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.67/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-bcf745b62e51",
+            "uuid": "6f7b13c5-861c-5c73-8038-87d09f956312"
+          },
+          "primaryKey": "id-bcf745b62e51"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.88/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-39c3f6a0eeea",
+            "uuid": "id-de5076a57b15"
+          },
+          "primaryKey": "id-39c3f6a0eeea"
+        },
+        {
+          "type": "ipmask",
+          "location": "private-access",
+          "subnet": "198.51.100.240/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-772f551579b9",
+            "uuid": "cb829073-fc36-5ebd-8fbe-29300cd83405"
+          },
+          "primaryKey": "id-772f551579b9"
+        },
+        {
+          "type": "ipmask",
+          "location": "private-access",
+          "subnet": "198.51.100.242/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-84a7c0a81605",
+            "uuid": "id-ae7b6d432ad0"
+          },
+          "primaryKey": "id-84a7c0a81605"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.32/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-e6fdd974c4de",
+            "uuid": "id-27a819e6156c"
+          },
+          "primaryKey": "id-e6fdd974c4de"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.81/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-0b9eb94a7bf2",
+            "uuid": "5084c9ec-4719-5281-8021-a822d0debbb4"
+          },
+          "primaryKey": "id-0b9eb94a7bf2"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.140/19",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-c1b022a27dc9",
+            "uuid": "id-3cc45ac9b8c6"
+          },
+          "primaryKey": "id-c1b022a27dc9"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.216/19",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-45b078333cec",
+            "uuid": "704deeac-d11f-5141-a6f3-90e8918392d2"
+          },
+          "primaryKey": "id-45b078333cec"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-8947bfba",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-8747bd44fa5e",
+            "uuid": "732b31ed-e105-526d-8dbc-e630cba9e0d4"
+          },
+          "primaryKey": "id-8747bd44fa5e"
+        },
+        {
+          "type": "geography",
+          "location": "external",
+          "countryId": "GB",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-363755669773",
+            "uuid": "179e7d77-2edf-5e67-9d2a-25ad3d675d07"
+          },
+          "primaryKey": "id-363755669773"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-5c3f137c",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-feff4cede2fd",
+            "uuid": "02d79233-edb2-53fd-aa96-1b7ef67decb8"
+          },
+          "primaryKey": "id-feff4cede2fd"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.25/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-2a171556362a",
+            "uuid": "id-ccabea1f3c53"
+          },
+          "primaryKey": "id-2a171556362a"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.32/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-a3b7ab74c792",
+            "uuid": "8648be23-098a-5f5e-b064-1a8c50fb1730"
+          },
+          "primaryKey": "id-a3b7ab74c792"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.155/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-457c296b8c85",
+            "uuid": "a89fd6a0-87c8-500e-b29a-285bfac54b3c"
+          },
+          "primaryKey": "id-457c296b8c85"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.71/32",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-4864d41e3741",
+            "uuid": "2f32effa-46d9-594b-bba9-4e6034e1e219"
+          },
+          "primaryKey": "id-4864d41e3741"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.242/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-95e72dc69172",
+            "uuid": "690416b2-a1eb-599b-983d-7fe32f52a532"
+          },
+          "primaryKey": "id-95e72dc69172"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.242/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-98aaf538d7f8",
+            "uuid": "43139970-8234-5301-8177-ff004499ceb3"
+          },
+          "primaryKey": "id-98aaf538d7f8"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.71/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-7d5d54bdf78d",
+            "uuid": "ebb73d15-bd20-56c3-a809-749a675f3b86"
+          },
+          "primaryKey": "id-7d5d54bdf78d"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.20/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-844dc5d68d3c",
+            "uuid": "1da8b617-4b15-597e-9deb-35e1bfff0ad1"
+          },
+          "primaryKey": "id-844dc5d68d3c"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.51/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-7e1b6d217591",
+            "uuid": "598c608d-7a6d-57ca-b43c-0432ffa9b84d"
+          },
+          "primaryKey": "id-7e1b6d217591"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.23/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-4d2343a75403",
+            "uuid": "id-025882b7a1b1"
+          },
+          "primaryKey": "id-4d2343a75403"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.134/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-4f0defc2f734",
+            "uuid": "ec7870f6-c34c-5793-902b-aa4f89d4b32e"
+          },
+          "primaryKey": "id-4f0defc2f734"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.36/22",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-85d4ef67ca9b",
+            "uuid": "19cdeab4-3919-5598-b561-ff6dfeb317e6"
+          },
+          "primaryKey": "id-85d4ef67ca9b"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.223/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-f2d016f3a32d",
+            "uuid": "f78c0eb6-9630-5364-a073-c6fc3a6b80f7"
+          },
+          "primaryKey": "id-f2d016f3a32d"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.183/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-722449394a00",
+            "uuid": "id-d787aaee75fd"
+          },
+          "primaryKey": "id-722449394a00"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.152/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-4bb4538ba2be",
+            "uuid": "90e797a7-4705-5e7b-832e-d80a9921e09b"
+          },
+          "primaryKey": "id-4bb4538ba2be"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.160/24",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-0d402b9a9dc4",
+            "uuid": "id-534b5e7ed290"
+          },
+          "primaryKey": "id-0d402b9a9dc4"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-6a692e25",
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-f581d99bbd35",
+            "uuid": "4d7152d9-99c2-54c5-8061-212bb6f301b7"
+          },
+          "primaryKey": "id-f581d99bbd35"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.161/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-c95c9948df3f",
+            "uuid": "300656a1-b478-5670-9223-81366a040360"
+          },
+          "primaryKey": "id-c95c9948df3f"
+        },
+        {
+          "type": "geography",
+          "location": "unspecified",
+          "countryId": "CN",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-f9b8e9af86f8",
+            "uuid": "id-7673d857cd95"
+          },
+          "primaryKey": "id-f9b8e9af86f8"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-f209ac09",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-94f81d8e0501",
+            "uuid": "id-1a0c9eeba35f"
+          },
+          "primaryKey": "id-94f81d8e0501"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-06569a13",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-8c519ac26b9b",
+            "uuid": "id-c4aaff483a55"
+          },
+          "primaryKey": "id-8c519ac26b9b"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-8213293e",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-4bbabc603280",
+            "uuid": "a32ba146-fa35-5207-8ad2-4f1ff0dc4927"
+          },
+          "primaryKey": "id-4bbabc603280"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-e5ff8f5b",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-4aad90b43436",
+            "uuid": "b7c88d57-4912-563c-8dc2-fcf7b2447350"
+          },
+          "primaryKey": "id-4aad90b43436"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-ac68e7be",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-6d756913c152",
+            "uuid": "f9ec82b2-bd49-5271-8b74-2f815170c6b4"
+          },
+          "primaryKey": "id-6d756913c152"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-f42dee48",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-db9a1a831928",
+            "uuid": "91173771-4813-590b-9975-301af1687f3b"
+          },
+          "primaryKey": "id-db9a1a831928"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-e83e9cca",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-dacba215ffdb",
+            "uuid": "7dc5d143-7b94-59dc-94ec-bf8232c596cf"
+          },
+          "primaryKey": "id-dacba215ffdb"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-e83e9cca",
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-ca7ef80b7f09",
+            "uuid": "id-51888721cc76"
+          },
+          "primaryKey": "id-ca7ef80b7f09"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-8a680f26",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-cde1f79916c0",
+            "uuid": "376996a0-8147-56fe-89c9-69d9715743bd"
+          },
+          "primaryKey": "id-cde1f79916c0"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.166/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-e1856cc8db58",
+            "uuid": "31415bf7-061f-5427-ad63-4be7f51626d8"
+          },
+          "primaryKey": "id-e1856cc8db58"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.98/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-4a81f6c52509",
+            "uuid": "64dba762-3bfa-5a7c-b88c-6b5dc7d87030"
+          },
+          "primaryKey": "id-4a81f6c52509"
+        },
+        {
+          "type": "geography",
+          "location": "unspecified",
+          "countryId": "DK",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-79fa6b6ef3fe",
+            "uuid": "a7104baa-1b93-54d2-bb59-e9bd65aa56eb"
+          },
+          "primaryKey": "id-79fa6b6ef3fe"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-ee056831",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-34e7bc70b036",
+            "uuid": "2ab6833f-75b6-5729-8713-e97fdae83ed6"
+          },
+          "primaryKey": "id-34e7bc70b036"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.136/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-78d1caf374e8",
+            "uuid": "0a3b59de-8f50-5ba1-aa34-a02fe71d3e04"
+          },
+          "primaryKey": "id-78d1caf374e8"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-1ed15523",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-e7657cde1af5",
+            "uuid": "518b5492-2d67-511a-9f6d-fb69998ebe8d"
+          },
+          "primaryKey": "id-e7657cde1af5"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-8b1b5592",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-053fae4a1b3b",
+            "uuid": "a3d83e4c-8953-5345-8427-690dbfcf2771"
+          },
+          "primaryKey": "id-053fae4a1b3b"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-5d7fb817",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-3e01e32364d2",
+            "uuid": "id-f955021c401f"
+          },
+          "primaryKey": "id-3e01e32364d2"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.220/32",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-a33037432acc",
+            "uuid": "id-72842ff5ce85"
+          },
+          "primaryKey": "id-a33037432acc"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.220/32",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-03bd0e2f088f",
+            "uuid": "bdf2d84a-3903-529b-a718-553d5adebd09"
+          },
+          "primaryKey": "id-03bd0e2f088f"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.221/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-4cc532c3b420",
+            "uuid": "d89fe606-db82-51a6-8e44-32bc677c1ba4"
+          },
+          "primaryKey": "id-4cc532c3b420"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.167/16",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-19c303c3a737",
+            "uuid": "ed0b15dd-71d4-55e5-b7d8-4e424766c107"
+          },
+          "primaryKey": "id-19c303c3a737"
+        },
+        {
+          "type": "geography",
+          "location": "private-access",
+          "countryId": "IT",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-1f3e2ffb7b58",
+            "uuid": "id-24ef77b268a8"
+          },
+          "primaryKey": "id-1f3e2ffb7b58"
+        },
+        {
+          "type": "iprange",
+          "location": "unspecified",
+          "startIp": "198.51.100.129",
+          "endIp": "198.51.100.204",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-bed0a8bd7577",
+            "uuid": "db61b7ea-e89c-5fe8-bd95-ee40ad08a3f0"
+          },
+          "primaryKey": "id-bed0a8bd7577"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-2a62c2ed",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-d99aaa974d82",
+            "uuid": "abdfd504-0763-5170-9dc5-a4af6c296456"
+          },
+          "primaryKey": "id-d99aaa974d82"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-336cad0e",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-916b314dd383",
+            "uuid": "id-1dfe2864d209"
+          },
+          "primaryKey": "id-916b314dd383"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-6f73991e",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-6d8296a45e97",
+            "uuid": "id-19ae9c5b3b27"
+          },
+          "primaryKey": "id-6d8296a45e97"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-a0037963",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-bc3784f71a37",
+            "uuid": "e3243bc1-b144-5fc0-bb8f-419d6a1fbe72"
+          },
+          "primaryKey": "id-bc3784f71a37"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-7a064e5c",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-2f28c79091c3",
+            "uuid": "id-e48ce8340baa"
+          },
+          "primaryKey": "id-2f28c79091c3"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-d58cc265",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-7766bf22ac82",
+            "uuid": "534a90cc-3a29-5d0f-ab2d-03b8eb8a7ac0"
+          },
+          "primaryKey": "id-7766bf22ac82"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-ed9a318b",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-574e0e853c9a",
+            "uuid": "5b0b17aa-5eb1-57b6-af78-65f66f2d9cfa"
+          },
+          "primaryKey": "id-574e0e853c9a"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-f3cb174c",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-af2eec2a1f3b",
+            "uuid": "16fff9ac-db74-52ae-ae67-c87d788a6619"
+          },
+          "primaryKey": "id-af2eec2a1f3b"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-1b260d66",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-5718658e57a8",
+            "uuid": "88ea131d-29de-5a4c-9b00-53989a38edab"
+          },
+          "primaryKey": "id-5718658e57a8"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.123/4",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-2712a6cdbfe2",
+            "uuid": "id-88f2d3c8f998"
+          },
+          "primaryKey": "id-2712a6cdbfe2"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-1bfa8028",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-0c1fb4429e20",
+            "uuid": "98a73030-4b2e-5e0e-aa54-bb0fee088fe4"
+          },
+          "primaryKey": "id-0c1fb4429e20"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-d2dfd417",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-78255d628909",
+            "uuid": "d218ed84-d5d7-535d-9e67-71ad96f0ba9a"
+          },
+          "primaryKey": "id-78255d628909"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.89/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-b130585d8381",
+            "uuid": "713cb9b1-839d-5c6b-a3fe-b064c7979b10"
+          },
+          "primaryKey": "id-b130585d8381"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.212/16",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-56543e62c873",
+            "uuid": "1b128938-4fdd-537d-8e0d-d907f8346bd2"
+          },
+          "primaryKey": "id-56543e62c873"
+        },
+        {
+          "type": "geography",
+          "location": "unspecified",
+          "countryId": "KP",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-6165d6cc780f",
+            "uuid": "id-9a3ba1cba812"
+          },
+          "primaryKey": "id-6165d6cc780f"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-d4204f81",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-51bae4a8c7ac",
+            "uuid": "id-e6d30dc0ac39"
+          },
+          "primaryKey": "id-51bae4a8c7ac"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-d4204f81",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-ec3a30103c43",
+            "uuid": "8aa93ccc-024c-55dc-9726-c2921c22ddbb"
+          },
+          "primaryKey": "id-ec3a30103c43"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-3fdf46dc",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-f6d4f0a4db78",
+            "uuid": "42cc16b2-4f90-54fd-8beb-4545b189937d"
+          },
+          "primaryKey": "id-f6d4f0a4db78"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-3dd590af",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-dfbbf8907c02",
+            "uuid": "id-fe3ab8ae35dd"
+          },
+          "primaryKey": "id-dfbbf8907c02"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-5356f4da",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-1aa298841fc2",
+            "uuid": "33f13fbc-223c-565c-81fa-384703708858"
+          },
+          "primaryKey": "id-1aa298841fc2"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-5c9e10a6",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-d197cf55b599",
+            "uuid": "id-37bcf1f94526"
+          },
+          "primaryKey": "id-d197cf55b599"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-7789cae2",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-70e218436d60",
+            "uuid": "3844b581-1d8e-54b0-85b0-2f944d5618f0"
+          },
+          "primaryKey": "id-70e218436d60"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-6b3103b4",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-766b7686704a",
+            "uuid": "d596c716-ed8b-5e57-9558-70c63dd7cd8f"
+          },
+          "primaryKey": "id-766b7686704a"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-4bb5fc3a",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-06eb9b176902",
+            "uuid": "id-0ea77ca78f40"
+          },
+          "primaryKey": "id-06eb9b176902"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-ee0624da",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-236181ac30a5",
+            "uuid": "id-8742833faf7a"
+          },
+          "primaryKey": "id-236181ac30a5"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-accfdc7e",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-088994973e35",
+            "uuid": "017220c0-7b73-5f67-a978-bfc87e4afae7"
+          },
+          "primaryKey": "id-088994973e35"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-7262d23b",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-6e809a44719e",
+            "uuid": "8df33a37-5b20-57b3-b7c4-4b67bc4b775e"
+          },
+          "primaryKey": "id-6e809a44719e"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-2a62c2ed",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-739315c83c8a",
+            "uuid": "bcafefd2-82a5-5d91-947d-cb60a3cb532d"
+          },
+          "primaryKey": "id-739315c83c8a"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-658afe62",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-3453150206df",
+            "uuid": "3c04b9c6-b95d-5ebf-8aa9-8dc4ce0fc526"
+          },
+          "primaryKey": "id-3453150206df"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-bb8aab48",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-c51742fc7526",
+            "uuid": "e19eb86b-b60b-5ca3-bf6f-7cc5573be731"
+          },
+          "primaryKey": "id-c51742fc7526"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-35a4a50a",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-3b15dcdcd8d0",
+            "uuid": "c7455be9-f7b3-5369-91a5-bfd4afcc209b"
+          },
+          "primaryKey": "id-3b15dcdcd8d0"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-c24849d0",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-9fb1d2f98a01",
+            "uuid": "f42accc1-21ba-5e27-8ca3-659bba07b599"
+          },
+          "primaryKey": "id-9fb1d2f98a01"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-ef6d98d9",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-636b9a502db6",
+            "uuid": "d1a76dae-eaec-5d84-aa7b-38db9ccf4f0a"
+          },
+          "primaryKey": "id-636b9a502db6"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-c90661a5",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-c25986593fdc",
+            "uuid": "6e45b845-e324-5741-b70d-8dc3db19cb04"
+          },
+          "primaryKey": "id-c25986593fdc"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-a780f5c3",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-1bce941fc5ff",
+            "uuid": "0e129697-a030-5422-8d14-bd9b32e258c8"
+          },
+          "primaryKey": "id-1bce941fc5ff"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-7b728fbb",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-3675e4b0bede",
+            "uuid": "b280da4a-c657-5c70-9106-5b381049b495"
+          },
+          "primaryKey": "id-3675e4b0bede"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-ab0aae69",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-2bad79c9aff5",
+            "uuid": "id-53f8f334e334"
+          },
+          "primaryKey": "id-2bad79c9aff5"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-3e585684",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-f687d52bbdf6",
+            "uuid": "cf1c9539-e5ab-5e53-8f87-4883b09cf82c"
+          },
+          "primaryKey": "id-f687d52bbdf6"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-5dc9da66",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-56281b6b0ead",
+            "uuid": "44fb9c58-028b-5fc6-86f9-560d773d4468"
+          },
+          "primaryKey": "id-56281b6b0ead"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-a1ceaecd",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-c4469871b14f",
+            "uuid": "id-26f205b3d3ba"
+          },
+          "primaryKey": "id-c4469871b14f"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-aaf09510",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-0541ec14504c",
+            "uuid": "5867c710-c1c6-5574-9181-efa382827810"
+          },
+          "primaryKey": "id-0541ec14504c"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-420863ac",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-d27bc6c75908",
+            "uuid": "7b32dc5d-5c10-52b1-9f22-fcc28c5a75ed"
+          },
+          "primaryKey": "id-d27bc6c75908"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-44c81f9d",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-9466e692f131",
+            "uuid": "id-40ff4c343376"
+          },
+          "primaryKey": "id-9466e692f131"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-11c9afa8",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-424c74731844",
+            "uuid": "36d54491-ebfb-5827-9f2c-aa2b1453e986"
+          },
+          "primaryKey": "id-424c74731844"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-490bb2ff",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-3980e507e7a9",
+            "uuid": "a848fa21-187e-5657-9974-e50832e57f4d"
+          },
+          "primaryKey": "id-3980e507e7a9"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-ee0624da",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-d9244e1947e0",
+            "uuid": "c8dac0e4-26e0-5c73-a29f-b4eb84dd5042"
+          },
+          "primaryKey": "id-d9244e1947e0"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-b8cfc18b",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-d85bc76e3149",
+            "uuid": "4c8411ff-758f-5b9a-aa2f-0f9869382270"
+          },
+          "primaryKey": "id-d85bc76e3149"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-c972f45a",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-20f43cfd86dd",
+            "uuid": "b267d2e6-0f3f-52d2-b2e8-2671c2ea9adb"
+          },
+          "primaryKey": "id-20f43cfd86dd"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-644f5a71",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-c34ffc6b8133",
+            "uuid": "id-ab626fa0da8d"
+          },
+          "primaryKey": "id-c34ffc6b8133"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-f184346f",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-83096715cf3b",
+            "uuid": "id-8b99f715a3e1"
+          },
+          "primaryKey": "id-83096715cf3b"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-b37ef733",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-2c86758a7960",
+            "uuid": "24784168-8424-5b4c-aeed-e4439712667a"
+          },
+          "primaryKey": "id-2c86758a7960"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-4bb5fc3a",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-f1d0090b7848",
+            "uuid": "a22e8124-e53c-554c-bca1-23a5faded6ff"
+          },
+          "primaryKey": "id-f1d0090b7848"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-916f0c16",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-547efbfcc65b",
+            "uuid": "id-8ba7171de050"
+          },
+          "primaryKey": "id-547efbfcc65b"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-3dd590af",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-ecd465348ebb",
+            "uuid": "9c4d8975-d3d0-5225-9df2-a262ba8af221"
+          },
+          "primaryKey": "id-ecd465348ebb"
+        },
+        {
+          "type": "geography",
+          "location": "unspecified",
+          "countryId": "PK",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-721f77c5aa00",
+            "uuid": "46df90be-e70b-5da0-946c-454e6d4a111e"
+          },
+          "primaryKey": "id-721f77c5aa00"
+        },
+        {
+          "type": "iprange",
+          "location": "unspecified",
+          "startIp": "198.51.100.197",
+          "endIp": "198.51.100.106",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-63d5567abc9b",
+            "uuid": "5b18e740-1150-5917-9b52-d6569af25bef"
+          },
+          "primaryKey": "id-63d5567abc9b"
+        },
+        {
+          "type": "iprange",
+          "location": "unspecified",
+          "startIp": "198.51.100.165",
+          "endIp": "198.51.100.206",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-b9a35ecf55c6",
+            "uuid": "9b389ec5-4dcd-5712-8fe1-7d3d21f1c8b7"
+          },
+          "primaryKey": "id-b9a35ecf55c6"
+        },
+        {
+          "type": "iprange",
+          "location": "unspecified",
+          "startIp": "198.51.100.150",
+          "endIp": "198.51.100.70",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-7cb2c95eb49c",
+            "uuid": "fdee0d8a-41bf-53b4-8c08-946f8dc20cad"
+          },
+          "primaryKey": "id-7cb2c95eb49c"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.52/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-4bb0416e4b7a",
+            "uuid": "167a3e33-4961-5a9a-9084-8017215812e7"
+          },
+          "primaryKey": "id-4bb0416e4b7a"
+        },
+        {
+          "type": "geography",
+          "location": "unspecified",
+          "countryId": "RU",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-4f6362337582",
+            "uuid": "b85ddc00-f9a3-5136-8fe9-1afcae6491d8"
+          },
+          "primaryKey": "id-4f6362337582"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.170/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-54c86ac7b870",
+            "uuid": "9c7864dd-bf3e-5acf-abe7-98acb0cfb4f7"
+          },
+          "primaryKey": "id-54c86ac7b870"
+        },
+        {
+          "type": "ipmask",
+          "location": "external",
+          "subnet": "198.51.100.112/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-01030d55ca82",
+            "uuid": "4f78513a-77c4-5dbd-94a1-349c80030953"
+          },
+          "primaryKey": "id-01030d55ca82"
+        },
+        {
+          "type": "ipmask",
+          "location": "external",
+          "subnet": "198.51.100.221/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-11d5f718c514",
+            "uuid": "fd83bafb-5438-5fbd-801a-9a10cc2df345"
+          },
+          "primaryKey": "id-11d5f718c514"
+        },
+        {
+          "type": "ipmask",
+          "location": "external",
+          "subnet": "198.51.100.44/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-5b07977e8cd2",
+            "uuid": "2355f2a5-def9-5c26-8080-f9a640ddafb3"
+          },
+          "primaryKey": "id-5b07977e8cd2"
+        },
+        {
+          "type": "ipmask",
+          "location": "external",
+          "subnet": "198.51.100.149/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-fab9adfbc13a",
+            "uuid": "06583531-86c2-551e-8906-2a6a824caa99"
+          },
+          "primaryKey": "id-fab9adfbc13a"
+        },
+        {
+          "type": "ipmask",
+          "location": "external",
+          "subnet": "198.51.100.76/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-9b62d2976268",
+            "uuid": "id-47366b1781cf"
+          },
+          "primaryKey": "id-9b62d2976268"
+        },
+        {
+          "type": "ipmask",
+          "location": "external",
+          "subnet": "198.51.100.197/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-eeb76609fd50",
+            "uuid": "id-fe3b490b78a9"
+          },
+          "primaryKey": "id-eeb76609fd50"
+        },
+        {
+          "type": "ipmask",
+          "location": "external",
+          "subnet": "198.51.100.105/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-450c4c6dea9c",
+            "uuid": "fd5744d8-423e-5078-a2c0-d424caf0dfb0"
+          },
+          "primaryKey": "id-450c4c6dea9c"
+        },
+        {
+          "type": "ipmask",
+          "location": "external",
+          "subnet": "198.51.100.131/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-be60695e1abf",
+            "uuid": "28051929-0edc-55a7-a702-67552a10860b"
+          },
+          "primaryKey": "id-be60695e1abf"
+        },
+        {
+          "type": "ipmask",
+          "location": "external",
+          "subnet": "198.51.100.166/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-473a34803f97",
+            "uuid": "dfeaafab-1480-594f-b529-315fefb33a31"
+          },
+          "primaryKey": "id-473a34803f97"
+        },
+        {
+          "type": "ipmask",
+          "location": "external",
+          "subnet": "198.51.100.18/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-437aa71dffc9",
+            "uuid": "01f21781-2066-5a0a-b112-0b436e9fa8d0"
+          },
+          "primaryKey": "id-437aa71dffc9"
+        },
+        {
+          "type": "ipmask",
+          "location": "external",
+          "subnet": "198.51.100.15/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-7b704499b39a",
+            "uuid": "d9ead380-d3a6-5333-9c25-dfb1de263e9d"
+          },
+          "primaryKey": "id-7b704499b39a"
+        },
+        {
+          "type": "ipmask",
+          "location": "external",
+          "subnet": "198.51.100.90/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-3f603f831b06",
+            "uuid": "id-d0a9a1f62ac9"
+          },
+          "primaryKey": "id-3f603f831b06"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.36/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-462e08870df3",
+            "uuid": "f9654153-b005-5b0b-a21a-23c806d42af4"
+          },
+          "primaryKey": "id-462e08870df3"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.68/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-177577f29871",
+            "uuid": "id-13b281320a36"
+          },
+          "primaryKey": "id-177577f29871"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.4/25",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-bc7d37230a60",
+            "uuid": "7a4f7e61-c56e-5ae5-ad11-98358203a4ca"
+          },
+          "primaryKey": "id-bc7d37230a60"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.182/25",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-f5e2094c0573",
+            "uuid": "8fa93f8b-b4de-56b9-b416-2660fa161842"
+          },
+          "primaryKey": "id-f5e2094c0573"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.186/24",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-b4952d11f07c",
+            "uuid": "id-f85c92353681"
+          },
+          "primaryKey": "id-b4952d11f07c"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.140/16",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-ec92b3d174f1",
+            "uuid": "3a6d4279-4592-5ae0-afe8-95e0d51224d3"
+          },
+          "primaryKey": "id-ec92b3d174f1"
+        },
+        {
+          "type": "ipmask",
+          "location": "private-access",
+          "subnet": "198.51.100.164/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-758ca258fb8a",
+            "uuid": "eb99f30d-ef84-594a-83b4-38410c51f0b1"
+          },
+          "primaryKey": "id-758ca258fb8a"
+        },
+        {
+          "type": "iprange",
+          "location": "unspecified",
+          "startIp": "198.51.100.197",
+          "endIp": "198.51.100.80",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-d6c5a49dcd5c",
+            "uuid": "cb51d835-7924-5a8f-bf08-ccac63c2cdfb"
+          },
+          "primaryKey": "id-d6c5a49dcd5c"
+        },
+        {
+          "type": "iprange",
+          "location": "unspecified",
+          "startIp": "198.51.100.197",
+          "endIp": "198.51.100.201",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-e7ff3e0f1728",
+            "uuid": "93709bec-f5a8-5f81-8428-bf320d0bbde9"
+          },
+          "primaryKey": "id-e7ff3e0f1728"
+        },
+        {
+          "type": "ipmask",
+          "location": "private-access",
+          "subnet": "198.51.100.40/24",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-ee65207b3af9",
+            "uuid": "875f8a23-21cd-51b0-a7b6-c91290d30ebe"
+          },
+          "primaryKey": "id-ee65207b3af9"
+        },
+        {
+          "type": "geography",
+          "location": "unspecified",
+          "countryId": "US",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-a73a46eac088",
+            "uuid": "c970d2dd-69e1-51a2-a551-13703c977b7f"
+          },
+          "primaryKey": "id-a73a46eac088"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.84/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-78f4103c5cde",
+            "uuid": "6c27a5d2-29b0-5b64-9b16-e8bb20381c8d"
+          },
+          "primaryKey": "id-78f4103c5cde"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.7/24",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-c67b6f9ea6d2",
+            "uuid": "94738a24-54d6-5d20-92ae-5ac575848a00"
+          },
+          "primaryKey": "id-c67b6f9ea6d2"
+        },
+        {
+          "type": "ipmask",
+          "location": "external",
+          "subnet": "198.51.100.30/32",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-c4ae16b57a14",
+            "uuid": "ccbe8928-e078-54da-9682-1438f637f7f9"
+          },
+          "primaryKey": "id-c4ae16b57a14"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.81/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-81f4b2f2ed05",
+            "uuid": "f4528cd8-9c4b-5ce1-aa48-27ae1f4e1bb6"
+          },
+          "primaryKey": "id-81f4b2f2ed05"
+        },
+        {
+          "type": "ipmask",
+          "location": "external",
+          "subnet": "198.51.100.108/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-d1c5e44037e9",
+            "uuid": "7952c2d7-daee-5aa4-971f-99d8a465fd40"
+          },
+          "primaryKey": "id-d1c5e44037e9"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-417dd531",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-bc24e1364a92",
+            "uuid": "e5e0efa3-f755-5f84-a0ca-5f334ac85e96"
+          },
+          "primaryKey": "id-bc24e1364a92"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-c9d627fe",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-53f3530cdb0c",
+            "uuid": "8d6aebf0-cdc2-5230-80a3-3c067a7b35cb"
+          },
+          "primaryKey": "id-53f3530cdb0c"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-e2160aeb",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-f7415dd97373",
+            "uuid": "32d02462-5851-5916-8dd0-1c61cf35f281"
+          },
+          "primaryKey": "id-f7415dd97373"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-a86cc7b5",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-045662d1315c",
+            "uuid": "0132b70e-8974-5c04-8d47-f0b0426b73f7"
+          },
+          "primaryKey": "id-045662d1315c"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.3/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-a4df24da30ce",
+            "uuid": "4331e62f-ce3a-53fd-8a10-8fb1a03f3016"
+          },
+          "primaryKey": "id-a4df24da30ce"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.29/32",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-2a223854ce3b",
+            "uuid": "c4eb4f59-957a-5c6b-ae38-05415dc86810"
+          },
+          "primaryKey": "id-2a223854ce3b"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.99/0",
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "all",
+            "uuid": "c4a36bf3-477e-52f5-8107-a3d529192d49"
+          },
+          "primaryKey": "all"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-e9e2d2fc",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-f038392fdb7a",
+            "uuid": "cec06b66-e812-56e7-b15f-08c5adf98a1a"
+          },
+          "primaryKey": "id-f038392fdb7a"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-7298a9e4",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-52b1342b2ddf",
+            "uuid": "71d1e56a-25a1-5a37-af9e-3f7f445bfca6"
+          },
+          "primaryKey": "id-52b1342b2ddf"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-cd825215",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-5837f0a9b120",
+            "uuid": "id-f0eeaf14e228"
+          },
+          "primaryKey": "id-5837f0a9b120"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-81ab743f",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-417272a9a998",
+            "uuid": "80c0355d-c6a9-5143-9697-d7bf819ee60b"
+          },
+          "primaryKey": "id-417272a9a998"
+        },
+        {
+          "type": "geography",
+          "location": "external",
+          "countryId": "AL",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-3942229ded5d",
+            "uuid": "bd14e0de-9018-57db-9846-861f5018bf94"
+          },
+          "primaryKey": "id-3942229ded5d"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-a5628b62",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-03bf6fe23054",
+            "uuid": "66fe8367-c45f-57ae-b399-6c70b7a18886"
+          },
+          "primaryKey": "id-03bf6fe23054"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-cb5d3a23",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-dd997c45cabf",
+            "uuid": "6532f80b-c739-5b93-a66a-74388b5cd4d1"
+          },
+          "primaryKey": "id-dd997c45cabf"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-e52058b1",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-94db5e63bdfc",
+            "uuid": "4165fa3b-5960-532f-b88d-460c10832ea4"
+          },
+          "primaryKey": "id-94db5e63bdfc"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-d4204f81",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-7dd43f05c3b5",
+            "uuid": "fc81e955-41cd-5b4f-a4b7-0128f416f609"
+          },
+          "primaryKey": "id-7dd43f05c3b5"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-d239d812",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-8bab65961bdb",
+            "uuid": "2ab5368f-9815-571f-84bc-cbe783b09428"
+          },
+          "primaryKey": "id-8bab65961bdb"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-c121d873",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-09712b2eee5e",
+            "uuid": "f68a09b8-a901-54bb-a1f1-bebd5f508eee"
+          },
+          "primaryKey": "id-09712b2eee5e"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-7d973168",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-5fc42ee8973f",
+            "uuid": "5ccf0811-f9fa-5f68-b4f0-85502012bbdf"
+          },
+          "primaryKey": "id-5fc42ee8973f"
+        },
+        {
+          "type": "iprange",
+          "location": "unspecified",
+          "startIp": "198.51.100.173",
+          "endIp": "198.51.100.92",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-639d02cd7d51",
+            "uuid": "c58bed7b-63ca-5c98-b224-07b474f6c723"
+          },
+          "primaryKey": "id-639d02cd7d51"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-0dbf1c83",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-c1321a6555c4",
+            "uuid": "68815f38-b51f-5098-87bd-8a85ad05e5d3"
+          },
+          "primaryKey": "id-c1321a6555c4"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.151/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-2266b5faf977",
+            "uuid": "1b496317-52bf-59b1-93ff-3ab86a0080ab"
+          },
+          "primaryKey": "id-2266b5faf977"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.150/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-db4374f553bc",
+            "uuid": "4b02b26a-95ef-5fd8-b360-23f5a33a3094"
+          },
+          "primaryKey": "id-db4374f553bc"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-c884f945",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-ebf91882f98d",
+            "uuid": "c8f3ad98-d2cc-5287-b048-74919623f217"
+          },
+          "primaryKey": "id-ebf91882f98d"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-14274081",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-b32c249bef9e",
+            "uuid": "c14e0a91-4fe2-57c8-ab27-dd6fe23e118e"
+          },
+          "primaryKey": "id-b32c249bef9e"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-765f18f6",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-60a9259ffb2f",
+            "uuid": "d525791c-ed56-59d3-9f4c-d52ed3e7eedb"
+          },
+          "primaryKey": "id-60a9259ffb2f"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.188/16",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-c5edd26ec993",
+            "uuid": "7cbf739c-bdbd-5b88-b32f-b0c3fd46c026"
+          },
+          "primaryKey": "id-c5edd26ec993"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.40/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-a8b514370873",
+            "uuid": "f4a4cbbc-6032-5b76-b157-3e8b23392fd4"
+          },
+          "primaryKey": "id-a8b514370873"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-d5c9ccee",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-e073745759b5",
+            "uuid": "id-c38cb277e67a"
+          },
+          "primaryKey": "id-e073745759b5"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-9adb7c13",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-608db2729512",
+            "uuid": "b7a04288-11d6-5c0a-9317-d28b12022632"
+          },
+          "primaryKey": "id-608db2729512"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.116/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-b5dc5fc89af9",
+            "uuid": "18ce4040-bfb2-5c25-b16c-c40db7eb9a1a"
+          },
+          "primaryKey": "id-b5dc5fc89af9"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.152/32",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-ec33d7911567",
+            "uuid": "ecb6e2e2-8279-5b50-97cf-ce5d4303f1c7"
+          },
+          "primaryKey": "id-ec33d7911567"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.99/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-95d01876b4d4",
+            "uuid": "id-553a41cd0bba"
+          },
+          "primaryKey": "id-95d01876b4d4"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.123/25",
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-cfc4612eb2ad",
+            "uuid": "c2ba5790-ad55-5358-8bbf-b34503460efd"
+          },
+          "primaryKey": "id-cfc4612eb2ad"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.72/24",
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-1dcf9f45c5ee",
+            "uuid": "bca538bd-43ef-5f1d-943c-47df8f09f40e"
+          },
+          "primaryKey": "id-1dcf9f45c5ee"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.215/24",
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-ae3f920c28ae",
+            "uuid": "45a576d5-a73a-5c5c-bbc8-a3e393d0b61c"
+          },
+          "primaryKey": "id-ae3f920c28ae"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.233/24",
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-4d18d01f3a36",
+            "uuid": "969d895f-e79b-5d2e-a638-18bc6076d29a"
+          },
+          "primaryKey": "id-4d18d01f3a36"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.167/24",
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-13f9532d5f83",
+            "uuid": "c5e68f60-cba2-5b87-92df-e290b1cc0577"
+          },
+          "primaryKey": "id-13f9532d5f83"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.52/24",
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-1a9c18b3a1f1",
+            "uuid": "cae139a7-c49c-5054-9db8-17f46aa3a408"
+          },
+          "primaryKey": "id-1a9c18b3a1f1"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.83/24",
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-413d517ead00",
+            "uuid": "5720e573-a113-55c5-a1ac-a1e4666c3499"
+          },
+          "primaryKey": "id-413d517ead00"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.211/24",
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-31693a7dc061",
+            "uuid": "9228d802-d670-58d5-97d3-b9e72ad1e354"
+          },
+          "primaryKey": "id-31693a7dc061"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.232/24",
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-6254614e39e2",
+            "uuid": "4f831a7f-02ab-5acc-a6f4-cd059e52ecbd"
+          },
+          "primaryKey": "id-6254614e39e2"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.199/24",
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-4a6d7cad09d8",
+            "uuid": "7025f57a-51dd-57b2-be6b-54e0973b1a78"
+          },
+          "primaryKey": "id-4a6d7cad09d8"
+        },
+        {
+          "type": "fqdn",
+          "location": "private-access",
+          "fqdn": "host-1d66f3c6",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-d8c8430dba39",
+            "uuid": "id-d0d8828dea9a"
+          },
+          "primaryKey": "id-d8c8430dba39"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-8b1b5592",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-e3445a01cc1e",
+            "uuid": "6c8abd96-cba3-5225-ab8a-a9819082771d"
+          },
+          "primaryKey": "id-e3445a01cc1e"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-ac1bf4c4",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-19c2ea37a004",
+            "uuid": "33ccb822-3029-513e-bf61-3e8a0843601a"
+          },
+          "primaryKey": "id-19c2ea37a004"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-45ad8f06",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-991f1e581b2a",
+            "uuid": "638d35b1-bbc6-5333-a70d-e16ae81dcbed"
+          },
+          "primaryKey": "id-991f1e581b2a"
+        },
+        {
+          "type": "geography",
+          "location": "unspecified",
+          "countryId": "KR",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-304c1f4a1bf2",
+            "uuid": "id-c3a77fd3963c"
+          },
+          "primaryKey": "id-304c1f4a1bf2"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-a0436195",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-a1b3859cd137",
+            "uuid": "ba82627d-0951-5228-b45a-a81cca764f16"
+          },
+          "primaryKey": "id-a1b3859cd137"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-234e0373",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-d6b18401e7dc",
+            "uuid": "9ffcaf6f-608a-5fb2-a011-fab89dcc878b"
+          },
+          "primaryKey": "id-d6b18401e7dc"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.23/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-28ac5b71e817",
+            "uuid": "e67bd3cb-fb4d-50b0-acd4-b65a5f1782f7"
+          },
+          "primaryKey": "id-28ac5b71e817"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "id-3b6c97fc0808/32",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-4689cfe7e1f6",
+            "uuid": "5e0667fe-c062-540e-8de5-6c208adf1b4f"
+          },
+          "primaryKey": "id-4689cfe7e1f6"
+        },
+        {
+          "type": "fqdn",
+          "location": "private-access",
+          "fqdn": "host-7e9cc384",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-a449785cf975",
+            "uuid": "id-3a88643f3661"
+          },
+          "primaryKey": "id-a449785cf975"
+        },
+        {
+          "type": "fqdn",
+          "location": "private-access",
+          "fqdn": "host-e5bd4127",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-7626e8cae618",
+            "uuid": "7a2a1ce7-ebaa-58aa-ae9f-fbe3c26775c0"
+          },
+          "primaryKey": "id-7626e8cae618"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.166/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-d64fd4d3c44e",
+            "uuid": "id-811338446725"
+          },
+          "primaryKey": "id-d64fd4d3c44e"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.73/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-a2824276d6f4",
+            "uuid": "id-757055a85bf5"
+          },
+          "primaryKey": "id-a2824276d6f4"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.77/27",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-7d83be685fb3",
+            "uuid": "id-59f26acccc57"
+          },
+          "primaryKey": "id-7d83be685fb3"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.52/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-8455b0f2a706",
+            "uuid": "f653c666-c5d2-5877-9652-a93c1a1a32d8"
+          },
+          "primaryKey": "id-8455b0f2a706"
+        },
+        {
+          "type": "ipmask",
+          "location": "private-access",
+          "subnet": "198.51.100.240/32",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-8ecd780c7947",
+            "uuid": "3a80db5b-87e2-522f-8124-2d538e7ff229"
+          },
+          "primaryKey": "id-8ecd780c7947"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-39061fcc",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-c8184b8f27af",
+            "uuid": "e2662b8d-2dbf-58b1-8956-2e63e1d148a9"
+          },
+          "primaryKey": "id-c8184b8f27af"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.26/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-b90022402a91",
+            "uuid": "id-f930b216f7f1"
+          },
+          "primaryKey": "id-b90022402a91"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-e9b5092d",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-b941de75673f",
+            "uuid": "757e08a3-59ad-5d72-add1-4a4b0a93ab5f"
+          },
+          "primaryKey": "id-b941de75673f"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-2a62c2ed",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-d790092ddd60",
+            "uuid": "id-c1995f549516"
+          },
+          "primaryKey": "id-d790092ddd60"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.48/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-940bd74fc35e",
+            "uuid": "135706bc-fb86-5525-ad1c-1d1c6e45c392"
+          },
+          "primaryKey": "id-940bd74fc35e"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-710ba732",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-1672f1bd0a17",
+            "uuid": "6f6ad6f8-3caa-56f2-8b80-c316fd53fd41"
+          },
+          "primaryKey": "id-1672f1bd0a17"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-710ba732",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-704d709eecbc",
+            "uuid": "dc089d50-5a1e-5292-b5f5-4cee46c42cc4"
+          },
+          "primaryKey": "id-704d709eecbc"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-f4d72d67",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-d8532aa897de",
+            "uuid": "id-acb99a7c68dc"
+          },
+          "primaryKey": "id-d8532aa897de"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-3a835982",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-5a6852106a87",
+            "uuid": "2789d72d-af31-5d3b-b8df-668c4db6cbd7"
+          },
+          "primaryKey": "id-5a6852106a87"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-800d3cb9",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-9f82dd86d3e8",
+            "uuid": "540d5f24-813e-509d-bd9b-9f71a954f71d"
+          },
+          "primaryKey": "id-9f82dd86d3e8"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-33dc951e",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-d80f6cf75139",
+            "uuid": "7f5204b9-b2fe-5caf-b141-dee47aa7fc45"
+          },
+          "primaryKey": "id-d80f6cf75139"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.139/32",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-999d92622688",
+            "uuid": "a1ceee03-570f-5ca2-a83c-07c7b7fed255"
+          },
+          "primaryKey": "id-999d92622688"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.118/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-97affbc44143",
+            "uuid": "2a57835a-9fa3-575b-9500-73c229c09c12"
+          },
+          "primaryKey": "id-97affbc44143"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-79ae2b64",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-811cbf2ae89c",
+            "uuid": "e2c7182f-cda5-5ae9-9bde-352d926433dc"
+          },
+          "primaryKey": "id-811cbf2ae89c"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.99/32",
+          "$meta": {
+            "inUse": false,
+            "static": true,
+            "secondaryKey": "none",
+            "uuid": "f68c11a1-e391-5fd3-8bf2-cd5f6047122e"
+          },
+          "primaryKey": "none"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.233/26",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-4d3d89ebe72b",
+            "uuid": "3e524df4-75c2-55f6-b8b7-ffe2d1956ecb"
+          },
+          "primaryKey": "id-4d3d89ebe72b"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.51/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-8db80553a431",
+            "uuid": "06e42227-86a8-5a53-bab6-a71db14b62b9"
+          },
+          "primaryKey": "id-8db80553a431"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.167/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-5844213bba08",
+            "uuid": "28c37f32-f498-5247-867f-50807aa8dc71"
+          },
+          "primaryKey": "id-5844213bba08"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.41/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-7ddb96b2ee6b",
+            "uuid": "id-c8d19d665a6c"
+          },
+          "primaryKey": "id-7ddb96b2ee6b"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.51/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-63a55e46cf14",
+            "uuid": "b9925adf-c6a0-508f-9bed-2047fcc39f72"
+          },
+          "primaryKey": "id-63a55e46cf14"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-05096c18",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-16b1f3bd4b1b",
+            "uuid": "10ca14eb-48b4-54a7-b21a-0f6313fe249a"
+          },
+          "primaryKey": "id-16b1f3bd4b1b"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-fa7a9f63",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-390ad795cefe",
+            "uuid": "8537403b-6212-5cc3-be5b-05bbc99cdb05"
+          },
+          "primaryKey": "id-390ad795cefe"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.151/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-199a6c81d76c",
+            "uuid": "id-f9f395b54c34"
+          },
+          "primaryKey": "id-199a6c81d76c"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.98/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-a7ed3c37235f",
+            "uuid": "id-8da7a1c18001"
+          },
+          "primaryKey": "id-a7ed3c37235f"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.184/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-e5ea4f2572ca",
+            "uuid": "id-0073a943554a"
+          },
+          "primaryKey": "id-e5ea4f2572ca"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-791c743d",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-b0fd49855da1",
+            "uuid": "51547294-0ea2-504a-a46b-56ea209b2192"
+          },
+          "primaryKey": "id-b0fd49855da1"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-ef94e95f",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-7c38e82936f3",
+            "uuid": "b003af99-3c06-5893-906a-6ff4c2c96529"
+          },
+          "primaryKey": "id-7c38e82936f3"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-b7af5d0b",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-3f975f7c7ceb",
+            "uuid": "cd936665-b9b6-5721-be4a-188baea96dc1"
+          },
+          "primaryKey": "id-3f975f7c7ceb"
+        },
+        {
+          "type": "geography",
+          "location": "unspecified",
+          "countryId": "RU",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-2ca0c416360c",
+            "uuid": "37b02b17-de9d-5e5c-aeac-ba9f6dab3551"
+          },
+          "primaryKey": "id-2ca0c416360c"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.215/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-17c0d8bf7539",
+            "uuid": "df6a1a99-6be8-58c8-9ac8-8d502f160bc5"
+          },
+          "primaryKey": "id-17c0d8bf7539"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.33/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-0fd17da700e4",
+            "uuid": "a49c7d4a-5c86-5e9e-b12a-60b6149c7099"
+          },
+          "primaryKey": "id-0fd17da700e4"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-5530ddd8",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-21064fff75de",
+            "uuid": "9309b0ca-49ba-5d27-bcb6-021351fb6d3c"
+          },
+          "primaryKey": "id-21064fff75de"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.42/29",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-61655beeffc2",
+            "uuid": "d18f4c53-ef23-5512-93b5-de6ac7f11ad2"
+          },
+          "primaryKey": "id-61655beeffc2"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.134/24",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-921afe444a5c",
+            "uuid": "6f04b670-ec51-59fd-a472-e40bc550e8f0"
+          },
+          "primaryKey": "id-921afe444a5c"
+        },
+        {
+          "type": "fqdn",
+          "location": "external",
+          "fqdn": "host-cdf775a2",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-7a50b458bf5e",
+            "uuid": "id-ec02195e5371"
+          },
+          "primaryKey": "id-7a50b458bf5e"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.45/32",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-d6226ede4cdd",
+            "uuid": "10fb6389-1ef2-532b-baca-86fc25971af8"
+          },
+          "primaryKey": "id-d6226ede4cdd"
+        },
+        {
+          "type": "ipmask",
+          "location": "private-access",
+          "subnet": "198.51.100.166/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-c5bbd9dc3dcf",
+            "uuid": "485daecf-3767-59ef-9656-3034586bcc94"
+          },
+          "primaryKey": "id-c5bbd9dc3dcf"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-5e46ede9",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-277f8eb76793",
+            "uuid": "id-1d0f0e1e7ada"
+          },
+          "primaryKey": "id-277f8eb76793"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-53c4497b",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-4990e6ce0e0e",
+            "uuid": "id-2f6118610722"
+          },
+          "primaryKey": "id-4990e6ce0e0e"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-53c4497b",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-87831832142b",
+            "uuid": "95a5b180-b2a0-57ee-bb34-50b9e66dc450"
+          },
+          "primaryKey": "id-87831832142b"
+        },
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.102/32",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-03f6a73ccee4",
+            "uuid": "id-639d4a41672d"
+          },
+          "primaryKey": "id-03f6a73ccee4"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-2da7ede9",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-a2b90eeafced",
+            "uuid": "38256cf0-2583-5bc8-b758-bb886a45247a"
+          },
+          "primaryKey": "id-a2b90eeafced"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-e9dfa9a8",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-20175572b5c8",
+            "uuid": "2ff0b5e7-3fbe-59cb-99d7-9ada4be78033"
+          },
+          "primaryKey": "id-20175572b5c8"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-621973d2",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-1fcf2f59f357",
+            "uuid": "96d76b49-6a8a-5eb4-b25a-488844849b1d"
+          },
+          "primaryKey": "id-1fcf2f59f357"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-189903b1",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-609cb26de480",
+            "uuid": "d7e7b366-6f8c-53e8-b45f-0792e57f22de"
+          },
+          "primaryKey": "id-609cb26de480"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-5d7fb817",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-ca54cdb63707",
+            "uuid": "id-25d63bd927da"
+          },
+          "primaryKey": "id-ca54cdb63707"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-234fb733",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-84dba4532a70",
+            "uuid": "606f9e41-6d70-50be-9d1a-38ba732b9ffd"
+          },
+          "primaryKey": "id-84dba4532a70"
+        },
+        {
+          "type": "fqdn",
+          "location": "unspecified",
+          "fqdn": "host-163af4d4",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-063776dd50a2",
+            "uuid": "2a5adc06-8d54-5ae5-b0bd-5cf4d1983441"
+          },
+          "primaryKey": "id-063776dd50a2"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "add_to_policy",
+      "case": "ok-normal",
+      "step": 2,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "add_to_policy--ok-normal",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

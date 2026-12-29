@@ -1,0 +1,112 @@
+{
+  "name": "set_profile_status ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/profile-groups/id-4586f175b106"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "antivirusProfile": {
+            "status": "enable",
+            "profile": {
+              "primaryKey": "id-4586f175b106",
+              "datasource": "text-3b309207"
+            }
+          },
+          "webFilterProfile": {
+            "status": "enable",
+            "profile": {
+              "primaryKey": "id-4586f175b106",
+              "datasource": "text-77eaa2e6"
+            }
+          },
+          "videoFilterProfile": {
+            "status": "disable",
+            "profile": {
+              "primaryKey": "id-4586f175b106",
+              "datasource": "text-7c47c0a0"
+            }
+          },
+          "dnsFilterProfile": {
+            "status": "enable",
+            "profile": {
+              "primaryKey": "id-4586f175b106",
+              "datasource": "text-471b8334"
+            }
+          },
+          "applicationControlProfile": {
+            "status": "disable",
+            "profile": {
+              "primaryKey": "id-4586f175b106",
+              "datasource": "text-84396fa3"
+            }
+          },
+          "fileFilterProfile": {
+            "status": "disable",
+            "profile": {
+              "primaryKey": "id-4586f175b106",
+              "datasource": "text-82e11c59"
+            }
+          },
+          "dlpFilterProfile": {
+            "status": "disable",
+            "profile": {
+              "primaryKey": "id-4586f175b106",
+              "datasource": "text-31063162"
+            }
+          },
+          "intrusionPreventionProfile": {
+            "status": "enable",
+            "profile": {
+              "primaryKey": "id-4586f175b106",
+              "datasource": "text-120fed2c"
+            }
+          },
+          "sslSshProfile": {
+            "status": "enable",
+            "profile": {
+              "primaryKey": "id-4586f175b106",
+              "datasource": "text-f87e11cb"
+            }
+          },
+          "$meta": {
+            "static": false,
+            "permanent": false,
+            "direction": null,
+            "secondaryKey": "id-4586f175b106"
+          },
+          "primaryKey": "id-4586f175b106"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "set_profile_status",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "set_profile_status--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

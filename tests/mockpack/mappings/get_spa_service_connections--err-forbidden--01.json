@@ -1,0 +1,41 @@
+{
+  "name": "get_spa_service_connections err-forbidden step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v1/private-access/service-connections"
+  },
+  "response": {
+    "status": 403,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 403,
+      "error": {
+        "message": "You have no permission for this resource"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_spa_service_connections",
+      "case": "err-forbidden",
+      "step": 1,
+      "kind": "error",
+      "provenance": "derived",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_spa_service_connections--err-forbidden",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

@@ -1,0 +1,125 @@
+{
+  "name": "find_object_usage ok-normal step 6",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/endpoint-to-endpoint-policies"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "natEnabled": true,
+          "primaryKey": "id-392bbf682b82",
+          "enabled": true,
+          "users": [
+            {
+              "primaryKey": "id-22f77153979c",
+              "datasource": "text-4beade0a"
+            },
+            {
+              "primaryKey": "id-045c9940fd80",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-ae21f337490a",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "748",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "6287d924-78d5-5ef9-bed6-69ccae61e1c4",
+            "direction": "text-461f66f5",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-f0dcef5a4acd",
+          "enabled": true,
+          "users": [],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "deny",
+          "logTraffic": "disable",
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": true,
+            "secondaryKey": "4",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": true,
+            "includeAllInternetTraffic": true,
+            "uuid": null,
+            "direction": "text-461f66f5",
+            "hasLegacyLocalClientsSource": false
+          }
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "find_object_usage",
+      "case": "ok-normal",
+      "step": 6,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "find_object_usage--ok-normal",
+  "requiredScenarioState": "step-6",
+  "newScenarioState": "step-7"
+}

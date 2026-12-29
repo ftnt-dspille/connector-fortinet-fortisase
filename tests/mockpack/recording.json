@@ -987,6 +987,951 @@
       "throwaway_ids": [
         "/monitor-api/v1/user/swg/sessions/deauth"
       ]
+    },
+    {
+      "operation": "create_policy",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-policy",
+        "action": "Deny",
+        "enabled": false,
+        "position": "Leave at Bottom"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/outbound-policies",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "get_policy",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-policy"
+      }
+    },
+    {
+      "operation": "update_policy",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-policy",
+        "comments": "mockpack temporary policy"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/outbound-policies",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "set_policy_status",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-policy",
+        "status": "Disabled"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/outbound-policies",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "add_to_policy",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-policy3",
+        "field": "Destinations",
+        "members": "mockpack-tmp-cfg-host"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/outbound-policies",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "find_object_usage",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "object_name": "mockpack-tmp-cfg-host"
+      }
+    },
+    {
+      "operation": "remove_from_policy",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-policy3",
+        "field": "Destinations",
+        "members": "mockpack-tmp-cfg-host"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/outbound-policies",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "move_policy",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-policy2",
+        "position": "After",
+        "reference_policy": "mockpack-tmp-policy"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v1/security/outbound/policies/"
+      ]
+    },
+    {
+      "operation": "create_policy",
+      "case": "err-duplicate",
+      "kind": "error",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-policy",
+        "action": "Deny",
+        "enabled": false,
+        "position": "Leave at Bottom"
+      },
+      "variant": "400",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/outbound-policies",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_policy",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-policy"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/outbound-policies",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "update_host",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "primaryKey": "mockpack-tmp-cfg-host",
+        "subnet": "192.0.2.51/32"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/hosts",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_service_group",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "service_group": "mockpack-tmp-svc-group",
+        "services": "HTTP"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/service-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_service_group",
+      "case": "err-duplicate",
+      "kind": "error",
+      "params": {
+        "service_group": "mockpack-tmp-svc-group",
+        "services": "HTTP"
+      },
+      "variant": "400",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/service-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_service_group",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "service_group": "mockpack-tmp-svc-group"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/service-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_user_group",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "user_group": "mockpack-tmp-user-group"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/auth/user-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_user_group",
+      "case": "err-duplicate",
+      "kind": "error",
+      "params": {
+        "user_group": "mockpack-tmp-user-group"
+      },
+      "variant": "400",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/auth/user-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_user_group",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "user_group": "mockpack-tmp-user-group"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/auth/user-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_host_group",
+      "case": "err-duplicate",
+      "kind": "error",
+      "params": {
+        "host_group": "mockpack-tmp-dup-group",
+        "hosts": [
+          "mockpack-tmp-cfg-host"
+        ]
+      },
+      "variant": "400",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/host-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_profile_group",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "profile_group": "mockpack-tmp-pg"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/profile-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_profile_group",
+      "case": "err-duplicate",
+      "kind": "error",
+      "params": {
+        "profile_group": "mockpack-tmp-pg"
+      },
+      "variant": "400",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/profile-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "get_profile_groups",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "get_profile_group_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {}
+    },
+    {
+      "operation": "set_profile_status",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "profile_group": "mockpack-tmp-pg",
+        "profile_type": "Antivirus",
+        "status": "Disabled"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/profile-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "get_security_profiles",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "profile_type": "DNS Filter",
+        "profile_name": "mockpack-tmp-pg"
+      }
+    },
+    {
+      "operation": "update_security_profile",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "profile_type": "DNS Filter",
+        "profile_name": "mockpack-tmp-pg",
+        "settings": "{\"enableSafeSearch\": \"enable\"}"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/dns-filter-profiles",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "set_web_filter_category_action",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "profile_name": "mockpack-tmp-pg",
+        "category": "Abortion",
+        "action": "Block"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/web-filter-profiles",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_profile_group",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "profile_group": "mockpack-tmp-pg"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/profile-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_threat_feed",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "feed_type": "IP Address",
+        "feed_name": "mockpack-tmp-feed",
+        "uri": "https://mockpack-tmp.invalid/list.txt"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/ip-threat-feeds",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_threat_feed",
+      "case": "err-duplicate",
+      "kind": "error",
+      "params": {
+        "feed_type": "IP Address",
+        "feed_name": "mockpack-tmp-feed",
+        "uri": "https://mockpack-tmp.invalid/list.txt"
+      },
+      "variant": "400",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/ip-threat-feeds",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "get_threat_feeds",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "feed_type": "IP Address"
+      }
+    },
+    {
+      "operation": "delete_threat_feed",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "feed_type": "IP Address",
+        "feed_name": "mockpack-tmp-feed"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/ip-threat-feeds",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_recurring_schedule",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "schedule_name": "mockpack-tmp-sched",
+        "days": "Monday",
+        "start_time": "09:00",
+        "end_time": "17:00"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/recurring-schedules",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_recurring_schedule",
+      "case": "err-duplicate",
+      "kind": "error",
+      "params": {
+        "schedule_name": "mockpack-tmp-sched",
+        "days": "Monday",
+        "start_time": "09:00",
+        "end_time": "17:00"
+      },
+      "variant": "400",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/recurring-schedules",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "get_schedules",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "schedule_type": "Recurring"
+      }
+    },
+    {
+      "operation": "delete_schedule",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "schedule_type": "Recurring",
+        "schedule_name": "mockpack-tmp-sched"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/recurring-schedules",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "create_dns_rule",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "primary_dns": "192.0.2.53",
+        "domains": "mockpack-tmp.invalid"
+      },
+      "capture": {
+        "MP_DNS": "data.primaryKey"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/dns-rules"
+      ]
+    },
+    {
+      "operation": "delete_dns_rule",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "rule_id": "$env:MP_DNS"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/dns-rules/"
+      ]
+    },
+    {
+      "operation": "create_dns_rule",
+      "case": "err-bad-address",
+      "kind": "error",
+      "params": {
+        "primary_dns": "not-an-address",
+        "domains": "mockpack-tmp.invalid"
+      },
+      "variant": "400",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/dns-rules"
+      ]
+    },
+    {
+      "operation": "get_edge_devices",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "device_type": "FortiGate"
+      }
+    },
+    {
+      "operation": "get_policy",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-no-such"
+      },
+      "variant": "404"
+    },
+    {
+      "operation": "update_policy",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-no-such",
+        "comments": "x"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/outbound-policies",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_policy",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-no-such"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/outbound-policies",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "set_policy_status",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-no-such",
+        "status": "Disabled"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/outbound-policies",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "add_to_policy",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-no-such",
+        "field": "Destinations",
+        "members": "mockpack-tmp-no-such"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/outbound-policies",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "remove_from_policy",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "policy_type": "Internet Access",
+        "policy_name": "mockpack-tmp-no-such",
+        "field": "Destinations",
+        "members": "mockpack-tmp-no-such"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/outbound-policies",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "update_host",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "primaryKey": "mockpack-tmp-no-such",
+        "subnet": "192.0.2.52/32"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/hosts",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_service_group",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "service_group": "mockpack-tmp-no-such"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/service-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_user_group",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "user_group": "mockpack-tmp-no-such"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/auth/user-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "add_users_to_user_group",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "user_group": "mockpack-tmp-no-such",
+        "usernames": "mockpack-tmp-no-such"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/auth/user-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "remove_users_from_user_group",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "user_group": "mockpack-tmp-no-such",
+        "usernames": "mockpack-tmp-no-such"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/auth/user-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_profile_group",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "profile_group": "mockpack-tmp-no-such"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/profile-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "set_profile_status",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "profile_group": "mockpack-tmp-no-such",
+        "profile_type": "Antivirus",
+        "status": "Disabled"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/profile-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "get_security_profiles",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "profile_type": "DNS Filter",
+        "profile_name": "mockpack-tmp-no-such"
+      },
+      "variant": "404"
+    },
+    {
+      "operation": "update_security_profile",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "profile_type": "DNS Filter",
+        "profile_name": "mockpack-tmp-no-such",
+        "settings": "{}"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/dns-filter-profiles",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "set_web_filter_category_action",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "profile_name": "mockpack-tmp-no-such",
+        "category": "Abortion",
+        "action": "Block"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/web-filter-profiles",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_threat_feed",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "feed_type": "IP Address",
+        "feed_name": "mockpack-tmp-no-such"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/ip-threat-feeds",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_schedule",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "schedule_type": "Recurring",
+        "schedule_name": "mockpack-tmp-no-such"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/recurring-schedules",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_dns_rule",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "rule_id": "mockpack-tmp-no-such"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/dns-rules",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "set_ztna_tag_rule_status",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "tag_rule": "mockpack-tmp-no-such",
+        "status": "Disabled"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/endpoint/ztna-tag-rules",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_host_group",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "host_group": "mockpack-tmp-no-such"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/host-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "remove_hosts_from_host_group",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "host_group": "mockpack-tmp-no-such",
+        "hosts": [
+          "mockpack-tmp-no-such"
+        ]
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/network/host-groups",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "update_fortiguard_local_category",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "category": "mockpack-tmp-no-such",
+        "urls": "a.mockpack-tmp.invalid"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/fortiguard-local-categories",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "add_urls_to_fortiguard_local_category",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "category": "mockpack-tmp-no-such",
+        "urls": "a.mockpack-tmp.invalid"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/fortiguard-local-categories",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "remove_urls_from_fortiguard_local_category",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "category": "mockpack-tmp-no-such",
+        "urls": "a.mockpack-tmp.invalid"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/security/fortiguard-local-categories",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "delete_user",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "username": "mockpack-tmp-no-such"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/auth/users",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "enable_user",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "username": "mockpack-tmp-no-such"
+      },
+      "variant": "404",
+      "writes": true,
+      "throwaway_ids": [
+        "/resource-api/v2/auth/users",
+        "mockpack-tmp-"
+      ]
+    },
+    {
+      "operation": "generic_api_call",
+      "case": "err-404",
+      "kind": "error",
+      "params": {
+        "method": "GET",
+        "endpoint": "/resource-api/v2/network/hosts/mockpack-tmp-no-such"
+      },
+      "variant": "404"
+    },
+    {
+      "operation": "get_endpoint_software",
+      "case": "err-not-found",
+      "kind": "error",
+      "params": {
+        "device_id": "00000000-0000-0000-0000-000000000000"
+      }
+    },
+    {
+      "operation": "get_endpoint_uid_tags",
+      "case": "err-not-found",
+      "kind": "error",
+      "params": {
+        "device_id": "00000000-0000-0000-0000-000000000000"
+      }
     }
   ],
   "fields": {

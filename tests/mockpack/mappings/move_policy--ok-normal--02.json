@@ -1,0 +1,51 @@
+{
+  "name": "move_policy ok-normal step 2",
+  "priority": 5,
+  "request": {
+    "method": "PUT",
+    "urlPath": "/resource-api/v1/security/outbound/policies/296",
+    "queryParameters": {
+      "action": {
+        "equalTo": "move"
+      },
+      "after": {
+        "equalTo": "297"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "revision": "text-a4dced13",
+      "primaryKey": "949"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "move_policy",
+      "case": "ok-normal",
+      "step": 2,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "action": "move",
+          "after": "297"
+        },
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "move_policy--ok-normal",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

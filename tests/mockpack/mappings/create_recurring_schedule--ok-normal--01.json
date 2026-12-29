@@ -1,0 +1,41 @@
+{
+  "name": "create_recurring_schedule ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/resource-api/v2/security/recurring-schedules"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "primaryKey": "id-cd4e5e33f3c7"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_recurring_schedule",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"primaryKey\":\"id-cd4e5e33f3c7\",\"days\":[\"text-a3cbe4de\"],\"startTime\":\"text-b623af33\",\"endTime\":\"text-4cddc2ee\"}"
+      }
+    }
+  },
+  "scenarioName": "create_recurring_schedule--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

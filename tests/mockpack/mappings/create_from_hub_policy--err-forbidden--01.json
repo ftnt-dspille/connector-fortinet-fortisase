@@ -1,0 +1,41 @@
+{
+  "name": "create_from_hub_policy err-forbidden step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/resource-api/v1/security/internal-reverse/policies"
+  },
+  "response": {
+    "status": 403,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 403,
+      "error": {
+        "message": "You have no permission for this resource"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_from_hub_policy",
+      "case": "err-forbidden",
+      "step": 1,
+      "kind": "error",
+      "provenance": "derived",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"name\": \"mockpack-hub-policy\", \"enabled\": false, \"action\": \"deny\"}"
+      }
+    }
+  },
+  "scenarioName": "create_from_hub_policy--err-forbidden",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

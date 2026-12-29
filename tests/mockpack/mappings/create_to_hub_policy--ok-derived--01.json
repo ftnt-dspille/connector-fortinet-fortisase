@@ -1,0 +1,41 @@
+{
+  "name": "create_to_hub_policy ok-derived step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/resource-api/v1/security/internal/policies"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "primaryKey": "1"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_to_hub_policy",
+      "case": "ok-derived",
+      "step": 1,
+      "kind": "success",
+      "provenance": "derived",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"name\": \"mockpack-hub-policy\", \"enabled\": false, \"action\": \"deny\"}"
+      }
+    }
+  },
+  "scenarioName": "create_to_hub_policy--ok-derived",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

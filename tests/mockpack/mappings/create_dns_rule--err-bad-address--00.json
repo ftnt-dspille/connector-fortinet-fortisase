@@ -1,0 +1,66 @@
+{
+  "name": "create_dns_rule err-bad-address step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/v1/oauth/token/"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "access_token": "REDACTED",
+      "expires_in": 3660,
+      "token_type": "Bearer",
+      "scope": "read write",
+      "refresh_token": "REDACTED",
+      "message": "successfully authenticated",
+      "status": "success"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_dns_rule",
+      "case": "err-bad-address",
+      "step": 0,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"username\":\"user-45eead4f\",\"password\":\"REDACTED\",\"client_id\":\"id-9945bc3cd7d3\",\"grant_type\":\"password\"}"
+      },
+      "case_meta": {
+        "config": {
+          "server": "https://h2c9a0bf7.example.com",
+          "auth_method": "Username/Password",
+          "username": "user-45eead4f",
+          "password": "REDACTED",
+          "client_id": "id-9945bc3cd7d3",
+          "verify_ssl": true
+        },
+        "params": {
+          "primary_dns": "text-7b40a227",
+          "domains": "text-a1ed556f"
+        },
+        "variant": "400",
+        "data_class": "tenant",
+        "note": "",
+        "result": null,
+        "error": {
+          "type": "ConnectorError",
+          "message": "400: {\"code\": 400, \"error\": {\"code\": 51904, \"message\": \"Bad Request: Request body is invalid.\", \"schema_errors\": [\"primaryDns: 'not-an-address' is not a 'ipv4'\", \"primaryDns: 'not-an-address' does not match '^(2[0-2][0-3]|1[0-9]([0-6]|[8-9])|[1-9][0-9]?).(?:(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])(\\\\\\\\.(?!$)|$)){3}$'\"]}}"
+        }
+      }
+    }
+  },
+  "scenarioName": "create_dns_rule--err-bad-address",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

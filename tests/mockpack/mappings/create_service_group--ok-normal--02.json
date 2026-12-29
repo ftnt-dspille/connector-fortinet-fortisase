@@ -1,0 +1,41 @@
+{
+  "name": "create_service_group ok-normal step 2",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/resource-api/v2/security/service-groups"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "primaryKey": "id-20479a8da710"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_service_group",
+      "case": "ok-normal",
+      "step": 2,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"primaryKey\":\"id-20479a8da710\",\"proxy\":false,\"members\":[{\"primaryKey\":\"HTTP\",\"datasource\":\"text-4f542991\"}]}"
+      }
+    }
+  },
+  "scenarioName": "create_service_group--ok-normal",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

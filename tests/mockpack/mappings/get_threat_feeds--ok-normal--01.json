@@ -1,0 +1,234 @@
+{
+  "name": "get_threat_feeds ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/ip-threat-feeds"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "comments": "",
+          "status": "enable",
+          "uri": "text-e69d23ad",
+          "refreshRate": 5,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-e6de3aa04453",
+            "uuid": "fdcf018d-32a3-5e43-934a-420faca76261"
+          },
+          "primaryKey": "id-e6de3aa04453"
+        },
+        {
+          "comments": "",
+          "status": "enable",
+          "uri": "text-a975a485",
+          "refreshRate": 5,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-4cece39705f8",
+            "uuid": "cf34ee8e-a0e6-5d57-ab81-1c5e2eff14c2"
+          },
+          "primaryKey": "id-4cece39705f8"
+        },
+        {
+          "comments": "",
+          "status": "enable",
+          "uri": "text-262be46d",
+          "refreshRate": 5,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-4c8d15d7d326",
+            "uuid": "81891e06-2232-5b96-a466-25534d212eeb"
+          },
+          "primaryKey": "id-4c8d15d7d326"
+        },
+        {
+          "comments": "",
+          "status": "enable",
+          "uri": "text-5e530986",
+          "refreshRate": 5,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-3dfcd82d1792",
+            "uuid": "869fc412-b431-5d60-af20-c2dd10475d46"
+          },
+          "primaryKey": "id-3dfcd82d1792"
+        },
+        {
+          "comments": "",
+          "status": "enable",
+          "uri": "text-2a925e39",
+          "refreshRate": 5,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-6ba5b2573834",
+            "uuid": "f161947f-228d-516b-b911-7f1d05ba3300"
+          },
+          "primaryKey": "id-6ba5b2573834"
+        },
+        {
+          "comments": "",
+          "status": "enable",
+          "uri": "text-390494bd",
+          "refreshRate": 5,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-22269854d1a6",
+            "uuid": "745cfacf-a188-51c0-a228-9779a85d639d"
+          },
+          "primaryKey": "id-22269854d1a6"
+        },
+        {
+          "comments": "",
+          "status": "enable",
+          "uri": "text-24f6042e",
+          "refreshRate": 5,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-4d6e80e738d9",
+            "uuid": "id-463fd8132e5c"
+          },
+          "primaryKey": "id-4d6e80e738d9"
+        },
+        {
+          "comments": "",
+          "status": "enable",
+          "uri": "text-a2f5e202",
+          "refreshRate": 5,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-2f77a9963378",
+            "uuid": "id-7e6f3a637021"
+          },
+          "primaryKey": "id-2f77a9963378"
+        },
+        {
+          "comments": "",
+          "status": "enable",
+          "uri": "text-cf684076",
+          "refreshRate": 5,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-b586b99f9b51",
+            "uuid": "6e657297-08e8-5474-a8be-a5c163110c28"
+          },
+          "primaryKey": "id-b586b99f9b51"
+        },
+        {
+          "comments": "",
+          "status": "enable",
+          "uri": "text-cf328fd9",
+          "refreshRate": 5,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-30ca6670c73f",
+            "uuid": "93de4fd7-d505-562c-803d-4b8417f225be"
+          },
+          "primaryKey": "id-30ca6670c73f"
+        },
+        {
+          "comments": "",
+          "status": "enable",
+          "uri": "text-4c17441f",
+          "refreshRate": 5,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-7d140a485d93",
+            "uuid": "id-9b44fdb45c78"
+          },
+          "primaryKey": "id-7d140a485d93"
+        },
+        {
+          "comments": "text-09bcf961",
+          "status": "enable",
+          "uri": "text-109cbaf1",
+          "refreshRate": 1440,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-49cdb2632b7f",
+            "uuid": "9cde591b-88a9-542e-a509-7b5e24d806a2"
+          },
+          "primaryKey": "id-49cdb2632b7f"
+        },
+        {
+          "comments": "text-1f81d862",
+          "status": "enable",
+          "uri": "text-d2a8c869",
+          "refreshRate": 1440,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-7c72cc178424",
+            "uuid": "86c190de-29e3-5495-9e5b-432dd4d13aec"
+          },
+          "primaryKey": "id-7c72cc178424"
+        },
+        {
+          "comments": "",
+          "status": "enable",
+          "uri": "text-672cce2a",
+          "refreshRate": 1440,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-ea1a95356f60",
+            "uuid": "4935a705-d30f-5330-94bc-2113c2b40ade"
+          },
+          "primaryKey": "id-ea1a95356f60"
+        },
+        {
+          "comments": "",
+          "status": "enable",
+          "uri": "text-1b3a0bcc",
+          "refreshRate": 5,
+          "basicAuthentication": "enable",
+          "username": "user-87579b1e",
+          "password": "REDACTED",
+          "$meta": {
+            "secondaryKey": "id-87729d289300",
+            "uuid": "id-01f7e090273d"
+          },
+          "primaryKey": "id-87729d289300"
+        },
+        {
+          "comments": "",
+          "status": "enable",
+          "uri": "text-9cdc50b0",
+          "refreshRate": 60,
+          "basicAuthentication": "disable",
+          "$meta": {
+            "secondaryKey": "id-7af9e7fe052c",
+            "uuid": "e81cd326-e5c3-5b27-b34b-b4c47aa2ad56"
+          },
+          "primaryKey": "id-7af9e7fe052c"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_threat_feeds",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_threat_feeds--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

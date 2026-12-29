@@ -1,0 +1,718 @@
+{
+  "name": "update_security_profile ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/dns-filter-profiles/id-4586f175b106"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "useFortiguardFilters": "enable",
+          "enableAllLogs": "disable",
+          "enableBotnetBlocking": "enable",
+          "enableSafeSearch": "disable",
+          "allowDnsRequestsOnRatingError": "enable",
+          "dnsTranslationEntries": [],
+          "domainFilters": [],
+          "fortiguardFilters": [
+            {
+              "category": {
+                "primaryKey": "id-778689a75a44",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-bdfa04f440d7",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-3d07b8b231ac",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-90ef969084f2",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-81a4d0ca98dc",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-a88678287342",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-4c74a8cad3f0",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-a04a847a642c",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-d1d0585121bc",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-0468e14cacf1",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-5c00e55db8bb",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-b5e84a342c7d",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-aecaf3e13b5f",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-2ac6de64b221",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-c8d06a245b33",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-2d6517cce748",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-937b65d52cfc",
+                "datasource": "text-de23aa74"
+              },
+              "action": "monitor"
+            },
+            {
+              "category": {
+                "primaryKey": "id-fae954ade1d0",
+                "datasource": "text-de23aa74"
+              },
+              "action": "block"
+            },
+            {
+              "category": {
+                "primaryKey": "id-bdb9074575d9",
+                "datasource": "text-de23aa74"
+              },
+              "action": "block"
+            },
+            {
+              "category": {
+                "primaryKey": "id-3cf49f8f4664",
+                "datasource": "text-de23aa74"
+              },
+              "action": "block"
+            },
+            {
+              "category": {
+                "primaryKey": "id-8755ba566851",
+                "datasource": "text-de23aa74"
+              },
+              "action": "block"
+            },
+            {
+              "category": {
+                "primaryKey": "id-e139f875300f",
+                "datasource": "text-de23aa74"
+              },
+              "action": "block"
+            },
+            {
+              "category": {
+                "primaryKey": "id-b27a2b4d5049",
+                "datasource": "text-de23aa74"
+              },
+              "action": "block"
+            },
+            {
+              "category": {
+                "primaryKey": "id-79cc54d2ac82",
+                "datasource": "text-de23aa74"
+              },
+              "action": "block"
+            },
+            {
+              "category": {
+                "primaryKey": "id-88a52caf9579",
+                "datasource": "text-de23aa74"
+              },
+              "action": "block"
+            },
+            {
+              "category": {
+                "primaryKey": "id-866abeb23ba3",
+                "datasource": "text-de23aa74"
+              },
+              "action": "block"
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-620b3c438958",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-a76805049224",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-a5ddf9b2210c",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-586a73e2a25d",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-4b3df573393e",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-018171bb169c",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-7c32ee38a5f9",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-2e255ccaa698",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-10dfa3cb7cf2",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-fd09b4ebfdd6",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-3e0a1f39b173",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-71d2b2a6c256",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-ba924dccd06d",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-f5d249b5b81e",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-7fd225ee8811",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-8af6252a5230",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-842989486fda",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-cfe0210cd38e",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-7a607a412fd1",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-c9b0c7b9437c",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-db15e1c2acbe",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-2e89dbf39c63",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-f9cfe0541db2",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-af47339c9e73",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-bf943c69fe45",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-0662c6cbd1e3",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-a2b2df62a2d6",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-e006b3fc7746",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-801ac3a52f18",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-1fd85ad0aab6",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-3a7e9df7bc0a",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-d1317e4ed8be",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-b6ce2e17961f",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-cbdc415157f9",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-1020615634f4",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-ef34cf21b615",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-9301345d51f8",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-c0b96530f754",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-a7726912385e",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-0db47cbec4f5",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-c671403fec59",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-477b88e5e6a9",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-75594bfe3db3",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-41ca431c3b26",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-a245d2401af0",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-c66dc8c649df",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-8c6119c78b42",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-2b186453f950",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-b6a944d247aa",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-f0454443fc39",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-063158894915",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-eff60281bd45",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-0c31d62d7179",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-d377825fe773",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-0125e1b1cc0e",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-c888e14e4eda",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-d8134f7cd283",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-0e80277c3c61",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-4334cd6ce356",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-0dae5adc3db4",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-79b4892f17fc",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-7d11cf039956",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-c971ea68e928",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-2cdcff256f86",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-a60de10e2397",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-fcaed1117c65",
+                "datasource": "text-de23aa74"
+              }
+            },
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-1a1f42832262",
+                "datasource": "text-de23aa74"
+              }
+            }
+          ],
+          "domainThreatFeedFilters": [
+            {
+              "action": "allow",
+              "category": {
+                "primaryKey": "id-9411588ed961",
+                "datasource": "text-4b9e0480"
+              }
+            }
+          ],
+          "useForEdgeDevices": "disable",
+          "$meta": {
+            "static": false,
+            "secondaryKey": "id-4586f175b106",
+            "direction": null
+          },
+          "primaryKey": "id-4586f175b106"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "update_security_profile",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "update_security_profile--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

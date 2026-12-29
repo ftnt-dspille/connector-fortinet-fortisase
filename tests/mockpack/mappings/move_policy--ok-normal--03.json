@@ -1,0 +1,4167 @@
+{
+  "name": "move_policy ok-normal step 3",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v1/security/outbound/policies"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "primaryKey": "4480",
+          "name": "text-51adae58",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [
+              {
+                "key": "text-3f831a92",
+                "source": "text-3a17d831"
+              },
+              {
+                "key": "text-2afe5ac2",
+                "source": "text-3a17d831"
+              },
+              {
+                "key": "text-03edd6cb",
+                "source": "text-3a17d831"
+              }
+            ],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": false,
+          "internetServices": [],
+          "implicit": false,
+          "action": "deny",
+          "profileGroup": null,
+          "utmStatus": "disable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "d68b01fe-656a-54a7-b259-41e8a9b3cd17",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": " ",
+          "isStaticObject": true,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "disable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "9327",
+          "name": "text-4a397b3e",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": false,
+          "internetServices": [
+            {
+              "key": "text-418f39a5",
+              "source": "text-0880b007"
+            }
+          ],
+          "implicit": false,
+          "action": "deny",
+          "profileGroup": null,
+          "utmStatus": "disable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "8c709b29-c357-5015-a59e-29840afc76c4",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": true,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "disable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "3285",
+          "name": "text-b6770c9d",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "text-61010455",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": false,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": null,
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "id-17f0779ee162",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "text-6208b522",
+          "comments": "",
+          "isStaticObject": true,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": true,
+          "nat": "enable",
+          "references": 0,
+          "scope": "all-thin-id-db9a1a831928",
+          "$meta": {
+            "hasLegacyLocalClientsSource": true
+          }
+        },
+        {
+          "primaryKey": "6723",
+          "name": "text-513a153d",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "DNS",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-0f59fdc1",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "303cb35e-735e-5d0d-933e-e42775747d07",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "text-6208b522",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": true,
+          "nat": "enable",
+          "references": 0,
+          "scope": "all-thin-id-db9a1a831928",
+          "$meta": {
+            "hasLegacyLocalClientsSource": true
+          }
+        },
+        {
+          "primaryKey": "653",
+          "name": "text-2a0eebeb",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "text-514792f4",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-487173d8",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "9354d1c5-c29d-5175-b922-13559085a856",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "thin-id-db9a1a831928"
+        },
+        {
+          "primaryKey": "761",
+          "name": "text-cff223cd",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "text-a8cb59dd",
+                "source": "text-e4c9f9ae"
+              },
+              {
+                "key": "text-ca2ca2a1",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-3e6fc002",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "3411f574-7ab5-5621-accb-10b5085f6f1e",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "thin-id-db9a1a831928"
+        },
+        {
+          "primaryKey": "844",
+          "name": "text-80eaabad",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [
+              {
+                "key": "text-61e59a1a",
+                "source": "text-22e39151"
+              }
+            ]
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "text-aba7cc22",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-df0498ef",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "deny",
+          "profileGroup": null,
+          "utmStatus": "disable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "391c8adc-7c58-55d8-9e05-a982d194e96d",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "disable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "181",
+          "name": "text-0b23c382",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [
+              {
+                "key": "text-61e59a1a",
+                "source": "text-22e39151"
+              }
+            ]
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "text-902d8ca6",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-d9329ea8",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": false,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-87556e46",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "a96b2dcd-9d2d-5781-ae68-1db7aeea3dcc",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "657",
+          "name": "text-23989cd3",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [
+              {
+                "key": "text-61e59a1a",
+                "source": "text-22e39151"
+              }
+            ]
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-df0498ef",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-ae62d8fa",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "0d39c31a-cb97-55b0-a458-9f62026f0c80",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "1",
+          "name": "text-fa8416ca",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-108bad5f",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-f97f56a4",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "fa57aeb7-1161-5451-b0b5-3f34c5d6426c",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "118",
+          "name": "text-43ef4858",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [
+              {
+                "key": "text-109218ee",
+                "source": "text-22e39151"
+              }
+            ]
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-fe3dc1c8",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-5b408b89",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "f0e84049-e295-56a3-a3dc-ab76e9928839",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "105",
+          "name": "text-86c5d77e",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [
+              {
+                "key": "text-d6d7d005",
+                "source": "text-22e39151"
+              }
+            ]
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-30ee9ad5",
+              "source": "text-0f85db28"
+            },
+            {
+              "key": "text-109974af",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "deny",
+          "profileGroup": null,
+          "utmStatus": "disable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "9914ab5d-c0e1-5f48-9f5e-7dc34f7f8ddf",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "disable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "508",
+          "name": "text-224f0ab4",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-30ee9ad5",
+              "source": "text-0f85db28"
+            },
+            {
+              "key": "text-109974af",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-be23277b",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "6df867cf-50d2-5ae1-9aca-f03ca4e3d741",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "727",
+          "name": "text-1d02b249",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [],
+            "hostGroups": [
+              {
+                "key": "text-1d02b249",
+                "source": "text-03972916"
+              }
+            ],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-02c3265f",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": false,
+          "internetServices": [],
+          "implicit": false,
+          "action": "deny",
+          "profileGroup": null,
+          "utmStatus": "disable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "9fa4dd56-7e25-5aa3-984f-732470221768",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "disable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "440",
+          "name": "text-adc053d7",
+          "enabled": false,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-02c3265f",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-73822dcf",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "5e12535d-b9e9-537f-9ac9-bcb952c04e70",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "630",
+          "name": "text-f68d6688",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-56154672",
+              "source": "text-4873c78c"
+            },
+            {
+              "key": "text-db1924cb",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-421a566b",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "8876541b-4799-5f66-801d-23a03dd0e1b6",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "163",
+          "name": "text-74a57c84",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-d52b879d",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-97d5c69a",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "6ab988b9-4c5f-5f96-84ff-f8ab9775534b",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "538",
+          "name": "text-3b4fb103",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-1da894f1",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-b274eb82",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "bba6539e-9185-5a59-8474-ad35fdf7edbf",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "608",
+          "name": "text-8b017cc1",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "text-aba7cc22",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-1da894f1",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "deny",
+          "profileGroup": null,
+          "utmStatus": "disable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "94c3059d-e3aa-53c2-b6cf-06fc20e4aead",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "disable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "614",
+          "name": "text-187db03d",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "text-902d8ca6",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-1da894f1",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": false,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-1275ec86",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "7dfebfdd-c382-5880-9853-d01540fc5828",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "334",
+          "name": "text-a83b9c74",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-dc117b5a",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-7045410b",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "ff03486d-5a94-54cc-a165-efc0dbeead43",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "709",
+          "name": "text-2b25b7e1",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-8b40d38a",
+              "source": "text-4873c78c"
+            },
+            {
+              "key": "text-357b4524",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-1de6d663",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "7411a0c1-5e24-5969-a93a-be475aaebf75",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "292",
+          "name": "text-c7146f18",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-3e5cc6e0",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [
+            {
+              "key": "text-69e55ec3",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-f28d3274",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "4dc8265e-aae6-5e8a-ac0f-99f1be032014",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "172",
+          "name": "text-94093d05",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-8e5adc7b",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-9b1c8b3f",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "id-309346997e81",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "382",
+          "name": "text-28c56bf8",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-135f143c",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-9b1c8b3f",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "id-ea14fc7f4138",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "199",
+          "name": "text-8bb985ab",
+          "enabled": false,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [
+              {
+                "key": "text-7c310530",
+                "source": "text-22e39151"
+              }
+            ]
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-fe3dc1c8",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "deny",
+          "profileGroup": null,
+          "utmStatus": "disable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "d6c7420e-c0de-53f2-b924-4d954c56fa4e",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "disable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "26",
+          "name": "text-63578a53",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "text-67a7619f",
+                "source": "text-e4c9f9ae"
+              },
+              {
+                "key": "text-902d8ca6",
+                "source": "text-e4c9f9ae"
+              },
+              {
+                "key": "text-673ee2cc",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-27e3f21d",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [
+            {
+              "key": "text-397b798e",
+              "source": "text-0f85db28"
+            },
+            {
+              "key": "text-e99218eb",
+              "source": "text-0f85db28"
+            },
+            {
+              "key": "text-2ef60c56",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": false,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-e03e50a2",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "id-7e6a679ee02e",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "593",
+          "name": "text-1e95c533",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-ba607ab7",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "75ea6be7-5e31-5dad-841e-b8a3966599da",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": true,
+          "nat": "enable",
+          "references": 0,
+          "scope": "all-thin-id-db9a1a831928",
+          "$meta": {
+            "hasLegacyLocalClientsSource": true
+          }
+        },
+        {
+          "primaryKey": "74",
+          "name": "text-5cc85136",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [
+              {
+                "key": "text-d6d7d005",
+                "source": "text-22e39151"
+              }
+            ]
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-397b798e",
+              "source": "text-0f85db28"
+            },
+            {
+              "key": "text-e99218eb",
+              "source": "text-0f85db28"
+            },
+            {
+              "key": "text-998ea655",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "deny",
+          "profileGroup": null,
+          "utmStatus": "disable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "812bef51-57e6-5f8a-a15c-69d6cb2bce8a",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "disable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "40",
+          "name": "text-9f65079f",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [
+              {
+                "key": "text-109218ee",
+                "source": "text-22e39151"
+              }
+            ]
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-397b798e",
+              "source": "text-0f85db28"
+            },
+            {
+              "key": "text-e99218eb",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-5b408b89",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "ec843637-ca16-51c5-ad61-01829dc0196c",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "151",
+          "name": "text-220ddfe3",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "text-51936fbe",
+                "source": "text-e4c9f9ae"
+              },
+              {
+                "key": "text-fd27750c",
+                "source": "text-e4c9f9ae"
+              },
+              {
+                "key": "text-28d48f61",
+                "source": "text-e4c9f9ae"
+              },
+              {
+                "key": "text-44f58e22",
+                "source": "text-e4c9f9ae"
+              },
+              {
+                "key": "text-ac8bcbfd",
+                "source": "text-e4c9f9ae"
+              },
+              {
+                "key": "text-346ec44b",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-32052d08",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "id-91315edd007b",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": true,
+          "nat": "enable",
+          "references": 0,
+          "scope": "thin-id-db9a1a831928"
+        },
+        {
+          "primaryKey": "913",
+          "name": "text-8209b930",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-e99218eb",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-5b408b89",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "16d4d1d8-cd2e-57e1-93cd-c035662c6f17",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "163",
+          "name": "text-9cdb0c7b",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [
+              {
+                "key": "text-109218ee",
+                "source": "text-22e39151"
+              }
+            ]
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-998ea655",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-e7d4d333",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "385c6996-4386-51be-8dd4-493fcfeca299",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "2",
+          "name": "text-25614b70",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-152484d4",
+              "source": "text-4873c78c"
+            },
+            {
+              "key": "text-9f042de3",
+              "source": "text-4873c78c"
+            },
+            {
+              "key": "text-27e3f21d",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [
+            {
+              "key": "text-2ef60c56",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-fd1ff849",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "0bc7a11b-7b8c-55eb-8538-600b945c0953",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "text-9b0e2c58",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "890",
+          "name": "text-4696a6d8",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-49da6077",
+              "source": "text-0f85db28"
+            },
+            {
+              "key": "text-ec96ff47",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": false,
+          "internetServices": [
+            {
+              "key": "text-c7fbd563",
+              "source": "text-0880b007"
+            },
+            {
+              "key": "text-1d7f6ec3",
+              "source": "text-0880b007"
+            },
+            {
+              "key": "text-0184c591",
+              "source": "text-0880b007"
+            },
+            {
+              "key": "text-1911b97e",
+              "source": "text-0880b007"
+            }
+          ],
+          "implicit": false,
+          "action": "deny",
+          "profileGroup": null,
+          "utmStatus": "disable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "id-bc45852e4717",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "text-89ee6f4f",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "disable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "737",
+          "name": "text-25a7c67e",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "text-67a7619f",
+                "source": "text-e4c9f9ae"
+              },
+              {
+                "key": "text-902d8ca6",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-49da6077",
+              "source": "text-0f85db28"
+            },
+            {
+              "key": "text-ec96ff47",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": false,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-5b408b89",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "c815eab5-2fdf-5bca-9a96-f6048f8e0ea6",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "text-89ee6f4f",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "90",
+          "name": "text-0b2ac2fc",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-49da6077",
+              "source": "text-0f85db28"
+            },
+            {
+              "key": "text-ec96ff47",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-5b408b89",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "3d74dadd-d509-547a-9298-f4c44ae02096",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "text-89ee6f4f",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "744",
+          "name": "text-27c8cd34",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-49da6077",
+              "source": "text-0f85db28"
+            },
+            {
+              "key": "text-ec96ff47",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "deny",
+          "profileGroup": null,
+          "utmStatus": "disable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "89fb055e-bd1c-5315-9401-619ab6571db3",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "text-89ee6f4f",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "disable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "406",
+          "name": "text-6a2b0fe1",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-4258e5ca",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-7e5f9deb",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "9049664c-d21b-54f6-801d-bb836b0f1f6c",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "7",
+          "name": "text-cb6df090",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [
+              {
+                "key": "text-109218ee",
+                "source": "text-22e39151"
+              }
+            ]
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-397b798e",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-5b408b89",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "id-3d55cb65486a",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "569",
+          "name": "text-e807dd31",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-ead2e792",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "default",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "541b152d-25fb-51a4-a2f0-6f9149e9d305",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "616",
+          "name": "text-a6cac127",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [
+              {
+                "key": "text-15bb4d6e",
+                "source": "text-22e39151"
+              }
+            ]
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-31c1de83",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-0368c8af",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "ac548e1d-082e-547e-b8d3-a47443673690",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        },
+        {
+          "primaryKey": "505",
+          "name": "text-38f0f176",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "text-a734cacf",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-14621b86",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "04b86f67-fc91-54c7-9670-c50da8463707",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "thin-id-db9a1a831928"
+        },
+        {
+          "primaryKey": "611",
+          "name": "text-05147b44",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [
+            {
+              "key": "text-05147b44",
+              "source": "text-0f85db28"
+            }
+          ],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-05147b44",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "21ad7135-5031-52ac-ad16-0c9d2ccc8499",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "591",
+          "name": "text-17750c0b",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [
+              {
+                "key": "text-e47e3918",
+                "source": "text-03972916"
+              }
+            ],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-05147b44",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "ef22e856-1f2d-5604-9d8e-91784d0a4207",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "thin-id-db9a1a831928"
+        },
+        {
+          "primaryKey": "291",
+          "name": "text-b5a6bcd4",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [
+              {
+                "key": "text-fe6a6ec3",
+                "source": "text-22e39151"
+              }
+            ]
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-abfe9b89",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-4e475c27",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "e36c70a5-3ea9-580d-a0f9-da3af69524f0",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "154",
+          "name": "text-35751ecb",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-38d717bc",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-44975f39",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "2df4426a-d85e-5ad5-86f2-fc5e0644f653",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "340",
+          "name": "text-7d86a8e3",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-abfe9b89",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-7d86a8e3",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "9c861f89-3f04-5046-a00f-2492f9ae1cd0",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "text-6208b522",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "all"
+        },
+        {
+          "primaryKey": "253",
+          "name": "text-d59ac607",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [
+              {
+                "key": "text-5f755688",
+                "source": "text-e4c9f9ae"
+              },
+              {
+                "key": "text-b0d22b6c",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": []
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "all",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": true,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "default",
+            "source": "text-93d6e6a2"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "fc1834a8-0fdd-5b20-b3fe-580aa645290f",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": true,
+          "nat": "enable",
+          "references": 0,
+          "scope": "thin-id-db9a1a831928"
+        },
+        {
+          "primaryKey": "655",
+          "name": "text-5cf8966a",
+          "enabled": true,
+          "sourceInterface": [
+            {
+              "key": "text-7efd4dc4",
+              "source": "text-e4571b18"
+            }
+          ],
+          "destinationInterface": [
+            {
+              "key": "text-3e8efb9b",
+              "source": "text-e4571b18"
+            }
+          ],
+          "source": {
+            "hosts": [],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [
+              {
+                "key": "text-7e96579e",
+                "source": "text-22e39151"
+              }
+            ]
+          },
+          "destination": {
+            "hosts": [
+              {
+                "key": "text-61dbc4fb",
+                "source": "text-e4c9f9ae"
+              }
+            ],
+            "hostGroups": [],
+            "externalThreatFeeds": [],
+            "ztnaTags": [],
+            "urlCategories": []
+          },
+          "services": [
+            {
+              "key": "ALL",
+              "source": "text-4f542991"
+            }
+          ],
+          "serviceGroups": [],
+          "schedule": {
+            "key": "always",
+            "source": "text-15c9c282"
+          },
+          "users": [
+            {
+              "key": "text-ac9f813d",
+              "source": "text-4873c78c"
+            }
+          ],
+          "userGroups": [],
+          "fssoUserGroups": [],
+          "includeAllInternetTraffic": false,
+          "internetServices": [],
+          "implicit": false,
+          "action": "accept",
+          "profileGroup": {
+            "key": "text-1e2e3c2e",
+            "source": "text-15a18a2c"
+          },
+          "utmStatus": "enable",
+          "usageStats": {
+            "hitCount": 0,
+            "packetCount": 0,
+            "bytes": 0
+          },
+          "uuid": "96c38bee-d5da-5386-adda-a66d17f4c3d8",
+          "policyType": "text-a1d5f67f",
+          "logTraffic": "all",
+          "comments": "",
+          "isStaticObject": false,
+          "direction": "text-57f00acd",
+          "captivePortalExempt": false,
+          "nat": "enable",
+          "references": 0,
+          "scope": "vpn-user"
+        }
+      ],
+      "revision": "text-a4dced13"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "move_policy",
+      "case": "ok-normal",
+      "step": 3,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "move_policy--ok-normal",
+  "requiredScenarioState": "step-3",
+  "newScenarioState": "step-4"
+}

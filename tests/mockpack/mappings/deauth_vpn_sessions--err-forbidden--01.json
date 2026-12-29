@@ -1,0 +1,41 @@
+{
+  "name": "deauth_vpn_sessions err-forbidden step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/monitor-api/v1/user/vpn/sessions/deauth"
+  },
+  "response": {
+    "status": 403,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 403,
+      "error": {
+        "message": "You have no permission for this resource"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "deauth_vpn_sessions",
+      "case": "err-forbidden",
+      "step": 1,
+      "kind": "error",
+      "provenance": "derived",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"usernames\": [\"analyst@example.com\"]}"
+      }
+    }
+  },
+  "scenarioName": "deauth_vpn_sessions--err-forbidden",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

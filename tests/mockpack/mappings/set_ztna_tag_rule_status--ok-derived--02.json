@@ -1,0 +1,42 @@
+{
+  "name": "set_ztna_tag_rule_status ok-derived step 2",
+  "priority": 5,
+  "request": {
+    "method": "PUT",
+    "urlPath": "/resource-api/v2/endpoint/ztna-tag-rules/mockpack-tag-rule"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "primaryKey": "mockpack-tag-rule"
+      },
+      "previous_status": "enable"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "set_ztna_tag_rule_status",
+      "case": "ok-derived",
+      "step": 2,
+      "kind": "success",
+      "provenance": "derived",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"primaryKey\": \"mockpack-tag-rule\", \"status\": \"disable\", \"tag\": {\"primaryKey\": \"mockpack-tag\", \"datasource\": \"endpoint/ztna-tags\"}}"
+      }
+    }
+  },
+  "scenarioName": "set_ztna_tag_rule_status--ok-derived",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

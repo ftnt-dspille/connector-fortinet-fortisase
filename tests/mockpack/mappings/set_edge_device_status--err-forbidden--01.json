@@ -1,0 +1,41 @@
+{
+  "name": "set_edge_device_status err-forbidden step 1",
+  "priority": 5,
+  "request": {
+    "method": "PUT",
+    "urlPath": "/resource-api/v2/infra/fortigates/FGT0000000000001"
+  },
+  "response": {
+    "status": 403,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 403,
+      "error": {
+        "message": "You have no permission for this resource"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "set_edge_device_status",
+      "case": "err-forbidden",
+      "step": 1,
+      "kind": "error",
+      "provenance": "derived",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"status\": \"authorized\"}"
+      }
+    }
+  },
+  "scenarioName": "set_edge_device_status--err-forbidden",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

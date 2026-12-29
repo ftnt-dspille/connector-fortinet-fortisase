@@ -1,0 +1,41 @@
+{
+  "name": "get_endpoints err-forbidden step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/monitor-api/v1/endpoints/details"
+  },
+  "response": {
+    "status": 403,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 403,
+      "error": {
+        "message": "You have no permission for this resource"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_endpoints",
+      "case": "err-forbidden",
+      "step": 1,
+      "kind": "error",
+      "provenance": "derived",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_endpoints--err-forbidden",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

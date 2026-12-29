@@ -1,0 +1,42 @@
+{
+  "name": "create_host_group err-duplicate step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/resource-api/v2/network/host-groups"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 400,
+      "error": {
+        "code": 51902,
+        "message": "A duplicate entry with primary key 'id-eb15e73ca216' already exists."
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_host_group",
+      "case": "err-duplicate",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"primaryKey\":\"id-eb15e73ca216\",\"members\":[{\"primaryKey\":\"id-999d92622688\",\"datasource\":\"text-a5f8cb2b\"}]}"
+      }
+    }
+  },
+  "scenarioName": "create_host_group--err-duplicate",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

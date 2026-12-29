@@ -1,0 +1,2178 @@
+{
+  "name": "create_service_group err-duplicate step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/services"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 1180
+              }
+            },
+            {
+              "destination": {
+                "low": 11443
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-dc01b51bfa08"
+          },
+          "primaryKey": "id-dc01b51bfa08"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "File Access",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 9152,
+                "high": 7009
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 9152,
+                "high": 7009
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-83d604dc92a6"
+          },
+          "primaryKey": "id-83d604dc92a6"
+        },
+        {
+          "protocol": "IP",
+          "category": "Tunneling",
+          "proxy": false,
+          "protocolNumber": 51,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-e3d3f2bede79"
+          },
+          "primaryKey": "id-e3d3f2bede79"
+        },
+        {
+          "protocol": "IP",
+          "category": "General",
+          "proxy": false,
+          "protocolNumber": 0,
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "ALL"
+          },
+          "primaryKey": "ALL"
+        },
+        {
+          "protocol": "ICMP",
+          "category": "General",
+          "proxy": false,
+          "icmpType": null,
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-918da5656bb3"
+          },
+          "primaryKey": "id-918da5656bb3"
+        },
+        {
+          "protocol": "ICMP6",
+          "category": "General",
+          "proxy": false,
+          "icmpType": null,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-f32f02dec4b1"
+          },
+          "primaryKey": "id-f32f02dec4b1"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "General",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 1,
+                "high": 65535
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": true,
+            "secondaryKey": "id-b6e3cbb168a5"
+          },
+          "primaryKey": "id-b6e3cbb168a5"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "General",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 1,
+                "high": 65535
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-9638361892ad"
+          },
+          "primaryKey": "id-9638361892ad"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 5190,
+                "high": 5194
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-eeb0fe7daf07"
+          },
+          "primaryKey": "id-eeb0fe7daf07"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Network Services",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 179
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-f89591738dfb"
+          },
+          "primaryKey": "id-f89591738dfb"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-203a81f874b3",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 5246
+              }
+            },
+            {
+              "destination": {
+                "low": 5247
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-a0a67efe087b"
+          },
+          "primaryKey": "id-a0a67efe087b"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 2401
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 2401
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-ab1ceec3656d"
+          },
+          "primaryKey": "id-ab1ceec3656d"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-7d11cf039956",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 135
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 135
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-ff9d3192b7ed"
+          },
+          "primaryKey": "id-ff9d3192b7ed"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Network Services",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 67,
+                "high": 68
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-c41029cbdc42"
+          },
+          "primaryKey": "id-c41029cbdc42"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Network Services",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 546
+              }
+            },
+            {
+              "destination": {
+                "low": 547
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-fe9fe094681f"
+          },
+          "primaryKey": "id-fe9fe094681f"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Network Services",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 53
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 53
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "DNS"
+          },
+          "primaryKey": "DNS"
+        },
+        {
+          "protocol": "IP",
+          "category": "Tunneling",
+          "proxy": false,
+          "protocolNumber": 50,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-76cc7879777c"
+          },
+          "primaryKey": "id-76cc7879777c"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 79
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-4efea0290a11"
+          },
+          "primaryKey": "id-4efea0290a11"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "File Access",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 21
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": true,
+            "secondaryKey": "id-abc981e1b399"
+          },
+          "primaryKey": "id-abc981e1b399"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "File Access",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 21
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": true,
+            "secondaryKey": "id-aff03ecef13a"
+          },
+          "primaryKey": "id-aff03ecef13a"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "File Access",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 21
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": true,
+            "secondaryKey": "id-5db3d5ab83a5"
+          },
+          "primaryKey": "id-5db3d5ab83a5"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 70
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-3c9ccf54600f"
+          },
+          "primaryKey": "id-3c9ccf54600f"
+        },
+        {
+          "protocol": "IP",
+          "category": "Tunneling",
+          "proxy": false,
+          "protocolNumber": 47,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-7484fdd9ccf0"
+          },
+          "primaryKey": "id-7484fdd9ccf0"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "VoIP, Messaging & Other Applications",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 1720
+              }
+            },
+            {
+              "destination": {
+                "low": 1503
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 1719
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-8b96793efb28"
+          },
+          "primaryKey": "id-8b96793efb28"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-203a81f874b3",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 80
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "HTTP"
+          },
+          "primaryKey": "HTTP"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-203a81f874b3",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 443
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "HTTPS"
+          },
+          "primaryKey": "HTTPS"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Tunneling",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 500
+              }
+            },
+            {
+              "destination": {
+                "low": 4500
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-52157126f601"
+          },
+          "primaryKey": "id-52157126f601"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Email",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 143
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-38d292c75164"
+          },
+          "primaryKey": "id-38d292c75164"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Email",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 993
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-0da8b8d3dd92"
+          },
+          "primaryKey": "id-0da8b8d3dd92"
+        },
+        {
+          "protocol": "ICMP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "icmpType": 17,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-2f3beacab02f"
+          },
+          "primaryKey": "id-2f3beacab02f"
+        },
+        {
+          "protocol": "ICMP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "icmpType": 15,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-d37324c05229"
+          },
+          "primaryKey": "id-d37324c05229"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "VoIP, Messaging & Other Applications",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 6660,
+                "high": 6669
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-859193f6f395"
+          },
+          "primaryKey": "id-859193f6f395"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 389
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-a8e5b2496cfb"
+          },
+          "primaryKey": "id-a8e5b2496cfb"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Authentication",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 88
+              }
+            },
+            {
+              "destination": {
+                "low": 464
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 88
+              }
+            },
+            {
+              "destination": {
+                "low": 464
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-a75eed507d55"
+          },
+          "primaryKey": "id-a75eed507d55"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Tunneling",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 1701
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 1701
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-3cf7f2b0ea9f"
+          },
+          "primaryKey": "id-3cf7f2b0ea9f"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Authentication",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 389
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "LDAP"
+          },
+          "primaryKey": "LDAP"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Authentication",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 636
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-cb1660d34c28"
+          },
+          "primaryKey": "id-cb1660d34c28"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Authentication",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 389
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-ac4cc8b4e857"
+          },
+          "primaryKey": "id-ac4cc8b4e857"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "VoIP, Messaging & Other Applications",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 2428
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 2427
+              }
+            },
+            {
+              "destination": {
+                "low": 2727
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-0355f4e15f63"
+          },
+          "primaryKey": "id-0355f4e15f63"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 1755
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 1024,
+                "high": 5000
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-fba958d760fe"
+          },
+          "primaryKey": "id-fba958d760fe"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "VoIP, Messaging & Other Applications",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 1433
+              }
+            },
+            {
+              "destination": {
+                "low": 1434
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-2b2bdb7c2018"
+          },
+          "primaryKey": "id-2b2bdb7c2018"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "VoIP, Messaging & Other Applications",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 3306
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-5e7f4fba0341"
+          },
+          "primaryKey": "id-5e7f4fba0341"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 4500
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-c978771cdca2"
+          },
+          "primaryKey": "id-c978771cdca2"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "File Access",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 111
+              }
+            },
+            {
+              "destination": {
+                "low": 2049
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 111
+              }
+            },
+            {
+              "destination": {
+                "low": 2049
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-7579e60f98af"
+          },
+          "primaryKey": "id-7579e60f98af"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 119
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-561ae9a75657"
+          },
+          "primaryKey": "id-561ae9a75657"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 0
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "NONE"
+          },
+          "primaryKey": "NONE"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Network Services",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 123
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 123
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-4e4e17fb024a"
+          },
+          "primaryKey": "id-4e4e17fb024a"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 1720
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-d3647f8b4868"
+          },
+          "primaryKey": "id-d3647f8b4868"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-7d11cf039956",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 111
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 111
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-03945861eb02"
+          },
+          "primaryKey": "id-03945861eb02"
+        },
+        {
+          "protocol": "IP",
+          "category": "Network Services",
+          "proxy": false,
+          "protocolNumber": 89,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-757c0c56cd6d"
+          },
+          "primaryKey": "id-757c0c56cd6d"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-7d11cf039956",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 5631
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 5632
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-0b8d03ef8474"
+          },
+          "primaryKey": "id-0b8d03ef8474"
+        },
+        {
+          "protocol": "ICMP",
+          "category": "Network Services",
+          "proxy": false,
+          "icmpType": 8,
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "PING"
+          },
+          "primaryKey": "PING"
+        },
+        {
+          "protocol": "ICMP6",
+          "category": "Uncategorized",
+          "proxy": false,
+          "icmpType": 128,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-85786d35db1b"
+          },
+          "primaryKey": "id-85786d35db1b"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Email",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 110
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-045d5244bfa9"
+          },
+          "primaryKey": "id-045d5244bfa9"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Email",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 995
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-a63265003daf"
+          },
+          "primaryKey": "id-a63265003daf"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Tunneling",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 1723
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-2c4a6009453c"
+          },
+          "primaryKey": "id-2c4a6009453c"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 26000
+              }
+            },
+            {
+              "destination": {
+                "low": 27000
+              }
+            },
+            {
+              "destination": {
+                "low": 27910
+              }
+            },
+            {
+              "destination": {
+                "low": 27960
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-4147ec1e8038"
+          },
+          "primaryKey": "id-4147ec1e8038"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-203a81f874b3",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 80
+              }
+            },
+            {
+              "destination": {
+                "low": 443
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-2912d851f9cc"
+          },
+          "primaryKey": "id-2912d851f9cc"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Authentication",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 1812
+              }
+            },
+            {
+              "destination": {
+                "low": 1813
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-77c6ad66aa95"
+          },
+          "primaryKey": "id-77c6ad66aa95"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 1645
+              }
+            },
+            {
+              "destination": {
+                "low": 1646
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-280b6c026258"
+          },
+          "primaryKey": "id-280b6c026258"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 7070
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-10ca2953390f"
+          },
+          "primaryKey": "id-10ca2953390f"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-7d11cf039956",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 3389
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-6cecd159b190"
+          },
+          "primaryKey": "id-6cecd159b190"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 512
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-5808cc5edcd9"
+          },
+          "primaryKey": "id-5808cc5edcd9"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Network Services",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 520
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-6a64748f9ded"
+          },
+          "primaryKey": "id-6a64748f9ded"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "source": {
+                "low": 512,
+                "high": 1023
+              },
+              "destination": {
+                "low": 513
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-ac957faa7f6e"
+          },
+          "primaryKey": "id-ac957faa7f6e"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "source": {
+                "low": 512,
+                "high": 1023
+              },
+              "destination": {
+                "low": 514
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-900bd61b560b"
+          },
+          "primaryKey": "id-900bd61b560b"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "VoIP, Messaging & Other Applications",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 554
+              }
+            },
+            {
+              "destination": {
+                "low": 7070
+              }
+            },
+            {
+              "destination": {
+                "low": 8554
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 554
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-f0f002521363"
+          },
+          "primaryKey": "id-f0f002521363"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "VoIP, Messaging & Other Applications",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 53
+              }
+            },
+            {
+              "destination": {
+                "low": 443
+              }
+            },
+            {
+              "destination": {
+                "low": 123
+              }
+            },
+            {
+              "destination": {
+                "low": 8557
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-a22a9e0e1014"
+          },
+          "primaryKey": "id-a22a9e0e1014"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "File Access",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 139
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-9bcec1b3a8d5"
+          },
+          "primaryKey": "id-9bcec1b3a8d5"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "VoIP, Messaging & Other Applications",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 2000
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-9fe02fd58880"
+          },
+          "primaryKey": "id-9fe02fd58880"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "VoIP, Messaging & Other Applications",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 5060
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 5060
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-7d0378a1a248"
+          },
+          "primaryKey": "id-7d0378a1a248"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "VoIP, Messaging & Other Applications",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 1863
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-db40345cb0da"
+          },
+          "primaryKey": "id-db40345cb0da"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "File Access",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 445
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-7b8c8baf84f1"
+          },
+          "primaryKey": "id-7b8c8baf84f1"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Email",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 25
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "SMTP"
+          },
+          "primaryKey": "SMTP"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Email",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 465
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-bb40a1e909c7"
+          },
+          "primaryKey": "id-bb40a1e909c7"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Network Services",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 161,
+                "high": 162
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 161,
+                "high": 162
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-e9ceee015a51"
+          },
+          "primaryKey": "id-e9ceee015a51"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Tunneling",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 1080
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 1080
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-e47b4f1ec04d"
+          },
+          "primaryKey": "id-e47b4f1ec04d"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Tunneling",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 3128
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-6c1c8e86382a"
+          },
+          "primaryKey": "id-6c1c8e86382a"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-7d11cf039956",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 22
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "SSH"
+          },
+          "primaryKey": "SSH"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-203a81f874b3",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 443
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 443
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-f35d67ff4b4c"
+          },
+          "primaryKey": "id-f35d67ff4b4c"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-203a81f874b3",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 445
+              }
+            },
+            {
+              "destination": {
+                "low": 9443
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-1e93800d0ac0"
+          },
+          "primaryKey": "id-1e93800d0ac0"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Network Services",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 514
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-4441f693259a"
+          },
+          "primaryKey": "id-4441f693259a"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 517,
+                "high": 518
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-b5656204c8e4"
+          },
+          "primaryKey": "id-b5656204c8e4"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 8443
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-de083419e80c"
+          },
+          "primaryKey": "id-de083419e80c"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Network Services",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 49155,
+                "high": 49160
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-54b3988222ed"
+          },
+          "primaryKey": "id-54b3988222ed"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 8001
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-2c5feb4e3cf6"
+          },
+          "primaryKey": "id-2c5feb4e3cf6"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-7d11cf039956",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 23
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-3ea7f85c71d4"
+          },
+          "primaryKey": "id-3ea7f85c71d4"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "File Access",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 69
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-24c2f4581fa4"
+          },
+          "primaryKey": "id-24c2f4581fa4"
+        },
+        {
+          "protocol": "ICMP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "icmpType": 13,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-2ddbbdc0d427"
+          },
+          "primaryKey": "id-2ddbbdc0d427"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Network Services",
+          "proxy": false,
+          "tcpPortrange": [],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 33434,
+                "high": 33535
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-e569e3ddb926"
+          },
+          "primaryKey": "id-e569e3ddb926"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 540
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-9ebd559ec50a"
+          },
+          "primaryKey": "id-9ebd559ec50a"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 9152,
+                "high": 7010
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-e41140b7720a"
+          },
+          "primaryKey": "id-e41140b7720a"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-7d11cf039956",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 5900
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-24332daa4de5"
+          },
+          "primaryKey": "id-24332daa4de5"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 210
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-ff86b06123df"
+          },
+          "primaryKey": "id-ff86b06123df"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 1494
+              }
+            },
+            {
+              "destination": {
+                "low": 2598
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-c0c6dbba8fad"
+          },
+          "primaryKey": "id-c0c6dbba8fad"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-7d11cf039956",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 1512
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 1512
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-4dbbe7cb05c3"
+          },
+          "primaryKey": "id-4dbbe7cb05c3"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "id-7d11cf039956",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 6000,
+                "high": 6063
+              }
+            }
+          ],
+          "udpPortrange": [],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-48370a476b9b"
+          },
+          "primaryKey": "id-48370a476b9b"
+        },
+        {
+          "protocol": "TCP/UDP/SCTP",
+          "category": "Uncategorized",
+          "proxy": false,
+          "tcpPortrange": [
+            {
+              "destination": {
+                "low": 7831
+              }
+            }
+          ],
+          "udpPortrange": [
+            {
+              "destination": {
+                "low": 7831
+              }
+            }
+          ],
+          "sctpPortrange": [],
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-5223e48b6694"
+          },
+          "primaryKey": "id-5223e48b6694"
+        },
+        {
+          "protocol": "ALL",
+          "category": "Web Proxy",
+          "proxy": true,
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "id-08456edcc45d"
+          },
+          "primaryKey": "id-08456edcc45d"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_service_group",
+      "case": "err-duplicate",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "create_service_group--err-duplicate",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

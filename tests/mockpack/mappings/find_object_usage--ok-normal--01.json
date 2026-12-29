@@ -1,0 +1,2784 @@
+{
+  "name": "find_object_usage ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/outbound-policies"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "primaryKey": "id-789fdbd876a4",
+          "enabled": true,
+          "scope": "all",
+          "users": [],
+          "destinations": [
+            {
+              "primaryKey": "id-4c8d15d7d326",
+              "datasource": "text-7292d7f6"
+            },
+            {
+              "primaryKey": "id-4cece39705f8",
+              "datasource": "text-7292d7f6"
+            },
+            {
+              "primaryKey": "id-e6de3aa04453",
+              "datasource": "text-7292d7f6"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "deny",
+          "logTraffic": "all",
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": " ",
+          "$meta": {
+            "inUse": false,
+            "static": true,
+            "secondaryKey": "4480",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "d68b01fe-656a-54a7-b259-41e8a9b3cd17",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-b165bc413919",
+          "enabled": true,
+          "scope": "all",
+          "users": [],
+          "destinations": [
+            {
+              "primaryKey": "id-f41ee2998e44",
+              "datasource": "text-1d75eec9"
+            }
+          ],
+          "services": [],
+          "action": "deny",
+          "logTraffic": "all",
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": true,
+            "secondaryKey": "9327",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "8c709b29-c357-5015-a59e-29840afc76c4",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-35936b4ada69",
+          "enabled": true,
+          "scope": "thin-id-db9a1a831928",
+          "users": [],
+          "destinations": [
+            {
+              "primaryKey": "id-f581d99bbd35",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "text-6208b522",
+          "sources": [],
+          "captivePortalExempt": true,
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": true,
+            "secondaryKey": "3285",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "id-17f0779ee162",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": true
+          }
+        },
+        {
+          "primaryKey": "id-5471779e482e",
+          "enabled": true,
+          "scope": "thin-id-db9a1a831928",
+          "users": [],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "DNS",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "text-6208b522",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-16b208fa4a2e",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "captivePortalExempt": true,
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "6723",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "303cb35e-735e-5d0d-933e-e42775747d07",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": true
+          }
+        },
+        {
+          "primaryKey": "id-fc7c380f138e",
+          "enabled": true,
+          "scope": "specify",
+          "users": [],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-14c618a63661",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-c00d74bfae52",
+              "datasource": "text-69c33bff"
+            }
+          ],
+          "captivePortalExempt": false,
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "653",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "9354d1c5-c29d-5175-b922-13559085a856",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-b97af2ba829a",
+          "enabled": true,
+          "scope": "specify",
+          "users": [],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-82def4a6dc1b",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-4d3d89ebe72b",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-a2824276d6f4",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "captivePortalExempt": false,
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "761",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "3411f574-7ab5-5621-accb-10b5085f6f1e",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-f744c39c4c6b",
+          "enabled": true,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-36c33cae4c7d",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "id-2912d851f9cc",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "deny",
+          "logTraffic": "all",
+          "sources": [
+            {
+              "primaryKey": "id-d288b8f3dc25",
+              "datasource": "text-b4145ebe"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "844",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "391c8adc-7c58-55d8-9e05-a982d194e96d",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-b5d56f2c60f0",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-80ba40cc8c5f",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "id-ec3a30103c43",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-e81e35c398bd",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-d288b8f3dc25",
+              "datasource": "text-b4145ebe"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "181",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "a96b2dcd-9d2d-5781-ae68-1db7aeea3dcc",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-d0faf00766cf",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-36c33cae4c7d",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-e81e35c398bd",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": true
+          },
+          "sources": [
+            {
+              "primaryKey": "id-d288b8f3dc25",
+              "datasource": "text-b4145ebe"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "657",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "0d39c31a-cb97-55b0-a458-9f62026f0c80",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-9c162771cb7d",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-42a1ee4819df",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-5619baa59e56",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "1",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "fa57aeb7-1161-5451-b0b5-3f34c5d6426c",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-5c4160989574",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-1ce672a2f8b3",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-ae21f337490a",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-0620ac195c49",
+              "datasource": "text-b4145ebe"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "118",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "f0e84049-e295-56a3-a3dc-ab76e9928839",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-a420e154100d",
+          "enabled": true,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-fdf2f5120097",
+              "datasource": "text-4beade0a"
+            },
+            {
+              "primaryKey": "id-84d22b7478fb",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "deny",
+          "logTraffic": "all",
+          "sources": [
+            {
+              "primaryKey": "id-dfef18a6ff0a",
+              "datasource": "text-b4145ebe"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "105",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "9914ab5d-c0e1-5f48-9f5e-7dc34f7f8ddf",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-9c92e8a7af08",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-fdf2f5120097",
+              "datasource": "text-4beade0a"
+            },
+            {
+              "primaryKey": "id-84d22b7478fb",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-2c7cae99a290",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "508",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "6df867cf-50d2-5ae1-9aca-f03ca4e3d741",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-505bab3f9834",
+          "enabled": true,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-f085b73f0b30",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "id-505bab3f9834",
+              "datasource": "text-48cfc3ee"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "deny",
+          "logTraffic": "all",
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "727",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "9fa4dd56-7e25-5aa3-984f-732470221768",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-0b69d40f8025",
+          "enabled": false,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-f085b73f0b30",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-3c2609e536bf",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "440",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "5e12535d-b9e9-537f-9ac9-bcb952c04e70",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-40087ffc4f6f",
+          "enabled": true,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-d9038840a19c",
+              "datasource": "text-f1580e6f"
+            },
+            {
+              "primaryKey": "id-9b1b3cb4c97e",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-8e250ce21b08",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "630",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "8876541b-4799-5f66-801d-23a03dd0e1b6",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-c48c088d54df",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-85f616285c36",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-e4624ac110be",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "163",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "6ab988b9-4c5f-5f96-84ff-f8ab9775534b",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-3f65c2c084bb",
+          "enabled": true,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-58106babfeb8",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-cb68869e8845",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "538",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "bba6539e-9185-5a59-8474-ad35fdf7edbf",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-998735dc0830",
+          "enabled": true,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-58106babfeb8",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "id-2912d851f9cc",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "deny",
+          "logTraffic": "all",
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "608",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "94c3059d-e3aa-53c2-b6cf-06fc20e4aead",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-0d8cc4e97555",
+          "enabled": true,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-58106babfeb8",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "id-ec3a30103c43",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-e1e66b08cc08",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "614",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "7dfebfdd-c382-5880-9853-d01540fc5828",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-0a9bd4651228",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-85962b9e2ead",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-a933a75cfc80",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "334",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "ff03486d-5a94-54cc-a165-efc0dbeead43",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-39b00aafc3ac",
+          "enabled": true,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-707d91753dec",
+              "datasource": "text-f1580e6f"
+            },
+            {
+              "primaryKey": "id-f21b967c0bbc",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-6ca91b728815",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "709",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "7411a0c1-5e24-5969-a93a-be475aaebf75",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-df42bb050029",
+          "enabled": true,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-7894ea73abad",
+              "datasource": "text-f1580e6f"
+            },
+            {
+              "primaryKey": "id-f4068e8bbcb0",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-7305ec6c03c1",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "292",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "4dc8265e-aae6-5e8a-ac0f-99f1be032014",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-9cf7418657ba",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-39820d6df70e",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-2951c8087920",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "172",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "id-309346997e81",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-8fd8dfea6b09",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-58d581d8c730",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-2951c8087920",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "382",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "id-ea14fc7f4138",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-7b1932a191e6",
+          "enabled": false,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-1ce672a2f8b3",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "deny",
+          "logTraffic": "all",
+          "sources": [
+            {
+              "primaryKey": "id-6d5e1907281d",
+              "datasource": "text-b4145ebe"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "199",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "d6c7420e-c0de-53f2-b924-4d954c56fa4e",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-4cff00ebce4c",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-43ec6efc8030",
+              "datasource": "text-f1580e6f"
+            },
+            {
+              "primaryKey": "id-22f77153979c",
+              "datasource": "text-4beade0a"
+            },
+            {
+              "primaryKey": "id-045c9940fd80",
+              "datasource": "text-4beade0a"
+            },
+            {
+              "primaryKey": "id-bf2f5f370646",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "id-4bbabc603280",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-ec3a30103c43",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-b32c249bef9e",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-46cf40fbcca3",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "26",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "id-7e6a679ee02e",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-ae4f9ea4f329",
+          "enabled": true,
+          "scope": "thin-id-db9a1a831928",
+          "users": [],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-00d8045715c5",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "captivePortalExempt": true,
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "593",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "75ea6be7-5e31-5dad-841e-b8a3966599da",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": true
+          }
+        },
+        {
+          "primaryKey": "id-0256de86000c",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-22f77153979c",
+              "datasource": "text-4beade0a"
+            },
+            {
+              "primaryKey": "id-045c9940fd80",
+              "datasource": "text-4beade0a"
+            },
+            {
+              "primaryKey": "id-c437d76274ed",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "deny",
+          "logTraffic": "all",
+          "sources": [
+            {
+              "primaryKey": "id-dfef18a6ff0a",
+              "datasource": "text-b4145ebe"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "74",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "812bef51-57e6-5f8a-a15c-69d6cb2bce8a",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-7c044151d230",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-22f77153979c",
+              "datasource": "text-4beade0a"
+            },
+            {
+              "primaryKey": "id-045c9940fd80",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-ae21f337490a",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-0620ac195c49",
+              "datasource": "text-b4145ebe"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "40",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "ec843637-ca16-51c5-ad61-01829dc0196c",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-41528979834f",
+          "enabled": true,
+          "scope": "specify",
+          "users": [],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-2b757f282ecd",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-0f2c15a0e955",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-cead97b37cb3",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-af0a22090cc9",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-5844213bba08",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-7ddb96b2ee6b",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-bea741289b55",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "captivePortalExempt": true,
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "151",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "id-91315edd007b",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-006b0fa9294e",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-045c9940fd80",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-ae21f337490a",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "913",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "16d4d1d8-cd2e-57e1-93cd-c035662c6f17",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-87e8aa288f9c",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-c437d76274ed",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-61b9ab411b85",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-0620ac195c49",
+              "datasource": "text-b4145ebe"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "163",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "385c6996-4386-51be-8dd4-493fcfeca299",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-cb083fb1a0d4",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-83abc73f9d59",
+              "datasource": "text-f1580e6f"
+            },
+            {
+              "primaryKey": "id-33ab12c8fbad",
+              "datasource": "text-f1580e6f"
+            },
+            {
+              "primaryKey": "id-43ec6efc8030",
+              "datasource": "text-f1580e6f"
+            },
+            {
+              "primaryKey": "id-bf2f5f370646",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-deeb7364cfb9",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "text-9b0e2c58",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "2",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "0bc7a11b-7b8c-55eb-8538-600b945c0953",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-c56879c63f9c",
+          "enabled": true,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-6a0d1c2c0c5b",
+              "datasource": "text-4beade0a"
+            },
+            {
+              "primaryKey": "id-0c4ccaa9bf71",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "id-e2556dd98191",
+              "datasource": "text-1d75eec9"
+            },
+            {
+              "primaryKey": "id-e4b75ab4e133",
+              "datasource": "text-1d75eec9"
+            },
+            {
+              "primaryKey": "id-4c2be6261136",
+              "datasource": "text-1d75eec9"
+            },
+            {
+              "primaryKey": "id-d5c825a08ed8",
+              "datasource": "text-1d75eec9"
+            }
+          ],
+          "services": [],
+          "action": "deny",
+          "logTraffic": "all",
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "text-89ee6f4f",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "890",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "id-bc45852e4717",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-6a16e2ce0bc5",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-6a0d1c2c0c5b",
+              "datasource": "text-4beade0a"
+            },
+            {
+              "primaryKey": "id-0c4ccaa9bf71",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "id-4bbabc603280",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-ec3a30103c43",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-ae21f337490a",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "text-89ee6f4f",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "737",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "c815eab5-2fdf-5bca-9a96-f6048f8e0ea6",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-bb2a1d633daa",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-6a0d1c2c0c5b",
+              "datasource": "text-4beade0a"
+            },
+            {
+              "primaryKey": "id-0c4ccaa9bf71",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-ae21f337490a",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "text-89ee6f4f",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "90",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "3d74dadd-d509-547a-9298-f4c44ae02096",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-8837a4867e68",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-6a0d1c2c0c5b",
+              "datasource": "text-4beade0a"
+            },
+            {
+              "primaryKey": "id-0c4ccaa9bf71",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "deny",
+          "logTraffic": "all",
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "text-89ee6f4f",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "744",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "89fb055e-bd1c-5315-9401-619ab6571db3",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-1e962b83a527",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-c17d17cf51e7",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-a6c24fe09575",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "406",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "9049664c-d21b-54f6-801d-bb836b0f1f6c",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-b9d6a5224240",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-22f77153979c",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-ae21f337490a",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-0620ac195c49",
+              "datasource": "text-b4145ebe"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "7",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "id-3d55cb65486a",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-cd0e0c42052e",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-c2162bcf48ec",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "outbound",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "569",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "541b152d-25fb-51a4-a2f0-6f9149e9d305",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-e2e6db446e52",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-2dd3c7bbb468",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-0d7a8fd0b483",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-40d37bbd280e",
+              "datasource": "text-b4145ebe"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "616",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "ac548e1d-082e-547e-b8d3-a47443673690",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-1c63decf05f7",
+          "enabled": true,
+          "scope": "specify",
+          "users": [],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-896500b2c205",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-4bb0416e4b7a",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "captivePortalExempt": false,
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "505",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "04b86f67-fc91-54c7-9670-c50da8463707",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-414f30e4ea96",
+          "enabled": true,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-414f30e4ea96",
+              "datasource": "text-4beade0a"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-414f30e4ea96",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "611",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "21ad7135-5031-52ac-ad16-0c9d2ccc8499",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-939d1fbf86b1",
+          "enabled": true,
+          "scope": "specify",
+          "users": [],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-414f30e4ea96",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-129fc7f103f4",
+              "datasource": "text-48cfc3ee"
+            }
+          ],
+          "captivePortalExempt": false,
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "591",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "ef22e856-1f2d-5604-9d8e-91784d0a4207",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-558d3455a0be",
+          "enabled": true,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-11556799b1df",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-f119491abf28",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-be4a02d0cf17",
+              "datasource": "text-b4145ebe"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "291",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "e36c70a5-3ea9-580d-a0f9-da3af69524f0",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-21c29b8f126d",
+          "enabled": true,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-3eff66fbac82",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-72fb4ab094a1",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "154",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "2df4426a-d85e-5ad5-86f2-fc5e0644f653",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-2505ec567211",
+          "enabled": true,
+          "scope": "all",
+          "users": [
+            {
+              "primaryKey": "id-11556799b1df",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "text-6208b522",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-44e4997e9b8f",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "340",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "9c861f89-3f04-5046-a00f-2492f9ae1cd0",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-05ee1af76b40",
+          "enabled": true,
+          "scope": "specify",
+          "users": [],
+          "destinations": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "outbound",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-d10ca452804d",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-1f8b8583addd",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "captivePortalExempt": true,
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "253",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "fc1834a8-0fdd-5b20-b3fe-580aa645290f",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-771ca26cb0b8",
+          "enabled": true,
+          "scope": "vpn-user",
+          "users": [
+            {
+              "primaryKey": "id-879fcd438e33",
+              "datasource": "text-f1580e6f"
+            }
+          ],
+          "destinations": [
+            {
+              "primaryKey": "id-0c1fb4429e20",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-212441f7abea",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-ab94a34d09be",
+              "datasource": "text-b4145ebe"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "655",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "96c38bee-d5da-5386-adda-a66d17f4c3d8",
+            "direction": "text-57f00acd",
+            "hasLegacyLocalClientsSource": false
+          }
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "find_object_usage",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "find_object_usage--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

@@ -1,0 +1,43 @@
+{
+  "name": "add_users_to_user_group ok-derived step 2",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/auth/users"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "primaryKey": "analyst@example.com"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "add_users_to_user_group",
+      "case": "ok-derived",
+      "step": 2,
+      "kind": "success",
+      "provenance": "derived",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "add_users_to_user_group--ok-derived",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

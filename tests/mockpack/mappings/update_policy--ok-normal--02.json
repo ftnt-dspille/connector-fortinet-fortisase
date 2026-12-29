@@ -1,0 +1,41 @@
+{
+  "name": "update_policy ok-normal step 2",
+  "priority": 5,
+  "request": {
+    "method": "PUT",
+    "urlPath": "/resource-api/v2/security/outbound-policies/id-08e66f9e7eab"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "primaryKey": "id-08e66f9e7eab"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "update_policy",
+      "case": "ok-normal",
+      "step": 2,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"primaryKey\":\"id-08e66f9e7eab\",\"enabled\":false,\"scope\":\"all\",\"users\":[],\"destinations\":[{\"primaryKey\":\"all\",\"datasource\":\"text-a5f8cb2b\"}],\"services\":[{\"primaryKey\":\"ALL\",\"datasource\":\"text-4f542991\"}],\"action\":\"deny\",\"logTraffic\":\"all\",\"sources\":[],\"schedule\":{\"primaryKey\":\"always\",\"datasource\":\"text-15c9c282\"},\"comments\":\"text-ff7faa59\"}"
+      }
+    }
+  },
+  "scenarioName": "update_policy--ok-normal",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

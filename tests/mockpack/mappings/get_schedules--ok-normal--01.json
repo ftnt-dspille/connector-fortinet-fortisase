@@ -1,0 +1,100 @@
+{
+  "name": "get_schedules ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/recurring-schedules"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "primaryKey": "id-2a5c6ed0c585",
+          "days": [
+            "text-a3cbe4de",
+            "text-b1a8cf64",
+            "text-52370340",
+            "text-0c54b1d0",
+            "text-47d868d0"
+          ],
+          "startTime": "text-8a7743c7",
+          "endTime": "text-68fffbeb",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-2a5c6ed0c585"
+          }
+        },
+        {
+          "primaryKey": "always",
+          "days": [
+            "text-ab617963",
+            "text-a3cbe4de",
+            "text-b1a8cf64",
+            "text-52370340",
+            "text-0c54b1d0",
+            "text-47d868d0",
+            "text-c8ca149a"
+          ],
+          "startTime": "text-353ab41a",
+          "endTime": "text-353ab41a",
+          "$meta": {
+            "inUse": true,
+            "static": true,
+            "secondaryKey": "always"
+          }
+        },
+        {
+          "primaryKey": "id-cd4e5e33f3c7",
+          "days": [
+            "text-a3cbe4de"
+          ],
+          "startTime": "text-b623af33",
+          "endTime": "text-4cddc2ee",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "id-cd4e5e33f3c7"
+          }
+        },
+        {
+          "primaryKey": "none",
+          "days": [],
+          "startTime": "text-353ab41a",
+          "endTime": "text-353ab41a",
+          "$meta": {
+            "inUse": false,
+            "static": true,
+            "secondaryKey": "none"
+          }
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_schedules",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_schedules--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

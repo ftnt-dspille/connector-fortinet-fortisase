@@ -1,0 +1,118 @@
+{
+  "name": "get_profile_group_options ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/v1/oauth/token/"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "access_token": "REDACTED",
+      "expires_in": 3660,
+      "token_type": "Bearer",
+      "scope": "read write",
+      "refresh_token": "REDACTED",
+      "message": "successfully authenticated",
+      "status": "success"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_profile_group_options",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"username\":\"user-45eead4f\",\"password\":\"REDACTED\",\"client_id\":\"id-9945bc3cd7d3\",\"grant_type\":\"password\"}"
+      },
+      "case_meta": {
+        "config": {
+          "server": "https://h2c9a0bf7.example.com",
+          "auth_method": "Username/Password",
+          "username": "user-45eead4f",
+          "password": "REDACTED",
+          "client_id": "id-9945bc3cd7d3",
+          "verify_ssl": true
+        },
+        "params": {},
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": [
+          "text-44975f39",
+          "text-b07c8108",
+          "text-22fcd95f",
+          "text-e0f5faa7",
+          "text-1d9087d5",
+          "text-679fab70",
+          "text-73822dcf",
+          "text-4e475c27",
+          "text-421a566b",
+          "text-0f59fdc1",
+          "text-1e2e3c2e",
+          "text-40e16685",
+          "text-debb3bea",
+          "text-b54c99c9",
+          "text-c1e9b7f1",
+          "text-97d5c69a",
+          "text-bac38504",
+          "text-bc811dc9",
+          "text-e7d4d333",
+          "text-7045410b",
+          "text-487173d8",
+          "text-b60aa86b",
+          "text-4290634f",
+          "text-9d496147",
+          "text-5b520204",
+          "text-0121794c",
+          "text-f214c920",
+          "text-776bad19",
+          "text-14621b86",
+          "text-110be905",
+          "text-6064d787",
+          "text-0368c8af",
+          "text-e23aba66",
+          "text-8a1a9655",
+          "text-773a153b",
+          "text-9ffc2523",
+          "text-05147b44",
+          "text-a4daedb2",
+          "text-c82e4bae",
+          "text-b274eb82",
+          "text-1f724269",
+          "text-1275ec86",
+          "text-7e5f9deb",
+          "text-b28ce894",
+          "text-539e8a68",
+          "text-a3553c84",
+          "text-3315fac2",
+          "text-68e47d3f",
+          "text-f333daf8",
+          "text-d05b50c9"
+        ],
+        "error": null,
+        "result_truncated": [
+          {
+            "path": "$",
+            "kept": 50,
+            "total": 185
+          }
+        ]
+      }
+    }
+  },
+  "scenarioName": "get_profile_group_options--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

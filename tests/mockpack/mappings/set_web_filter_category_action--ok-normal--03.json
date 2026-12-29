@@ -1,0 +1,808 @@
+{
+  "name": "set_web_filter_category_action ok-normal step 3",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/fortiguard-categories"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "primaryKey": "id-620b3c438958",
+          "id": 1,
+          "group": "text-d605224d",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-a76805049224",
+          "id": 7,
+          "group": "text-d605224d",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-a5ddf9b2210c",
+          "id": 1,
+          "group": "text-d605224d",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-586a73e2a25d",
+          "id": 6,
+          "group": "text-d605224d",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-4b3df573393e",
+          "id": 1,
+          "group": "text-d605224d",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-a88678287342",
+          "id": 27,
+          "group": "text-d605224d",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-018171bb169c",
+          "id": 34,
+          "group": "text-d605224d",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-7c32ee38a5f9",
+          "id": 27,
+          "group": "text-d605224d",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-2e255ccaa698",
+          "id": 26,
+          "group": "text-d605224d",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-79cc54d2ac82",
+          "id": 66,
+          "group": "text-d605224d",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-88a52caf9579",
+          "id": 32,
+          "group": "text-d605224d",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-866abeb23ba3",
+          "id": 77,
+          "group": "text-d605224d",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-778689a75a44",
+          "id": 4,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-bdfa04f440d7",
+          "id": 3,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-3d07b8b231ac",
+          "id": 2,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-90ef969084f2",
+          "id": 7,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-81a4d0ca98dc",
+          "id": 16,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-4c74a8cad3f0",
+          "id": 67,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-a04a847a642c",
+          "id": 72,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-d1d0585121bc",
+          "id": 47,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-0468e14cacf1",
+          "id": 66,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-b5e84a342c7d",
+          "id": 64,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-aecaf3e13b5f",
+          "id": 27,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-2ac6de64b221",
+          "id": 11,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-c8d06a245b33",
+          "id": 76,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-2d6517cce748",
+          "id": 95,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-937b65d52cfc",
+          "id": 86,
+          "group": "text-25f47402",
+          "rating": "text-24b1e1cb",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2"
+          ]
+        },
+        {
+          "primaryKey": "id-10dfa3cb7cf2",
+          "id": 38,
+          "group": "text-0b4ecc06",
+          "rating": "text-252af6e2",
+          "blockedInRatings": [
+            "text-1ad1d44b"
+          ]
+        },
+        {
+          "primaryKey": "id-fd09b4ebfdd6",
+          "id": 13,
+          "group": "text-0b4ecc06",
+          "rating": "text-252af6e2",
+          "blockedInRatings": [
+            "text-1ad1d44b"
+          ]
+        },
+        {
+          "primaryKey": "id-3e0a1f39b173",
+          "id": 17,
+          "group": "text-0b4ecc06",
+          "rating": "text-252af6e2",
+          "blockedInRatings": [
+            "text-1ad1d44b"
+          ]
+        },
+        {
+          "primaryKey": "id-71d2b2a6c256",
+          "id": 19,
+          "group": "text-0b4ecc06",
+          "rating": "text-252af6e2",
+          "blockedInRatings": [
+            "text-1ad1d44b"
+          ]
+        },
+        {
+          "primaryKey": "id-ba924dccd06d",
+          "id": 44,
+          "group": "text-0b4ecc06",
+          "rating": "text-252af6e2",
+          "blockedInRatings": [
+            "text-1ad1d44b"
+          ]
+        },
+        {
+          "primaryKey": "id-f5d249b5b81e",
+          "id": 40,
+          "group": "text-0b4ecc06",
+          "rating": "text-252af6e2",
+          "blockedInRatings": [
+            "text-1ad1d44b"
+          ]
+        },
+        {
+          "primaryKey": "id-fae954ade1d0",
+          "id": 45,
+          "group": "text-411b8549",
+          "rating": "text-678b3320",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2",
+            "text-24b1e1cb"
+          ]
+        },
+        {
+          "primaryKey": "id-bdb9074575d9",
+          "id": 99,
+          "group": "text-411b8549",
+          "rating": "text-678b3320",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2",
+            "text-24b1e1cb"
+          ]
+        },
+        {
+          "primaryKey": "id-3cf49f8f4664",
+          "id": 40,
+          "group": "text-411b8549",
+          "rating": "text-678b3320",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2",
+            "text-24b1e1cb"
+          ]
+        },
+        {
+          "primaryKey": "id-8755ba566851",
+          "id": 91,
+          "group": "text-411b8549",
+          "rating": "text-678b3320",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2",
+            "text-24b1e1cb"
+          ]
+        },
+        {
+          "primaryKey": "id-e139f875300f",
+          "id": 54,
+          "group": "text-411b8549",
+          "rating": "text-678b3320",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2",
+            "text-24b1e1cb"
+          ]
+        },
+        {
+          "primaryKey": "id-b27a2b4d5049",
+          "id": 48,
+          "group": "text-411b8549",
+          "rating": "text-678b3320",
+          "blockedInRatings": [
+            "text-1ad1d44b",
+            "text-252af6e2",
+            "text-24b1e1cb"
+          ]
+        },
+        {
+          "primaryKey": "id-7fd225ee8811",
+          "id": 15,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-8af6252a5230",
+          "id": 91,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-842989486fda",
+          "id": 13,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-cfe0210cd38e",
+          "id": 21,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-7a607a412fd1",
+          "id": 25,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-c9b0c7b9437c",
+          "id": 48,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-db15e1c2acbe",
+          "id": 56,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-2e89dbf39c63",
+          "id": 27,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-f9cfe0541db2",
+          "id": 90,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-af47339c9e73",
+          "id": 49,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-bf943c69fe45",
+          "id": 22,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-0662c6cbd1e3",
+          "id": 59,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-a2b2df62a2d6",
+          "id": 54,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-e006b3fc7746",
+          "id": 65,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-801ac3a52f18",
+          "id": 30,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-1fd85ad0aab6",
+          "id": 15,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-3a7e9df7bc0a",
+          "id": 64,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-d1317e4ed8be",
+          "id": 15,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-b6ce2e17961f",
+          "id": 16,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-cbdc415157f9",
+          "id": 15,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-1020615634f4",
+          "id": 11,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-ef34cf21b615",
+          "id": 31,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-9301345d51f8",
+          "id": 96,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-c0b96530f754",
+          "id": 34,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-a7726912385e",
+          "id": 25,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-0db47cbec4f5",
+          "id": 68,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-c671403fec59",
+          "id": 79,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-477b88e5e6a9",
+          "id": 74,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-75594bfe3db3",
+          "id": 40,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-41ca431c3b26",
+          "id": 43,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-a245d2401af0",
+          "id": 84,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-c66dc8c649df",
+          "id": 54,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-8c6119c78b42",
+          "id": 90,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-2b186453f950",
+          "id": 12,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-b6a944d247aa",
+          "id": 23,
+          "group": "text-eabf2f23",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-f0454443fc39",
+          "id": 54,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-063158894915",
+          "id": 53,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-eff60281bd45",
+          "id": 70,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-0c31d62d7179",
+          "id": 50,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-d377825fe773",
+          "id": 25,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-0125e1b1cc0e",
+          "id": 12,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-c888e14e4eda",
+          "id": 50,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-d8134f7cd283",
+          "id": 82,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-0e80277c3c61",
+          "id": 23,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-4334cd6ce356",
+          "id": 77,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-0dae5adc3db4",
+          "id": 72,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-79b4892f17fc",
+          "id": 76,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-7d11cf039956",
+          "id": 72,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-c971ea68e928",
+          "id": 19,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-2cdcff256f86",
+          "id": 97,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-a60de10e2397",
+          "id": 73,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-fcaed1117c65",
+          "id": 821,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-1a1f42832262",
+          "id": 831,
+          "group": "text-f2a3ec27",
+          "rating": "text-1ad1d44b",
+          "blockedInRatings": []
+        },
+        {
+          "primaryKey": "id-5c00e55db8bb",
+          "id": 4,
+          "group": "text-24dbc186",
+          "rating": null,
+          "blockedInRatings": null
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "set_web_filter_category_action",
+      "case": "ok-normal",
+      "step": 3,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "set_web_filter_category_action--ok-normal",
+  "requiredScenarioState": "step-3",
+  "newScenarioState": "step-4"
+}

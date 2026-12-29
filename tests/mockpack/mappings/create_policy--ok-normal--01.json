@@ -1,0 +1,41 @@
+{
+  "name": "create_policy ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/resource-api/v2/security/outbound-policies"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "primaryKey": "id-08e66f9e7eab"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_policy",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"primaryKey\":\"id-08e66f9e7eab\",\"enabled\":false,\"logTraffic\":\"all\",\"schedule\":{\"primaryKey\":\"always\",\"datasource\":\"text-15c9c282\"},\"action\":\"deny\",\"scope\":\"all\",\"sources\":[],\"services\":[{\"primaryKey\":\"ALL\",\"datasource\":\"text-4f542991\"}],\"users\":[],\"destinations\":[]}"
+      }
+    }
+  },
+  "scenarioName": "create_policy--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

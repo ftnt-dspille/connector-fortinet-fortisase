@@ -1,0 +1,41 @@
+{
+  "name": "set_edge_device_status ok-derived step 1",
+  "priority": 5,
+  "request": {
+    "method": "PUT",
+    "urlPath": "/resource-api/v2/infra/fortigates/FGT0000000000001"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": {
+        "primaryKey": "FGT0000000000001"
+      }
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "set_edge_device_status",
+      "case": "ok-derived",
+      "step": 1,
+      "kind": "success",
+      "provenance": "derived",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"status\": \"authorized\"}"
+      }
+    }
+  },
+  "scenarioName": "set_edge_device_status--ok-derived",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

@@ -1,0 +1,147 @@
+{
+  "name": "get_edge_devices ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/v1/oauth/token/"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "access_token": "REDACTED",
+      "expires_in": 3660,
+      "token_type": "Bearer",
+      "scope": "read write",
+      "refresh_token": "REDACTED",
+      "message": "successfully authenticated",
+      "status": "success"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_edge_devices",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"username\":\"user-45eead4f\",\"password\":\"REDACTED\",\"client_id\":\"id-9945bc3cd7d3\",\"grant_type\":\"password\"}"
+      },
+      "case_meta": {
+        "config": {
+          "server": "https://h2c9a0bf7.example.com",
+          "auth_method": "Username/Password",
+          "username": "user-45eead4f",
+          "password": "REDACTED",
+          "client_id": "id-9945bc3cd7d3",
+          "verify_ssl": true
+        },
+        "params": {
+          "device_type": "text-d7fa5709"
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "code": 200,
+          "data": [
+            {
+              "primaryKey": "id-20f3bf211cbb",
+              "status": "unknown"
+            },
+            {
+              "primaryKey": "id-6829c07e3f8e",
+              "status": "authorized",
+              "$meta": {
+                "name": "text-dc3fdcdb"
+              }
+            },
+            {
+              "primaryKey": "id-158bc1651608",
+              "status": "authorized",
+              "$meta": {
+                "name": "text-da353b0c"
+              }
+            },
+            {
+              "primaryKey": "id-bef41ce3a135",
+              "status": "authorized",
+              "$meta": {
+                "name": "text-8d434f0e"
+              }
+            },
+            {
+              "primaryKey": "id-10afea093cf9",
+              "status": "unknown"
+            },
+            {
+              "primaryKey": "id-d502d626d4f1",
+              "status": "unknown"
+            },
+            {
+              "primaryKey": "id-a08d35bad827",
+              "status": "unknown"
+            },
+            {
+              "primaryKey": "id-5c62ac472363",
+              "status": "unknown"
+            },
+            {
+              "primaryKey": "id-b66b318b1266",
+              "status": "unknown"
+            },
+            {
+              "primaryKey": "id-7e1f75274dc1",
+              "status": "unknown"
+            },
+            {
+              "primaryKey": "id-b73d151441fa",
+              "status": "unknown"
+            },
+            {
+              "primaryKey": "id-f4f964af92a5",
+              "status": "unknown"
+            },
+            {
+              "primaryKey": "id-2a76e1522ad3",
+              "status": "unknown"
+            },
+            {
+              "primaryKey": "id-28139a975d21",
+              "status": "unknown"
+            },
+            {
+              "primaryKey": "id-34d8ac1c682f",
+              "status": "unknown"
+            },
+            {
+              "primaryKey": "id-91d5a715b7d9",
+              "status": "unknown"
+            },
+            {
+              "primaryKey": "id-80f7c2fbce6f",
+              "status": "unknown"
+            },
+            {
+              "primaryKey": "id-a17eaf43db4e",
+              "status": "unknown"
+            }
+          ]
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "get_edge_devices--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "delete_dns_rule ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "DELETE",
+    "urlPath": "/resource-api/v2/network/dns-rules/1"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "message": "Warning: one or more Security PoP(s) are down. Returned available data.",
+      "data": null,
+      "failureSources": [
+        "text-4cb46623",
+        "text-0c6026cc",
+        "text-4f7b7b72",
+        "text-e27cc265"
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "delete_dns_rule",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "delete_dns_rule--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

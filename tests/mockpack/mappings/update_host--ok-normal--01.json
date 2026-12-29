@@ -1,0 +1,52 @@
+{
+  "name": "update_host ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/network/hosts/id-999d92622688"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "type": "ipmask",
+          "location": "unspecified",
+          "subnet": "198.51.100.139/32",
+          "$meta": {
+            "inUse": true,
+            "static": false,
+            "secondaryKey": "id-999d92622688",
+            "uuid": "id-5c7429f1d26c"
+          },
+          "primaryKey": "id-999d92622688"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "update_host",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "update_host--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "remove_users_from_user_group ok-derived step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/auth/user-groups/mockpack-tmp-user-group"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "primaryKey": "mockpack-tmp-user-group",
+          "groupType": "firewall",
+          "localUsers": [
+            {
+              "primaryKey": "analyst@example.com",
+              "datasource": "auth/users"
+            }
+          ],
+          "remoteUserGroups": []
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "remove_users_from_user_group",
+      "case": "ok-derived",
+      "step": 1,
+      "kind": "success",
+      "provenance": "derived",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "remove_users_from_user_group--ok-derived",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

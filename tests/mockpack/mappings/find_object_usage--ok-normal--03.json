@@ -1,0 +1,349 @@
+{
+  "name": "find_object_usage ok-normal step 3",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/security/internal-reverse-policies"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "primaryKey": "id-40578d17e301",
+          "enabled": true,
+          "scope": "specify",
+          "destinations": [
+            {
+              "primaryKey": "id-1d1e7455331b",
+              "datasource": "text-48cfc3ee"
+            },
+            {
+              "primaryKey": "id-97d8774bb66e",
+              "datasource": "text-48cfc3ee"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-ed0f2e295737",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-7b6aa1141672",
+              "datasource": "text-48cfc3ee"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "862",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "454472f1-b207-5a34-ad9d-dab32f0a9e13",
+            "direction": "text-4e1381c7",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-466b0eae8bf3",
+          "enabled": true,
+          "scope": "specify",
+          "destinations": [
+            {
+              "primaryKey": "id-cead97b37cb3",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-0f2c15a0e955",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-5844213bba08",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-7ddb96b2ee6b",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-bea741289b55",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-af0a22090cc9",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-55c80c47a96c",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-858c8e2c38ec",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-217a94b3c7df",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-462e08870df3",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-a1ab82b6a8c0",
+              "datasource": "text-a5f8cb2b"
+            },
+            {
+              "primaryKey": "id-a4447adc286f",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "135",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "090ae33e-9265-5a11-b093-9b6280ba0bfd",
+            "direction": "text-4e1381c7",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-61fd611aba4d",
+          "enabled": true,
+          "scope": "all",
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-85de8a6d674b",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "all",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "52",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": true,
+            "uuid": "dfa230f6-7e2b-5f18-928b-b721d9378d78",
+            "direction": "text-4e1381c7",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-c9071f825839",
+          "enabled": true,
+          "scope": "all",
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "accept",
+          "logTraffic": "all",
+          "profileGroup": {
+            "group": {
+              "primaryKey": "id-85de8a6d674b",
+              "datasource": "text-15a18a2c"
+            },
+            "forceCertInspection": false
+          },
+          "sources": [
+            {
+              "primaryKey": "id-56543e62c873",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "848",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "6fafe25f-b01f-59e9-ad63-801c8a518c20",
+            "direction": "text-4e1381c7",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-483fcb8bb082",
+          "enabled": true,
+          "scope": "all",
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "deny",
+          "logTraffic": "all",
+          "sources": [
+            {
+              "primaryKey": "id-56543e62c873",
+              "datasource": "text-a5f8cb2b"
+            }
+          ],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "secondaryKey": "108",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": false,
+            "includeAllInternetTraffic": false,
+            "uuid": "id-130b65245ed2",
+            "direction": "text-4e1381c7",
+            "hasLegacyLocalClientsSource": false
+          }
+        },
+        {
+          "primaryKey": "id-f0dcef5a4acd",
+          "enabled": true,
+          "scope": "all",
+          "services": [
+            {
+              "primaryKey": "ALL",
+              "datasource": "text-4f542991"
+            }
+          ],
+          "action": "deny",
+          "logTraffic": "disable",
+          "sources": [],
+          "schedule": {
+            "primaryKey": "always",
+            "datasource": "text-15c9c282"
+          },
+          "comments": "",
+          "$meta": {
+            "inUse": false,
+            "static": true,
+            "secondaryKey": "4",
+            "usageStats": {
+              "hitCount": 0,
+              "packetCount": 0,
+              "bytes": 0
+            },
+            "implicit": true,
+            "includeAllInternetTraffic": true,
+            "uuid": null,
+            "direction": "text-4e1381c7",
+            "hasLegacyLocalClientsSource": false
+          }
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "find_object_usage",
+      "case": "ok-normal",
+      "step": 3,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "find_object_usage--ok-normal",
+  "requiredScenarioState": "step-3",
+  "newScenarioState": "step-4"
+}

@@ -1,0 +1,130 @@
+{
+  "name": "create_dns_rule err-bad-address step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/resource-api/v2/network/dns-rules"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200,
+      "data": [
+        {
+          "primaryKey": "id-7f8a67a95176",
+          "primaryDns": "text-4933fa54",
+          "secondaryDns": "",
+          "domains": [
+            "text-230f98f6"
+          ],
+          "popDnsOverride": {},
+          "forPrivate": false,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "popDnsOverrideMap": {}
+          }
+        },
+        {
+          "primaryKey": "id-cb86270ab470",
+          "primaryDns": "text-ef66545f",
+          "secondaryDns": "",
+          "domains": [
+            "text-4d0486f4"
+          ],
+          "popDnsOverride": {},
+          "forPrivate": false,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "popDnsOverrideMap": {}
+          }
+        },
+        {
+          "primaryKey": "id-eed8ed1467cd",
+          "primaryDns": "text-b5e23442",
+          "secondaryDns": "",
+          "domains": [
+            "text-a869f2ff"
+          ],
+          "popDnsOverride": {},
+          "forPrivate": false,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "popDnsOverrideMap": {}
+          }
+        },
+        {
+          "primaryKey": "id-566f0159d632",
+          "primaryDns": "text-ca9135bf",
+          "secondaryDns": "text-718e7316",
+          "domains": [
+            "text-d1ab5f7f"
+          ],
+          "popDnsOverride": {},
+          "forPrivate": false,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "popDnsOverrideMap": {}
+          }
+        },
+        {
+          "primaryKey": "id-33f375ecfe4e",
+          "primaryDns": "text-299f90eb",
+          "secondaryDns": "",
+          "domains": [
+            "text-2874fb29"
+          ],
+          "popDnsOverride": {},
+          "forPrivate": false,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "popDnsOverrideMap": {}
+          }
+        },
+        {
+          "primaryKey": "id-e096159b2591",
+          "primaryDns": "text-c2eef604",
+          "secondaryDns": "text-ecba4465",
+          "domains": [
+            "text-e9a0b65a"
+          ],
+          "popDnsOverride": {},
+          "forPrivate": false,
+          "$meta": {
+            "inUse": false,
+            "static": false,
+            "popDnsOverrideMap": {}
+          }
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_dns_rule",
+      "case": "err-bad-address",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "create_dns_rule--err-bad-address",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

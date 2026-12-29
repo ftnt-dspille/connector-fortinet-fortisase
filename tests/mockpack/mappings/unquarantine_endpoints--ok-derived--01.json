@@ -1,0 +1,38 @@
+{
+  "name": "unquarantine_endpoints ok-derived step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/monitor-api/v1/endpoints/unquarantine"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "code": 200
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "unquarantine_endpoints",
+      "case": "ok-derived",
+      "step": 1,
+      "kind": "success",
+      "provenance": "derived",
+      "auth": true,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"deviceIds\": [101]}"
+      }
+    }
+  },
+  "scenarioName": "unquarantine_endpoints--ok-derived",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}
